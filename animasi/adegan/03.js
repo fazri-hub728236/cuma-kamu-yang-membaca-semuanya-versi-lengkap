@@ -18,7 +18,13 @@ function stack(g,x,y,n,t,rot,sw){g.save();g.translate(x,y);g.rotate(rot);let yy=
 function lampPost(g,x,y,t){const fl=1-.28*ease((Math.sin(t*8)*Math.sin(t*2.3)-.4)/.4);g.strokeStyle='#55609f';g.lineCap='round';g.lineWidth=14;g.beginPath();g.moveTo(x,y);g.lineTo(x,y-560);g.quadraticCurveTo(x,y-640,x-80,y-640);g.lineTo(x-120,y-640);g.stroke();rect(g,x-18,y-60,36,60,'#48528f',6);g.save();g.globalCompositeOperation='lighter';path(g,[[x-176,y-618],[x-84,y-618],[x+150,y],[x-420,y]],grad(g,0,y-620,0,y,[0,rgb([255,222,170],.32*fl)],[1,'rgba(255,222,170,.02)']));g.restore();g.fillStyle='#6670b4';g.beginPath();g.ellipse(x-130,y-634,62,20,0,0,TAU);g.fill();g.fillStyle='#fff0cc';g.beginPath();g.ellipse(x-130,y-621,46,11,0,0,TAU);g.fill();glow(g,x-130,y-616,260,[255,214,150],.55*fl)}
 function openBook(g,x,y,s,t,op,lit){if(op<=0)return;g.save();g.translate(x,y);g.scale(s,s);g.rotate(-.12);const a=op*1.0;if(lit>0){glow(g,10,-34,120,CREAM,.5*lit)}for(const d of [-1,1]){g.save();g.scale(d,1);path(g,[[0,6],[92*a+6,-18+30*(1-op)],[92*a+6,-10+30*(1-op)],[0,16]],'#b35c9c');g.fillStyle=grad(g,0,0,90,0,[0,'#cbb9e4'],[.25,'#fffaf2'],[1,'#f1e2f2']);g.beginPath();g.moveTo(0,4);g.quadraticCurveTo(40*a,-34,90*a,-22+30*(1-op));g.lineTo(90*a,-12+30*(1-op));g.quadraticCurveTo(40*a,-20,0,12);g.fill();g.restore()}
   const u=(t*.8)%1;if(op>.95){g.strokeStyle='rgba(255,250,245,.9)';g.lineWidth=3;g.beginPath();g.moveTo(0,2);const an=Math.PI*(1-ease(u));g.quadraticCurveTo(Math.cos(an)*-40*-1,-50,Math.cos(an)*-84*-1,-22-Math.sin(an)*56);g.stroke()}g.restore()}
-module.exports={frame(t){const g=wipe(O),p=P(t),sit=ease((t-7.75)/1.15),opn=ease((t-8.75)/.8),lit=ease((t-9.3)/2.6),BT=12.95,bu=t-BT;
+module.exports={suara(){const k=[{t:0,d:6,j:'gerak',k:.35},{t:7.75,j:'tumpuk',x:.35,k:1},{t:8.85,j:'bangku',x:.5,k:.7},{t:8.75,d:.8,j:'buka',x:.52,k:1},{t:12.95,j:'ledakan',k:1},{t:12.95,d:2.4,j:'gerak',k:.6},{t:14.8,d:1.15,j:'balikbab',k:1},{t:15.55,j:'lonceng',k:1}];
+  let a=P(0);for(let i=1;i<240;i++){const b=P(i/30);if(Math.floor(b)>Math.floor(a)&&b<BENCH-.05)k.push({t:i/30,j:'langkah',x:.45,k:.9+.2*(i%3-1)});a=b}
+  for(const f of fall)for(let n=0;n<3;n++){const t=n*8-f.t;if(t>-1&&t<6.4)k.push({t:Math.max(.02,t),j:'kertas',x:.38,k:.35})}
+  for(let n=0;n<14;n++){const t=(n+.35)/.8;if(t>9.6&&t<14.6)k.push({t,d:.5,j:'balik',x:.55,k:.8})}
+  for(const s of [0,1])for(let n=0;n<4;n++){const t=n*6.4-3-s*3.7;if(t>0&&t<14)k.push({t,j:'bintang',x:.75-s*.25,k:.5})}
+  for(let i=3;i<7;i++){const t=(Math.PI/2+i*TAU)/2.6;if(t>9.5&&t<14.6)k.push({t,j:'detak',k:t>12?1:.6})}
+  for(const n of [1,2])k.push({t:14.8+(Math.PI/2+n*TAU)/5.2,j:'detak',k:.7});return k},frame(t){const g=wipe(O),p=P(t),sit=ease((t-7.75)/1.15),opn=ease((t-8.75)/.8),lit=ease((t-9.3)/2.6),BT=12.95,bu=t-BT;
   const z=lerp(lerp(1.0,1.06,sine(t/7)),1.36,ease((t-8)/4.6))-.2*ease((bu-.1)/1.8),hx=p*SW,hy=smY(p);
   const cx=hx+lerp(120,40,sit),cy=hy+lerp(-235,-270,sit)+6*Math.sin(t*.8),wx=x=>W/2+(x-cx)*z,wy=y=>H/2+(y-cy)*z;
   // langit
@@ -48,7 +54,7 @@ module.exports={frame(t){const g=wipe(O),p=P(t),sit=ease((t-7.75)/1.15),opn=ease
   const pk=[hx-58*s,y0+(hipY-28)*s+bob],ground=[bX-230,by];const ux=lerp(pk[0],ground[0],put),uy=lerp(pk[1],ground[1],put)-70*Math.sin(put*Math.PI);
   glow(g,hx,y0-250,470,[140,140,245],.26);stack(g,ux,uy,nst,t,lerp(.17+.03*wob,0,put),lerp(5+4*wob,1,put)*.1);
   if(put<.5){g.strokeStyle='rgba(255,143,177,.95)';g.lineWidth=8;g.lineCap='round';g.globalAlpha=1-put*2;g.beginPath();g.moveTo(pk[0]-46,pk[1]-70);g.quadraticCurveTo(pk[0]+60,pk[1]-210,pk[0]+92,pk[1]-120);g.stroke();g.globalAlpha=1}
-  for(const f of fall){const u=((t+f.t)%8)/2.4,born=t-((t+f.t)%8);if(u>1||born>6.4||born<-1)continue;const q=P(Math.max(0,born)),x=q*SW-70+f.vx*u*2.4,y=smY(q)-470+f.vy*u*2.4+150*u*u*2;page(g,x,y,f.s*.8,{rot:f.ph+u*2,fl:Math.cos(u*6*f.w+f.ph),a:cl(u*8)*cl((1-u)*4),sd:f.sd})}
+  for(const f of fall){const u=((t+f.t)%8)/2.4,born=t-((t+f.t)%8);if(u>1||born>6.4||born<-1)continue;const q=P(Math.max(0,born)),x=q*SW-70+f.vx*u*2.4,y=smY(q)-470+f.vy*u*2.4+150*u*u*2;page(g,x,y,f.s*.8,{rot:f.ph+u*2,fl:Math.cos(u*6*f.w+f.ph),a:cl(u*8)*cl((1-u)*4),sd:f.sd,id:f})}
   const bk=[hx+86*s,y0+(dy-232)*s];
   if(lit>0){glow(g,bk[0],bk[1]-30,lerp(140,330,lit),[255,170,130],.3*lit);}
   hero(g,{x:hx,y:y0,s,t,side:1,toe:1,lit:lerp(.42,1,lit)-.12*tired,brow:1-sit*.9,mouth:lit>.75?'senyum':tired>.4&&sit<.5?'sedih':'datar',eyes:'tutup',face:[lerp(15,14,sit),lerp(4,11,sit)],armFront:1,pose,front:(q,pp)=>{q.save();openBook(q,(pp.HL[0]+pp.HR[0])/2,(pp.HL[1]+pp.HR[1])/2-4,.95,t,opn*sit,lit);q.restore()}});

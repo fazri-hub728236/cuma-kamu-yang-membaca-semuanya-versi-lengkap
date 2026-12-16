@@ -1,5 +1,12 @@
 // Pustaka gambar 16:9: karakter, halaman, hujan, cahaya, latar, dan pergantian bab.
-const {createCanvas,GlobalFonts}=require('@napi-rs/canvas');
+const NC=require('@napi-rs/canvas'),{GlobalFonts}=NC;
+// Mode CATAT: kanvas tiruan tanpa gambar, hanya mencatat gerak halaman dan burung untuk suara.js
+const CT={on:!!process.env.CATAT,pages:new Map(),birds:0};
+function tiruan(w,h){let m=[1,0,0,1,0,0],st=[];const mul=(a,b,c,d,e,f)=>{const [A,B,C,D,E,F]=m;m=[A*a+C*b,B*a+D*b,A*c+C*d,B*c+D*d,A*e+C*f+E,B*e+D*f+F]};
+  const q={save(){st.push([m,X.globalAlpha])},restore(){if(st.length){const z=st.pop();m=z[0];X.globalAlpha=z[1]}},setTransform(...a){m=a.length===6?a:[1,0,0,1,0,0]},translate(x,y){mul(1,0,0,1,x,y)},scale(x,y){mul(x,0,0,y,0,0)},rotate(a){mul(Math.cos(a),Math.sin(a),-Math.sin(a),Math.cos(a),0,0)},transform(...a){mul(...a)},measureText:()=>({width:40}),mat:()=>m,globalAlpha:1};
+  const no=()=>({addColorStop(){}}),X=new Proxy(q,{get:(o,k)=>k in o?o[k]:no,set:(o,k,v)=>(o[k]=v,true)});return{width:w,height:h,getContext:()=>X}}
+const createCanvas=CT.on?tiruan:NC.createCanvas;
+function catat(g,id,x,y,h,fl,a){if(!CT.on||!id)return;const m=g.mat(),X=m[0]*x+m[2]*y+m[4],Y=m[1]*x+m[3]*y+m[5],s=Math.hypot(m[0],m[1]);CT.pages.set(id,{x:X,y:Y,h:h*s,fl,a:a*g.globalAlpha})}
 const W=1920,H=1080,FPS=30,TAU=Math.PI*2;
 GlobalFonts.registerFromPath('C:/Windows/Fonts/Quicksand-Bold.ttf','QB');GlobalFonts.registerFromPath('C:/Windows/Fonts/Quicksand-Medium.ttf','QM');
 const rng=s=>{let a=s>>>0;return()=>{a=(a*1664525+1013904223)>>>0;return a/4294967296}};
@@ -65,7 +72,7 @@ function hero(g,o){const {x,y,s=1,t=0,flip=1,lit=1,eyes='tutup',mouth='kecil',ti
   g.restore()}
 
 // ---------- halaman ----------
-function page(g,x,y,h,o={}){const {rot=0,fl=1,sk=0,a=1,sd=3,dark=0,hot=0,lines=1}=o;if(a<=.01||h<2)return;const w=h/1.36;g.save();g.globalAlpha*=a;g.translate(x,y);g.rotate(rot);g.transform(Math.sign(fl||1)*Math.max(.16,Math.abs(fl)),sk,0,1,0,0);
+function page(g,x,y,h,o={}){const {rot=0,fl=1,sk=0,a=1,sd=3,dark=0,hot=0,lines=1}=o;if(a<=.01||h<2)return;catat(g,o.id,x,y,h,fl,a);const w=h/1.36;g.save();g.globalAlpha*=a;g.translate(x,y);g.rotate(rot);g.transform(Math.sign(fl||1)*Math.max(.16,Math.abs(fl)),sk,0,1,0,0);
   const c1=mix(mix([255,255,255],[255,228,180],hot),[70,76,130],dark),c2=mix(mix([243,217,234],[255,190,130],hot),[40,46,96],dark);
   g.fillStyle=h>14?grad(g,-w/2,-h/2,w/2,h/2,[0,rgb(c1)],[.6,rgb(mix(c1,c2,.35))],[1,rgb(c2)]):rgb(mix(c1,c2,.3));
   g.beginPath();g.moveTo(-w/2,-h/2);g.quadraticCurveTo(0,-h/2-h*.045,w/2,-h/2);g.quadraticCurveTo(w/2+w*.05,0,w/2,h/2);g.quadraticCurveTo(0,h/2-h*.05,-w/2,h/2);for(let i=1;i<9;i++)g.lineTo(-w/2+w*(((i*sd*7)%10)/10-.4)*.11,h/2-i*h/9);g.closePath();g.fill();
@@ -75,7 +82,7 @@ function page(g,x,y,h,o={}){const {rot=0,fl=1,sk=0,a=1,sd=3,dark=0,hot=0,lines=1
 function drift(seed,n,o={}){const R=rng(seed),L=[];for(let i=0;i<n;i++)L.push({x:R(),y:R(),z:lerp(o.z0??.5,o.z1??2.2,Math.pow(R(),o.pw??.8)),v:lerp(.6,1.3,R()),ph:R()*TAU,p2:R()*TAU,r:lerp(-.9,.9,R()),w:lerp(.6,1.5,R())*(R()<.5?-1:1),sd:i*13+5});return L.sort((a,b)=>b.z-a.z)}
 function drawDrift(g,L,t,o={}){const {vy=40,vx=-14,size=46,camx=0,camy=0,a=1,avoid=null,sel=()=>true,glowA=.22,hot=0,dark=0}=o;for(const p of L){if(!sel(p))continue;const k=1/p.z,XX=W*1.5,YY=H*1.5;let x=(((p.x*XX+(vx*p.v*t-camx)*k+40*k*Math.sin(t*.8+p.ph))%XX)+XX)%XX-W*.25,y=(((p.y*YY+(vy*p.v*t-camy)*k+18*k*Math.cos(t*.7+p.p2))%YY)+YY)%YY-H*.25;
   let al=a*cl((x+W*.22)/90)*cl((W*1.22-x)/90)*cl((y+H*.22)/60)*cl((H*1.22-y)/60)*cl((p.z-.28)/.2);if(avoid){const d=Math.hypot(x-avoid[0],y-avoid[1]);al*=ease((d-avoid[2]*.75-size*k*.4)/(avoid[2]*.5))}if(al<=.01||x<-200||x>W+200)continue;
-  const h=size*k;if(glowA)glow(g,x,y,h*1.5,hot?GOLD:[255,196,224],glowA*al);page(g,x,y,h,{rot:p.r+.4*Math.sin(t*.9+p.p2),fl:Math.cos(t*p.w+p.ph),sk:.22*Math.sin(t*p.w+p.ph),a:al*(p.z>1.6?.8:1),sd:p.sd,hot,dark})}}
+  const h=size*k;if(glowA)glow(g,x,y,h*1.5,hot?GOLD:[255,196,224],glowA*al);page(g,x,y,h,{rot:p.r+.4*Math.sin(t*.9+p.p2),fl:Math.cos(t*p.w+p.ph),sk:.22*Math.sin(t*p.w+p.ph),a:al*(p.z>1.6?.8:1),sd:p.sd,hot,dark,id:p})}}
 // titik cahaya: debu, kunang-kunang, bokeh
 const dust=(seed,n)=>{const R=rng(seed);return Array.from({length:n},()=>({x:R(),y:R(),z:lerp(.5,2,R()),ph:R()*TAU,p2:R()*TAU,v:lerp(.5,1.5,R())}))};
 function drawDust(g,L,t,{c=CREAM,r=7,a=.7,vy=-12,vx=6,camx=0,box=[0,0,W,H],tw=1.7}={}){const [bx,by,bw,bh]=box;for(const p of L){const k=1/p.z,x=((p.x*bw+(vx*p.v*t-camx)*k+26*Math.sin(t*.6*p.v+p.ph))%bw+bw)%bw,y=((p.y*bh+vy*p.v*t*k+20*Math.cos(t*.5*p.v+p.p2))%bh+bh)%bh,e=cl(x/60)*cl((bw-x)/60)*cl(y/60)*cl((bh-y)/60);glow(g,bx+x,by+y,r*k*(1+.3*Math.sin(t*tw+p.ph)),c,a*e*(.55+.45*Math.sin(t*tw*p.v+p.p2)))}}
@@ -84,7 +91,7 @@ function stars(g,L,t,camx=0,a=1){for(const s of L){const x=((s.x-camx*.02)%(W*1.
 const mkRain=(seed,n)=>{const R=rng(seed);return Array.from({length:n},(_,i)=>({x:R()*(W+300),y:R()*1400,l:i%3,v:lerp(.9,1.15,R())}))};
 function rain(g,L,t,l,a=1,slant=.1){const N=[30,52,92][l],V=[1000,1500,2300][l];g.strokeStyle=`rgba(176,200,255,${[.2,.25,.2][l]*a})`;g.lineWidth=[1.3,1.9,2.8][l];g.lineCap='round';g.beginPath();for(const d of L)if(d.l===l){const y=(d.y+V*d.v*t)%1400-140,x=d.x-y*slant;g.moveTo(x,y);g.lineTo(x-N*slant,y+N)}g.stroke()}
 function lightRays(g,x,y,r,n,t,c,a){g.save();g.globalCompositeOperation='lighter';g.translate(x,y);for(let i=0;i<n;i++){const an=i/n*TAU+t*.12+(i*7%5)*.13,w=.035+.05*((i*13%7)/7),l=r*(.6+.4*((i*11%5)/5))*(1+.06*Math.sin(t*3+i));g.save();g.rotate(an);g.fillStyle=grad(g,0,0,l,0,[0,rgb(c,a*.5)],[.35,rgb(c,a*.2)],[1,rgb(c,0)]);g.beginPath();g.moveTo(0,0);g.lineTo(l,-l*w);g.lineTo(l,l*w);g.fill();g.restore()}g.restore()}
-function bird(g,x,y,s,ph,a,dir=1){g.save();g.globalAlpha*=a;g.translate(x,y);g.scale(s*dir,s);const f=Math.sin(ph);g.fillStyle='#fff6fb';g.beginPath();g.moveTo(-3,0);g.quadraticCurveTo(-12,-14*f-5,-22,-18*f);g.quadraticCurveTo(-10,-4*f+2,0,4);g.quadraticCurveTo(10,-4*f+2,22,-18*f);g.quadraticCurveTo(12,-14*f-5,3,0);g.fill();g.fillStyle='#e8d6f2';g.beginPath();g.moveTo(-4,0);g.lineTo(13,1);g.lineTo(-3,6);g.lineTo(-12,4);g.fill();g.restore()}
+function bird(g,x,y,s,ph,a,dir=1){CT.birds+=a;g.save();g.globalAlpha*=a;g.translate(x,y);g.scale(s*dir,s);const f=Math.sin(ph);g.fillStyle='#fff6fb';g.beginPath();g.moveTo(-3,0);g.quadraticCurveTo(-12,-14*f-5,-22,-18*f);g.quadraticCurveTo(-10,-4*f+2,0,4);g.quadraticCurveTo(10,-4*f+2,22,-18*f);g.quadraticCurveTo(12,-14*f-5,3,0);g.fill();g.fillStyle='#e8d6f2';g.beginPath();g.moveTo(-4,0);g.lineTo(13,1);g.lineTo(-3,6);g.lineTo(-12,4);g.fill();g.restore()}
 
 // ---------- sentuhan akhir: bloom, vinyet ----------
 const q1=layer(W/4,H/4),q2=layer(W/4,H/4);
@@ -127,4 +134,4 @@ function pageTurn(g,img,u,t,no,title){ // img = adegan lama; u 0..1
   const a0=[fx(0),0],a1=[fx(H),H],lift=90*Math.sin(Math.PI*cl(u));g.save();g.shadowColor='rgba(2,3,20,.6)';g.shadowBlur=70;g.shadowOffsetX=24;g.beginPath();g.moveTo(...a0);g.quadraticCurveTo(a0[0]+back*.5,-lift*1.3,a0[0]+back,-lift*.3);g.quadraticCurveTo(a0[0]+back*1.03,H*.5,a1[0]+back*.94,H+lift*.4);g.quadraticCurveTo(a1[0]+back*.5,H+lift*.2,...a1);g.closePath();
   g.fillStyle=grad(g,f-40,0,f+back,0,[0,'#b9a6d8'],[.1,'#f2e6f6'],[.3,'#ffffff'],[.62,'#fbeef6'],[1,'#d9c6e6']);g.fill();g.shadowColor='transparent';g.clip();g.strokeStyle='rgba(138,126,190,.28)';g.lineWidth=4;g.lineCap='round';for(let i=0;i<13;i++){const y=90+i*76;g.beginPath();for(let k=0;k<=26;k++){const X=fx(y)+back*(.1+.8*k/26)*(i%5===4?.6:1);(k*3+i*5)%9===0?g.moveTo(X,y):g.lineTo(X,y+6*Math.sin(k*2.1+i))}g.stroke()}
   g.restore()}
-module.exports={createCanvas,W,H,FPS,TAU,rng,cl,lerp,ease,out,sine,bump,mix,rgb,ROSE,ICE,CREAM,LILAC,GOLD,NIGHT,layer,wipe,glow,grad,rect,path,STAND,mixPose,ik,heart,hero,page,drift,drawDrift,dust,drawDust,mkStars,stars,mkRain,rain,lightRays,bird,post,blurTo,tear,titlePage,pageTurn};
+module.exports={CT,catat,createCanvas,W,H,FPS,TAU,rng,cl,lerp,ease,out,sine,bump,mix,rgb,ROSE,ICE,CREAM,LILAC,GOLD,NIGHT,layer,wipe,glow,grad,rect,path,STAND,mixPose,ik,heart,hero,page,drift,drawDrift,dust,drawDust,mkStars,stars,mkRain,rain,lightRays,bird,post,blurTo,tear,titlePage,pageTurn};

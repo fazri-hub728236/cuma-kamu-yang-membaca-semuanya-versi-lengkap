@@ -8,6 +8,8 @@
 
 **Pergantian bab:** halaman buku raksasa membalik menutupi layar, lalu judul bab muncul, di jeda narasi sekitar 3 detik.
 
+**Suara:** setiap adegan punya suara latar dan efek suara sendiri; tidak ada adegan yang hanya berisi narasi dan musik. Lapisan ini sekitar -31 LUFS, turun lagi 5 dB saat ada narasi, menyambung halus antaradegan, dan waktunya diambil dari kode gambar. `suara.py` berhenti dengan pesan kesalahan bila ada adegan tanpa suara atau terlalu pelan. Semua suara dibuat sendiri, tanpa rekaman berhak cipta.
+
 ## Ringkasan
 
 | # | Waktu | Durasi | Bab | Adegan |
@@ -65,6 +67,8 @@
 - **Partikel:** Halaman buku, percikan hujan
 - **Kamera:** Crane turun dari atas kota lalu maju perlahan ke karakter
 - **Efek khusus:** Kilat jauh di 4,3 dtk; di "seluruh hidupmu" (9,4 dtk) halaman meledak melingkar dan cincin cahaya menyapu jalan
+- **Suara latar:** hujan jalanan, gumam kota, mobil lewat, kerumunan samar
+- **Efek suara:** guntur jauh (kilat 4,3 dtk), gemerisik tiap halaman berbalik, desir kamera, detak jantung, lonceng + kilau + desir di ledakan halaman (9,4 dtk)
 
 ### 2. Yang Mereka Lihat (0:11,9 - 0:29,9)
 
@@ -75,6 +79,8 @@
 - **Partikel:** Konfeti dan bokeh hangat; lalu debu cahaya bulan, halaman kusut, air mata
 - **Kamera:** Geser pelan di kafe, lalu maju pelan ke pojok kamar
 - **Efek khusus:** HALAMAN ROBEK di 18,9 dtk; hati meredup saat "menahan tangis"; garis cahaya pintu dan bayangan lewat saat "nggak ada yang bangun"
+- **Suara latar:** keramaian kafe dan cangkir; lalu hujan dari balik jendela, angin di tirai, dengung lampu
+- **Efek suara:** robekan kertas (18,9 dtk), dua potongan halaman mengepak, jam berdetik tiap detik, tetes air mata, detak jantung pelan, pintu dan langkah di lorong
 
 ### 3. Tangga Buku (0:29,9 - 0:47,7)
 
@@ -85,6 +91,8 @@
 - **Partikel:** Halaman jatuh dari punggung, kunang-kunang, debu cahaya
 - **Kamera:** Mengikuti dari samping dengan paralaks 6 lapis, lalu maju ke buku
 - **Efek khusus:** Semburan cahaya dan halaman jadi burung di "membaca ceritanya" (42,9 dtk); HALAMAN RAKSASA membalik + judul Bab 1 (44,7 dtk)
+- **Suara latar:** angin malam, gerimis, kota jauh, jangkrik, dengung lampu jalan
+- **Efek suara:** langkah di tiap anak tangga, halaman jatuh, tumpukan buku diletakkan, derit bangku, buku dibuka dan dibalik, kilau bintang jatuh, lonceng + kepak burung kertas (42,9 dtk), balikan halaman raksasa dan lonceng judul
 
 ## Bab 1
 
@@ -97,6 +105,8 @@
 - **Partikel:** Halaman melayang, bintang kertas
 - **Kamera:** Terbang melewati tangan-tangan, masuk ke dalam satu halaman
 - **Efek khusus:** Halaman menyala satu per satu mengikuti kata; hati bayi menyala pertama kali di "tangisan pertama"
+- **Suara latar:** angin lembut, dengung malam hangat, mainan gantung berdenting
+- **Efek suara:** gemerisik halaman yang menyala satu per satu, desir masuk ke halaman, denting kotak musik, detak jantung pertama di "tangisan pertama"
 
 ### 5. Belajar Diam (0:59,7 - 1:17,1)
 
@@ -107,6 +117,8 @@
 - **Partikel:** Air mata bercahaya, daun lalu salju
 - **Kamera:** Geser ke samping menembus dinding antarruang
 - **Efek khusus:** Bekas pelukan berupa siluet cahaya memudar di "menggendongmu"; gelombang suara tangis ditelan gelap di "belajar diam"
+- **Suara latar:** jam dinding, TV samar dari ruang sebelah, hujan lalu angin salju di jendela
+- **Efek suara:** tetes air mata, desir menembus dinding, daun bergeser, kilau pelukan yang memudar, redaman gelap di "belajar diam"
 
 ### 6. Nggak Apa-Apa (1:17,1 - 1:25,1)
 
@@ -117,6 +129,8 @@
 - **Partikel:** Serpihan dinding, bara api kertas
 - **Kamera:** Diam lalu mundur, memperlihatkan seluruh rumah yang runtuh
 - **Efek khusus:** Topeng senyum retak di "semuanya apa-apa"; getaran layar lembut
+- **Suara latar:** dengung rumah, air beriak, bara berderak
+- **Efek suara:** sendok dan piring, retakan dinding, serpihan jatuh, tetes air, retak topeng di "semuanya apa-apa"
 
 ### 7. Kursi yang Kosong (1:25,1 - 1:39,9)
 
@@ -127,6 +141,8 @@
 - **Partikel:** Kelopak, daun, lalu kunang-kunang
 - **Kamera:** Mengorbit pelan di sekitar bangku
 - **Efek khusus:** Siluetnya pecah menjadi kelopak di "berhenti datang"; semua lampu redup kecuali kursi di "kenapa"
+- **Suara latar:** taman malam, jangkrik, obrolan teman samar, kincir ria jauh
+- **Efek suara:** kelopak dan daun jatuh, klik lampu kursi padam, siluet pecah jadi kelopak, angin sepi di "kenapa"
 
 ### 8. Singgah di Beberapa Bab (1:39,9 - 1:56,4)
 
@@ -137,6 +153,8 @@
 - **Partikel:** Kelopak, not musik, lampion
 - **Kamera:** Melingkari pasangan, lalu naik
 - **Efek khusus:** Tiga kilasan halaman: tawa, lagu, ketakutan; tangan terlepas di "dia pergi" dan warna biru menghilang
+- **Suara latar:** sungai, kota jauh, angin jembatan
+- **Efek suara:** langkah dua orang, buku dibuka, kilau kunang lampion, kembang api jauh, tiga balikan halaman, detak jantung dua orang, desir pergi
 
 ### 9. Halaman Paling Hangat (1:56,4 - 2:07,3)
 
@@ -147,6 +165,8 @@
 - **Partikel:** Halaman emas terbang keluar, abu
 - **Kamera:** Mundur menjauh mengikuti halaman emas
 - **Efek khusus:** HALAMAN ROBEK dari buku di "membawa"; halaman gelap berdenyut merah di "baca ulang"
+- **Suara latar:** hujan mulai turun, angin jembatan, sungai
+- **Efek suara:** robekan halaman di "membawa", gemerisik halaman emas terbang, klik lampu padam satu per satu, detak berat di "baca ulang"
 
 ### 10. Yang Nanti Datang (2:07,3 - 2:23,3)
 
@@ -157,6 +177,8 @@
 - **Partikel:** Debu cahaya, kerikil jatuh
 - **Kamera:** Turun menembus bukit dalam potongan melintang
 - **Efek khusus:** Semua bayangan masa lalu menyala di "hampir runtuh"; HALAMAN RAKSASA + judul Bab 2 (140,2 dtk)
+- **Suara latar:** angin bukit, burung fajar samar, kain bendera berkibar
+- **Efek suara:** kerikil jatuh, desir turun menembus bukit, langkah jatuh-bangun, lonceng di "hampir runtuh", balikan halaman raksasa dan lonceng judul
 
 ## Bab 2
 
@@ -169,6 +191,8 @@
 - **Partikel:** Tetes air, gelembung, halaman basah
 - **Kamera:** Menyusup ke celah laci, lalu rendah di lantai
 - **Efek khusus:** Suara tangis terlihat sebagai gelombang cahaya yang ditelan arus air di "tenggelam"
+- **Suara latar:** dengung kamar malam, neon kamar mandi, keran mengalir
+- **Efek suara:** laci digeser, papan lantai berderit, gemerisik kertas disembunyikan, keran diputar, tetes air, napas air yang menelan suara di "tenggelam"
 
 ### 12. Senyum di Cermin (2:41,3 - 2:54,9)
 
@@ -179,6 +203,8 @@
 - **Partikel:** Percikan air, uap
 - **Kamera:** Maju pelan ke cermin
 - **Efek khusus:** Cermin retak halus di "memaksa tersenyum", lalu retakannya menutup kembali
+- **Suara latar:** keran pelan, hujan di jendela kecil, dengung lampu cermin
+- **Efek suara:** cipratan cuci muka, tetes dari dagu, retakan kaca halus di "memaksa tersenyum", kilau retakan menutup
 
 ### 13. Pesan yang Dihapus (2:54,9 - 3:12,8)
 
@@ -189,6 +215,8 @@
 - **Partikel:** Huruf cahaya yang rontok
 - **Kamera:** Dari atas tempat tidur, lalu mendekat ke layar
 - **Efek khusus:** Huruf pecah jadi debu tepat di tiap kata "huruf demi huruf"
+- **Suara latar:** kipas berputar, kota malam jauh, dengung kamar
+- **Efek suara:** ketukan huruf di ponsel, kilau gelembung pesan, huruf pecah satu per satu di "huruf demi huruf", detak jantung
 
 ### 14. Takut Jadi Beban (3:12,8 - 3:26,4)
 
@@ -199,6 +227,8 @@
 - **Partikel:** Batu melayang, debu, hujan
 - **Kamera:** Dari dekat ke sangat jauh
 - **Efek khusus:** Semua orang padam serentak di "benar-benar peduli"
+- **Suara latar:** angin berat, gumam kerumunan jauh, gemuruh awan
+- **Efek suara:** batu melayang dan jatuh, langkah menjauh, kerumunan padam serentak di "benar-benar peduli", detak sendiri
 
 ### 15. Pinggir Kasur (3:26,4 - 3:39,6)
 
@@ -209,6 +239,8 @@
 - **Partikel:** Debu cahaya, halaman kalender
 - **Kamera:** Orbit sangat pelan
 - **Efek khusus:** Baterai hatinya menyala tipis di "nggak punya tenaga"
+- **Suara latar:** jam dinding cepat, burung pagi lalu jangkrik bergantian, laut gelap pelan
+- **Efek suara:** lembar kalender, derit kasur, ombak di lantai, detak lemah di "nggak punya tenaga"
 
 ### 16. Tetap Berangkat (3:39,6 - 3:55,2)
 
@@ -219,6 +251,8 @@
 - **Partikel:** Percikan, halaman, uap kopi
 - **Kamera:** Mengikuti dari samping dengan paralaks kota
 - **Efek khusus:** Cahaya meledak dari pintu di "tetap berdiri"; bayangannya tampak jadi rantai halaman di "beratnya"
+- **Suara latar:** hujan pagi, lalu lintas, kereta lewat
+- **Efek suara:** derit kasur, pintu dibuka + semburan cahaya di "tetap berdiri", langkah basah, seretan rantai kertas, uap kopi
 
 ### 17. Luka yang Tak Terlihat (3:55,2 - 4:12,5)
 
@@ -229,6 +263,8 @@
 - **Partikel:** Serpihan cahaya dari retakan, kelopak layu
 - **Kamera:** Maju pelan ke dada
 - **Efek khusus:** Waktu berhenti di "nggak ada yang sadar"; HALAMAN RAKSASA + judul Bab 3 (249,4 dtk)
+- **Suara latar:** pesta teredam, musik samar tanpa melodi, gumam tamu
+- **Efek suara:** gelas berdenting, retakan cahaya, kelopak layu, waktu berhenti (desir terbalik) di "nggak ada yang sadar", balikan halaman raksasa dan lonceng judul
 
 ## Bab 3
 
@@ -241,6 +277,8 @@
 - **Partikel:** Pecahan cermin, halaman hitam
 - **Kamera:** Meluncur di lorong cermin
 - **Efek khusus:** Semua cermin menoleh bersamaan di "dirimu sendiri"
+- **Suara latar:** lorong bergema, angin tipis, dengung lampu
+- **Efek suara:** langkah bergema, kilau kaca, sosok lenyap satu per satu, semua cermin menoleh di "dirimu sendiri"
 
 ### 19. Ruang Arsip Kesalahan (4:22,7 - 4:35,8)
 
@@ -251,6 +289,8 @@
 - **Partikel:** Debu buku, halaman, tinta
 - **Kamera:** Naik vertikal menyusuri rak
 - **Efek khusus:** Tiap kata "setiap" menjatuhkan satu buku dengan hentakan cahaya
+- **Suara latar:** ruang perpustakaan besar, hujan di kaca atap, dengung lampu baca
+- **Efek suara:** empat buku jatuh tepat di tiap "setiap", gemerisik rak, goresan tinta, kereta jauh di "kesempatan"
 
 ### 20. Setiap Malam (4:35,8 - 4:49,8)
 
@@ -261,6 +301,8 @@
 - **Partikel:** Pusaran halaman, tetes tinta
 - **Kamera:** Berputar spiral mendekat
 - **Efek khusus:** Tinta menutup hati di "kamu yang salah"; cahaya hampir padam di "nggak cukup"
+- **Suara latar:** pusaran angin kertas, jam berdetik, api lilin
+- **Efek suara:** halaman berputar, tetes tinta, balikan halaman berulang, detak makin berat di "kamu yang salah"
 
 ### 21. Jendela Orang Lain (4:49,8 - 5:01,2)
 
@@ -271,6 +313,8 @@
 - **Partikel:** Konfeti, hati kecil, lampu bokeh
 - **Kamera:** Geser di deretan jendela
 - **Efek khusus:** Tiga jendela menyala di "bahagia", "dicintai", "berhasil"
+- **Suara latar:** hujan di jendela, kota jauh
+- **Efek suara:** tiga jendela menyala dengan lonceng kecil di "bahagia", "dicintai", "berhasil"; tawa teredam, konfeti, tepuk tangan jauh
 
 ### 22. Cuma Satu Halaman (5:01,2 - 5:13,2)
 
@@ -281,6 +325,8 @@
 - **Partikel:** Halaman berbalik, debu cahaya
 - **Kamera:** Mundur naik memperlihatkan seluruh kota
 - **Efek khusus:** Seluruh kota berbalik seperti halaman di "satu halaman mereka"
+- **Suara latar:** angin atap, kota malam, jangkrik jauh
+- **Efek suara:** kota berbalik seperti halaman raksasa di "satu halaman mereka", gemerisik beruntun, desir naik
 
 ### 23. Tetap Sendirian (5:13,2 - 5:23,6)
 
@@ -291,6 +337,8 @@
 - **Partikel:** Hujan, halaman jatuh
 - **Kamera:** Memutar dari atas
 - **Efek khusus:** Gelombang gelap menyapu kota di "merasa sendirian"
+- **Suara latar:** hujan, kota yang makin senyap, pesawat jauh
+- **Efek suara:** klik lampu padam bergelombang, halaman jatuh, desir gelap di "merasa sendirian", detak sendiri
 
 ### 24. Pelukan yang Belum Pernah (5:23,6 - 5:37,4)
 
@@ -301,6 +349,8 @@
 - **Partikel:** Halaman melingkari keduanya, cahaya
 - **Kamera:** Mengorbit dua sosok
 - **Efek khusus:** Percikan di antara jari di "memelukmu"; HALAMAN RAKSASA + judul Bab 4 (334,3 dtk)
+- **Suara latar:** gumam kerumunan samar, air tenang, angin
+- **Efek suara:** halaman melingkar, kilau di antara jari di "memelukmu", detak dua hati, balikan halaman raksasa dan lonceng judul
 
 ## Bab 4
 
@@ -313,6 +363,8 @@
 - **Partikel:** Halaman, kunang-kunang
 - **Kamera:** Terbang mundur tinggi di sepanjang jalan
 - **Efek khusus:** Hati menyala terang di "justru karena itu"; jejak kaki menyala sampai cakrawala
+- **Suara latar:** aurora berdengung lembut, angin padang, jangkrik
+- **Efek suara:** halaman terbentang beruntun, jejak kaki menyala berdenting, desir terbang mundur, lonceng di "justru karena itu"
 
 ### 26. Tiga Hari yang Berat (5:55,2 - 6:10,2)
 
@@ -323,6 +375,8 @@
 - **Partikel:** Uap, air mata, debu cahaya
 - **Kamera:** Geser antarpanel berkedalaman
 - **Efek khusus:** Tiap panel menyala saat disebut, lalu menjadi batu pijakan
+- **Suara latar:** hujan; jangkrik malam; burung pagi (bergantian tiap panel)
+- **Efek suara:** sendok di piring, tetes di bantal, tirai dibuka, desir antarpanel, batu pijakan terkunci
 
 ### 27. Ternyata Kamu Lewati (6:10,2 - 6:26,3)
 
@@ -333,6 +387,8 @@
 - **Partikel:** Halaman menyusun diri, hujan
 - **Kamera:** Dari dekat lalu mundur lebar
 - **Efek khusus:** Awan terbelah dan cahaya jatuh di "kamu lewati juga"
+- **Suara latar:** badai, hujan deras, angin jurang
+- **Efek suara:** guntur, gemerisik halaman menyusun jembatan, langkah pertama, lonceng + cahaya di "kamu lewati juga"
 
 ### 28. Satu Jam Lagi (6:26,3 - 6:41,3)
 
@@ -343,6 +399,8 @@
 - **Partikel:** Debu emas, halaman, percikan
 - **Kamera:** Mengikuti sambil bergetar halus
 - **Efek khusus:** Jam berdentang cahaya di tiap "satu jam lagi"; garis akhir menyala di "kamu lewati"
+- **Suara latar:** roda jam raksasa, angin tinggi
+- **Efek suara:** detik besar, langkah gemetar, tersandung dan bangun, dentang jam di tiap "satu jam lagi", lonceng di "kamu lewati"
 
 ### 29. Panggung Kosong (6:41,3 - 6:51,4)
 
@@ -353,6 +411,8 @@
 - **Partikel:** Debu cahaya, kelopak
 - **Kamera:** Dari belakang karakter ke arah kursi
 - **Efek khusus:** Lampu sorot menyala di "aku yang bilang"
+- **Suara latar:** ruang teater kosong, tirai bergeser, dengung lampu sorot
+- **Efek suara:** langkah di panggung kayu, sakelar lampu sorot di "aku yang bilang", debu berkilau, detak pelan
 
 ### 30. Kamu Hebat (6:51,4 - 7:00,8)
 
@@ -363,6 +423,8 @@
 - **Partikel:** Konfeti, kelopak, halaman emas
 - **Kamera:** Naik perlahan melingkar
 - **Efek khusus:** LEDAKAN CAHAYA di "kamu hebat"; HALAMAN RAKSASA + judul Bab 5 (417,7 dtk)
+- **Suara latar:** ruang teater hangat, penonton bergerak
+- **Efek suara:** tepuk tangan lembut, konfeti dan halaman emas, lonceng + kilau besar di "kamu hebat", balikan halaman raksasa dan lonceng judul
 
 ## Bab 5
 
@@ -375,6 +437,8 @@
 - **Partikel:** Kunang-kunang, tetes hujan
 - **Kamera:** Maju ke pintu rumah
 - **Efek khusus:** Kata-kata lembutnya menjadi selimut cahaya di "kamu nggak sendirian"
+- **Suara latar:** hujan di atap, perapian berderak
+- **Efek suara:** langkah basah datang, pintu rumah, selimut dibentangkan di "kamu nggak sendirian", detak hangat
 
 ### 32. Untuk Dirimu Sendiri (7:13,9 - 7:27,4)
 
@@ -385,6 +449,8 @@
 - **Partikel:** Hujan, bintang jatuh
 - **Kamera:** Dari rumah ke langit
 - **Efek khusus:** Rasi bintang membentuk hati di "self-compassion"
+- **Suara latar:** hujan di luar, angin malam
+- **Efek suara:** tetes dari talang, langkah kecil, bintang jatuh, bintang berdenting membentuk hati di "self-compassion"
 
 ### 33. Kelembutan yang Sama (7:27,4 - 7:40,9)
 
@@ -395,6 +461,8 @@
 - **Partikel:** Kelopak, debu hangat
 - **Kamera:** Cermin ke cermin, menyeberang kiri ke kanan
 - **Efek khusus:** Dua adegan menyatu di "orang yang kamu sayangi"
+- **Suara latar:** hujan reda, jam pelan, kamar hangat
+- **Efek suara:** dua kali selimut dibentangkan, kelopak jatuh, desir menyatu di "orang yang kamu sayangi", lonceng lembut
 
 ### 34. Tangan di Dada (7:40,9 - 7:53,5)
 
@@ -405,6 +473,8 @@
 - **Partikel:** Debu cahaya berdenyut
 - **Kamera:** Maju sangat pelan ke hati
 - **Efek khusus:** Gelombang cahaya tiap detak mulai "detaknya"; setiap malam gelap ikut menyala
+- **Suara latar:** angin sangat pelan, malam tenang
+- **Efek suara:** detak jantung jelas mengikuti cahaya sejak "detaknya", kilau tiap malam lama menyala, gemerisik halaman jauh
 
 ### 35. Maaf Ya (7:53,5 - 8:03,7)
 
@@ -415,6 +485,8 @@
 - **Partikel:** Serbuk bunga, kunang-kunang
 - **Kamera:** Mengikuti ritme napas
 - **Efek khusus:** Tinta gelap luruh dari hati di "maaf ya"
+- **Suara latar:** padang rumput bernapas, jangkrik, angin
+- **Efek suara:** tarikan dan hembusan napas angin di "tarik nafas", rumput tersibak saat berlutut, tinta luruh menetes di "maaf ya", lonceng kecil
 
 ### 36. Aku Masih di Sini (8:03,7 - 8:15,9)
 
@@ -425,6 +497,8 @@
 - **Partikel:** Kunang-kunang, halaman
 - **Kamera:** Mengorbit pelukan
 - **Efek khusus:** Hati mereka menyatu dan menyala di "nggak akan ninggalin"
+- **Suara latar:** padang malam, jangkrik, angin
+- **Efek suara:** kain saat berpelukan, dua detak menjadi satu di "nggak akan ninggalin", halaman besar jatuh dan ditahan
 
 ### 37. Kamu Pantas Ditemani (8:15,9 - 8:29,2)
 
@@ -435,6 +509,8 @@
 - **Partikel:** Debu hangat, kelopak
 - **Kamera:** Mundur memperlihatkan banyak orang
 - **Efek khusus:** Halaman berat jadi ringan dan bercahaya di "ditemani"; HALAMAN RAKSASA + judul Penutup (506,0 dtk)
+- **Suara latar:** ruang hangat, hujan di jendela, gumam lembut
+- **Efek suara:** langkah orang datang, tangan menahan kertas, halaman terangkat berkilau di "ditemani", balikan halaman raksasa dan lonceng judul
 
 ## Penutup
 
@@ -447,6 +523,8 @@
 - **Partikel:** Daun, salju, kelopak
 - **Kamera:** Mengikuti panjang dari samping
 - **Efek khusus:** Tiap kata "setiap" membalik latar seperti halaman
+- **Suara latar:** peron, kereta lewat, orang lalu-lalang
+- **Efek suara:** langkah dua orang, balikan halaman tepat di tiap "setiap", daun, salju, tetes, burung pagi
 
 ### 39. Belum Ditulis (8:46,6 - 9:04,5)
 
@@ -457,6 +535,8 @@
 - **Partikel:** Halaman kosong, huruf cahaya
 - **Kamera:** Terbang rendah di atas ladang halaman
 - **Efek khusus:** Tulisan cahaya merambat di "belum selesai"; sosok itu tetap duduk di "memilih tinggal"
+- **Suara latar:** angin menjelang fajar, burung jauh, ladang kertas
+- **Efek suara:** goresan pena cahaya, gemerisik ladang halaman, bunga tumbuh berkilau, langkah datang dan duduk di "memilih tinggal"
 
 ### 40. Menunggu di Sana (9:04,5 - 9:19,9)
 
@@ -467,6 +547,8 @@
 - **Partikel:** Kelopak, burung kertas
 - **Kamera:** Maju panjang di sepanjang jalan
 - **Efek khusus:** Pohon mekar serentak di "lebih bahagia"
+- **Suara latar:** burung pagi, angin lembut, daun
+- **Efek suara:** kain saat memeluk, kepak burung kertas, langkah di jalan, pohon mekar berkilau di "lebih bahagia"
 
 ### 41. Peluk Dirimu (9:19,9 - 9:36,5)
 
@@ -477,3 +559,5 @@
 - **Partikel:** Kelopak, burung, debu emas
 - **Kamera:** Mundur sangat lebar, lalu tenang
 - **Efek khusus:** LEDAKAN CAHAYA TERAKHIR di "bertahanlah"; satu kelopak mendarat di hati, lalu memudar bersama musik
+- **Suara latar:** burung fajar, angin padang hangat
+- **Efek suara:** halaman terakhir dibalik, lonceng + kilau terbesar di "bertahanlah", kepak ribuan burung kertas, detak terakhir, kelopak mendarat, lalu memudar

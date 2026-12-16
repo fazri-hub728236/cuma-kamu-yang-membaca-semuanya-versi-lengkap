@@ -1,5 +1,5 @@
 // Adegan 1: Di Tengah Kota (0 - 11,9). Kota 3D dari versi pendek, disusun ulang untuk layar lebar.
-const {createCanvas,lightRays,out}=require('../lib.js');
+const {createCanvas,lightRays,out,catat}=require('../lib.js');
 const W=1920,H=1080,FPS=30,DUR=11.9,TAU=Math.PI*2;
 let seed=77; const R=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
 const rr=(a,b)=>a+(b-a)*R(), pick=a=>a[Math.floor(R()*a.length)];
@@ -159,7 +159,7 @@ function page(g,C,a,t,o,zoomK){const p=pr(C,o.x,o.y,o.z);if(p.D<1.5||o.al<=0)ret
   const kf=ease((dd-.24-.5*h/h0.s)/.42),kb=lerp(ease((dd-.1)/.3),ease((dd-.2)/.25),cl(zoomK*2.2)),keep=lerp(kf,kb,ease((o.z+.25)/.5));
   const near=cl((1.9-p.D)/1),al=o.al*keep*(1-near)*lerp(1,.72,cl((p.D-14)/10));if(al<=.01)return;
   glow(g,p.x,p.y,h*1.65,[255,196,224],lerp(.16,.1,zoomK)*al*(a.burst?.6:1));
-  const tw=Math.cos(t*a.r2+a.ph),rot=a.r1+.35*Math.sin(t*.9+a.p2),sx=Math.sign(tw||1)*Math.max(.2,Math.abs(tw));
+  const tw=Math.cos(t*a.r2+a.ph);catat(g,a,p.x,p.y,h,tw,al);const rot=a.r1+.35*Math.sin(t*.9+a.p2),sx=Math.sign(tw||1)*Math.max(.2,Math.abs(tw));
   g.save();g.globalAlpha=al;g.translate(p.x,p.y);g.rotate(rot);g.transform(sx,.22*Math.sin(t*a.r2+a.ph),0,.9+.1*Math.sin(t+a.ph),0,0);
   const q=g.createLinearGradient(-w/2,-h/2,w/2,h/2);q.addColorStop(0,'#f6f0fb');q.addColorStop(.6,'#eadff2');q.addColorStop(1,'#c9b6df');g.fillStyle=q;
   g.beginPath();g.moveTo(-w/2,-h/2);g.quadraticCurveTo(0,-h/2-h*.045,w/2,-h/2);g.quadraticCurveTo(w/2+w*.05,0,w/2,h/2);g.quadraticCurveTo(0,h/2-h*.05,-w/2,h/2);
@@ -214,4 +214,5 @@ function frame(t){
   drops(o,t,2,1-.5*f);
   const V=o.createRadialGradient(960,540,520,960,540,1250);V.addColorStop(0,'rgba(4,7,24,0)');V.addColorStop(1,'rgba(4,7,24,.6)');o.fillStyle=V;o.fillRect(0,0,W,H);
   return Ob}
-module.exports={frame:t=>{frame(Math.max(0,t));return {L:Ob,post:{bloom:.2,vig:.35}}}};
+module.exports={suara(){const k=[{t:4.25,j:'kilat',k:.7},{t:4.52,j:'kilat',k:1},{t:BT,j:'ledakan',k:1},{t:.2,d:5.4,j:'gerak',k:.8},{t:5.2,d:4,j:'gerak',k:.6}];
+  for(let i=2;i<5;i++){const t=(Math.PI/2+i*TAU)/2.6;if(Math.abs(t-BT)>.5)k.push({t,j:'detak',k:t>BT?1:.55+.15*(i-2)})}return k},frame:t=>{frame(Math.max(0,t));return {L:Ob,post:{bloom:.2,vig:.35}}}};

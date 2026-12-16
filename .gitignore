@@ -2,3 +2,4 @@ node_modules/
 *.mkv
 *.mp3
 /kerja/
+__pycache__/

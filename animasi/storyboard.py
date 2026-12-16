@@ -43,6 +43,49 @@ S='''0|Pembuka|Di Tengah Kota|Jalan kota malam hari yang lebar, hujan deras. Rat
 526.6|Penutup|Belum Ditulis|Halaman-halaman kosong terbentang seperti ladang; ia menulis dengan cahaya. Sosok lembut datang, membaca sampai habis, lalu duduk di sampingnya.|Langit menjelang fajar, bunga tumbuh|Halaman kosong, huruf cahaya|Terbang rendah di atas ladang halaman|Tulisan cahaya merambat di "belum selesai"; sosok itu tetap duduk di "memilih tinggal"
 544.5|Penutup|Menunggu di Sana|Ia memeluk dirinya. Di ujung jalan, versi dirinya yang lebih tenang melambaikan tangan di bawah pohon berbunga.|Matahari hampir terbit, awan merah muda, burung|Kelopak, burung kertas|Maju panjang di sepanjang jalan|Pohon mekar serentak di "lebih bahagia"
 559.9|Penutup|Peluk Dirimu|Ia membalik halaman terakhir dan ternyata masih ada halaman baru. Matahari terbit; pelukan; semua halaman menjadi burung. Penutup dengan hati Peluk Pelan.|Matahari terbit, rumput dan bunga tumbuh|Kelopak, burung, debu emas|Mundur sangat lebar, lalu tenang|LEDAKAN CAHAYA TERAKHIR di "bertahanlah"; satu kelopak mendarat di hati, lalu memudar bersama musik'''
+# suara latar | efek suara, satu baris per adegan (wajib ada untuk semua adegan)
+SU='''hujan jalanan, gumam kota, mobil lewat, kerumunan samar|guntur jauh (kilat 4,3 dtk), gemerisik tiap halaman berbalik, desir kamera, detak jantung, lonceng + kilau + desir di ledakan halaman (9,4 dtk)
+keramaian kafe dan cangkir; lalu hujan dari balik jendela, angin di tirai, dengung lampu|robekan kertas (18,9 dtk), dua potongan halaman mengepak, jam berdetik tiap detik, tetes air mata, detak jantung pelan, pintu dan langkah di lorong
+angin malam, gerimis, kota jauh, jangkrik, dengung lampu jalan|langkah di tiap anak tangga, halaman jatuh, tumpukan buku diletakkan, derit bangku, buku dibuka dan dibalik, kilau bintang jatuh, lonceng + kepak burung kertas (42,9 dtk), balikan halaman raksasa dan lonceng judul
+angin lembut, dengung malam hangat, mainan gantung berdenting|gemerisik halaman yang menyala satu per satu, desir masuk ke halaman, denting kotak musik, detak jantung pertama di "tangisan pertama"
+jam dinding, TV samar dari ruang sebelah, hujan lalu angin salju di jendela|tetes air mata, desir menembus dinding, daun bergeser, kilau pelukan yang memudar, redaman gelap di "belajar diam"
+dengung rumah, air beriak, bara berderak|sendok dan piring, retakan dinding, serpihan jatuh, tetes air, retak topeng di "semuanya apa-apa"
+taman malam, jangkrik, obrolan teman samar, kincir ria jauh|kelopak dan daun jatuh, klik lampu kursi padam, siluet pecah jadi kelopak, angin sepi di "kenapa"
+sungai, kota jauh, angin jembatan|langkah dua orang, buku dibuka, kilau kunang lampion, kembang api jauh, tiga balikan halaman, detak jantung dua orang, desir pergi
+hujan mulai turun, angin jembatan, sungai|robekan halaman di "membawa", gemerisik halaman emas terbang, klik lampu padam satu per satu, detak berat di "baca ulang"
+angin bukit, burung fajar samar, kain bendera berkibar|kerikil jatuh, desir turun menembus bukit, langkah jatuh-bangun, lonceng di "hampir runtuh", balikan halaman raksasa dan lonceng judul
+dengung kamar malam, neon kamar mandi, keran mengalir|laci digeser, papan lantai berderit, gemerisik kertas disembunyikan, keran diputar, tetes air, napas air yang menelan suara di "tenggelam"
+keran pelan, hujan di jendela kecil, dengung lampu cermin|cipratan cuci muka, tetes dari dagu, retakan kaca halus di "memaksa tersenyum", kilau retakan menutup
+kipas berputar, kota malam jauh, dengung kamar|ketukan huruf di ponsel, kilau gelembung pesan, huruf pecah satu per satu di "huruf demi huruf", detak jantung
+angin berat, gumam kerumunan jauh, gemuruh awan|batu melayang dan jatuh, langkah menjauh, kerumunan padam serentak di "benar-benar peduli", detak sendiri
+jam dinding cepat, burung pagi lalu jangkrik bergantian, laut gelap pelan|lembar kalender, derit kasur, ombak di lantai, detak lemah di "nggak punya tenaga"
+hujan pagi, lalu lintas, kereta lewat|derit kasur, pintu dibuka + semburan cahaya di "tetap berdiri", langkah basah, seretan rantai kertas, uap kopi
+pesta teredam, musik samar tanpa melodi, gumam tamu|gelas berdenting, retakan cahaya, kelopak layu, waktu berhenti (desir terbalik) di "nggak ada yang sadar", balikan halaman raksasa dan lonceng judul
+lorong bergema, angin tipis, dengung lampu|langkah bergema, kilau kaca, sosok lenyap satu per satu, semua cermin menoleh di "dirimu sendiri"
+ruang perpustakaan besar, hujan di kaca atap, dengung lampu baca|empat buku jatuh tepat di tiap "setiap", gemerisik rak, goresan tinta, kereta jauh di "kesempatan"
+pusaran angin kertas, jam berdetik, api lilin|halaman berputar, tetes tinta, balikan halaman berulang, detak makin berat di "kamu yang salah"
+hujan di jendela, kota jauh|tiga jendela menyala dengan lonceng kecil di "bahagia", "dicintai", "berhasil"; tawa teredam, konfeti, tepuk tangan jauh
+angin atap, kota malam, jangkrik jauh|kota berbalik seperti halaman raksasa di "satu halaman mereka", gemerisik beruntun, desir naik
+hujan, kota yang makin senyap, pesawat jauh|klik lampu padam bergelombang, halaman jatuh, desir gelap di "merasa sendirian", detak sendiri
+gumam kerumunan samar, air tenang, angin|halaman melingkar, kilau di antara jari di "memelukmu", detak dua hati, balikan halaman raksasa dan lonceng judul
+aurora berdengung lembut, angin padang, jangkrik|halaman terbentang beruntun, jejak kaki menyala berdenting, desir terbang mundur, lonceng di "justru karena itu"
+hujan; jangkrik malam; burung pagi (bergantian tiap panel)|sendok di piring, tetes di bantal, tirai dibuka, desir antarpanel, batu pijakan terkunci
+badai, hujan deras, angin jurang|guntur, gemerisik halaman menyusun jembatan, langkah pertama, lonceng + cahaya di "kamu lewati juga"
+roda jam raksasa, angin tinggi|detik besar, langkah gemetar, tersandung dan bangun, dentang jam di tiap "satu jam lagi", lonceng di "kamu lewati"
+ruang teater kosong, tirai bergeser, dengung lampu sorot|langkah di panggung kayu, sakelar lampu sorot di "aku yang bilang", debu berkilau, detak pelan
+ruang teater hangat, penonton bergerak|tepuk tangan lembut, konfeti dan halaman emas, lonceng + kilau besar di "kamu hebat", balikan halaman raksasa dan lonceng judul
+hujan di atap, perapian berderak|langkah basah datang, pintu rumah, selimut dibentangkan di "kamu nggak sendirian", detak hangat
+hujan di luar, angin malam|tetes dari talang, langkah kecil, bintang jatuh, bintang berdenting membentuk hati di "self-compassion"
+hujan reda, jam pelan, kamar hangat|dua kali selimut dibentangkan, kelopak jatuh, desir menyatu di "orang yang kamu sayangi", lonceng lembut
+angin sangat pelan, malam tenang|detak jantung jelas mengikuti cahaya sejak "detaknya", kilau tiap malam lama menyala, gemerisik halaman jauh
+padang rumput bernapas, jangkrik, angin|tarikan dan hembusan napas angin di "tarik nafas", rumput tersibak saat berlutut, tinta luruh menetes di "maaf ya", lonceng kecil
+padang malam, jangkrik, angin|kain saat berpelukan, dua detak menjadi satu di "nggak akan ninggalin", halaman besar jatuh dan ditahan
+ruang hangat, hujan di jendela, gumam lembut|langkah orang datang, tangan menahan kertas, halaman terangkat berkilau di "ditemani", balikan halaman raksasa dan lonceng judul
+peron, kereta lewat, orang lalu-lalang|langkah dua orang, balikan halaman tepat di tiap "setiap", daun, salju, tetes, burung pagi
+angin menjelang fajar, burung jauh, ladang kertas|goresan pena cahaya, gemerisik ladang halaman, bunga tumbuh berkilau, langkah datang dan duduk di "memilih tinggal"
+burung pagi, angin lembut, daun|kain saat memeluk, kepak burung kertas, langkah di jalan, pohon mekar berkilau di "lebih bahagia"
+burung fajar, angin padang hangat|halaman terakhir dibalik, lonceng + kilau terbesar di "bertahanlah", kepak ribuan burung kertas, detak terakhir, kelopak mendarat, lalu memudar'''
+SU=[x.split('|') for x in SU.split('\n')];assert len(SU)==len(S.split('\n')) and all(len(x)==2 and min(map(len,x))>8 for x in SU)
 T=json.load(open('../Transkrip.json',encoding='utf8'));W=[w for s in T['segments'] for w in s['words']]
 R=[r.split('|') for r in S.split('\n')];assert all(len(r)==8 for r in R)
 st=[round(round(float(r[0])*30)/30,3) for r in R]+[END]
@@ -50,14 +93,14 @@ m=lambda t:f'{int(t//60)}:{t%60:04.1f}'.replace('.',',')
 J=[];used=0;o=['# Storyboard: Cuma Kamu yang Membaca Semuanya (Versi Lengkap)','',f'1920x1080, 30 fps, {m(END)} (mengikuti panjang `Audio Final.wav`). {len(R)} adegan, waktu dalam menit:detik.','',
 '**Gaya:** karakter putih sederhana dengan hati merah muda bercahaya, malam biru-ungu, hujan, halaman beterbangan, cahaya lembut. Semakin ke akhir, warnanya semakin hangat.','',
 '**Aturan tiap adegan:** latar hidup + partikel + gerak kamera, selalu bersamaan; satu efek khusus tepat di kata kuncinya; wajah dan hati tidak tertutup; bagian bawah (y 860-990) dijaga cukup tenang untuk caption nanti.','',
-'**Pergantian bab:** halaman buku raksasa membalik menutupi layar, lalu judul bab muncul, di jeda narasi sekitar 3 detik.','','## Ringkasan','','| # | Waktu | Durasi | Bab | Adegan |','|---|---|---|---|---|']
+'**Pergantian bab:** halaman buku raksasa membalik menutupi layar, lalu judul bab muncul, di jeda narasi sekitar 3 detik.','','**Suara:** setiap adegan punya suara latar dan efek suara sendiri; tidak ada adegan yang hanya berisi narasi dan musik. Lapisan ini sekitar -31 LUFS, turun lagi 5 dB saat ada narasi, menyambung halus antaradegan, dan waktunya diambil dari kode gambar. `suara.py` berhenti dengan pesan kesalahan bila ada adegan tanpa suara atau terlalu pelan. Semua suara dibuat sendiri, tanpa rekaman berhak cipta.','','## Ringkasan','','| # | Waktu | Durasi | Bab | Adegan |','|---|---|---|---|---|']
 for i,r in enumerate(R): o.append(f'| {i+1} | {m(st[i])} - {m(st[i+1])} | {st[i+1]-st[i]:.1f} dtk'.replace('.',',')+f' | {r[1]} | {r[2]} |')
 cur=''
 for i,r in enumerate(R):
     a,b=st[i],st[i+1];ws=[w for w in W if a<=(w['start']+w['end'])/2<b];used+=len(ws);txt=' '.join(w['word'] for w in ws).replace(' -','-')
     J.append({'no':i+1,'mulai':a,'selesai':b,'bab':r[1],'judul':r[2],'narasi':txt})
     if r[1]!=cur:o+=['',f'## {r[1]}'];cur=r[1]
-    o+=['',f'### {i+1}. {r[2]} ({m(a)} - {m(b)})','',f'> {txt}','',f'- **Visual:** {r[3]}',f'- **Latar hidup:** {r[4]}',f'- **Partikel:** {r[5]}',f'- **Kamera:** {r[6]}',f'- **Efek khusus:** {r[7]}']
+    o+=['',f'### {i+1}. {r[2]} ({m(a)} - {m(b)})','',f'> {txt}','',f'- **Visual:** {r[3]}',f'- **Latar hidup:** {r[4]}',f'- **Partikel:** {r[5]}',f'- **Kamera:** {r[6]}',f'- **Efek khusus:** {r[7]}',f'- **Suara latar:** {SU[i][0]}',f'- **Efek suara:** {SU[i][1]}']
     cut=[w['word'] for w in W if w['start']<b-.05<w['end']-.1]
     if cut:print('batas memotong kata',i+1,b,cut)
 assert used==len(W)

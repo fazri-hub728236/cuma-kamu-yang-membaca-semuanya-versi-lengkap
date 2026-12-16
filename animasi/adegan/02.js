@@ -80,6 +80,10 @@ function kamar(g,t){ // t lokal adegan; kamar dibuka sekitar 7
   cam(g,cx,cy,z,1.25);g.save();g.translate(0,0);drawDrift(g,pg,t,{size:78,vy:24,vx:-10,a:.95,avoid:[BX-60,FY-220,400],glowA:.14});g.restore();
   g.setTransform(1,0,0,1,0,0);drawDust(g,far,t,{c:LILAC,r:20,a:.22,vy:-20});
   const p=[W/2+(BX+30-cx)*z,H/2+(FY-170-cy)*z];return p}
-module.exports={frame(t){const T=t+T0,ins=ease((t-6.1)/.75),u=(t-6.95)/1.75;let p=[W/2,H/2];const g=wipe(O);
+module.exports={suara(){const k=[{t:6.1,d:.9,j:'gerak',k:.7},{t:6.95,d:.68,j:'robek',k:1},{t:7.5,d:1.1,j:'gerak',k:.9},{t:7.7,j:'kepak',x:.2,k:.8},{t:7.8,j:'kepak',x:.8,k:.8},{t:.3,d:5,j:'gerak',k:.3},{t:9,d:8,j:'gerak',k:.3}];
+  for(let i=8;i<18;i++)k.push({t:i,j:'detik',x:.5,k:1-.35*ease((i-9)/7)});                         // jarum detik melompat tiap detik bulat
+  for(let n=0;n<40;n++)for(let i=0;i<3;i++){const t=13.5+(n+.55-i/3)*2;if(t>13.7&&t<18)k.push({t,j:'tetes',x:.68,k:.8})} // air mata menyentuh lantai
+  for(let i=0;i<7;i++){const t=(Math.PI/2+i*TAU)/2.6;if(t>13&&t<18)k.push({t,j:'detak',k:.7})}
+  for(let i=0;i<4;i++)k.push({t:15.6+i*.56,j:'langkahjauh',x:.86+i*.03,k:.8});k.push({t:15.05,d:.9,j:'pintu',x:.9,k:.6});return k},frame(t){const T=t+T0,ins=ease((t-6.1)/.75),u=(t-6.95)/1.75;let p=[W/2,H/2];const g=wipe(O);
   if(ins>0)p=kamar(g,t);if(u<1){const k=wipe(K);cafe(k,t);tear(g,K.c,cl(u),ins)}
   const dk=ease((u-.2)/.8);return{L:O,post:{bloom:lerp(.2,.24,dk),vig:lerp(.3,.62,dk),center:[lerp(W/2,p[0],.6*dk),lerp(H/2,p[1],.5*dk)]}}}};
