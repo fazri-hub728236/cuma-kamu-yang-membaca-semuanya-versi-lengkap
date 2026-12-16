@@ -2,327 +2,279 @@
  {
   "no": 1,
   "mulai": 0.0,
-  "selesai": 11.9,
+  "selesai": 12.0,
   "bab": "Pembuka",
   "judul": "Di Tengah Kota",
-  "narasi": "Pernah sadar nggak? Nggak ada satu orang pun yang benar-benar melihat seluruh hidupmu."
+  "narasi": "Pernah sadar nggak? Nggak ada satu orang pun yang benar-benar melihat seluruh hidupmu. Mereka lihat kamu"
  },
  {
   "no": 2,
-  "mulai": 11.9,
-  "selesai": 29.9,
+  "mulai": 12.0,
+  "selesai": 26.0,
   "bab": "Pembuka",
   "judul": "Yang Mereka Lihat",
-  "narasi": "Mereka lihat kamu tertawa. Mereka lihat kamu bilang, aku baik-baik aja. Tapi nggak ada yang lihat kamu jam 2 pagi memeluk lutut di pojok kamar, menahan tangis supaya nggak ada yang bangun."
+  "narasi": "tertawa. Mereka lihat kamu bilang, aku baik-baik aja. Tapi nggak ada yang lihat kamu jam 2 pagi. Memeluk lutut di pojok kamar, menahan tangis supaya nggak ada yang bangun."
  },
  {
   "no": 3,
-  "mulai": 29.9,
-  "selesai": 47.7,
+  "mulai": 26.0,
+  "selesai": 39.467,
   "bab": "Pembuka",
   "judul": "Tangga Buku",
-  "narasi": "Nggak ada yang tahu kamu sudah lama sekali capek. Video ini untuk kamu yang selama ini membaca ceritanya sendirian."
+  "narasi": "Nggak ada yang tahu, kamu sudah lama sekali capek. Video ini untuk kamu, yang selama ini membaca ceritanya sendirian."
  },
  {
   "no": 4,
-  "mulai": 47.7,
-  "selesai": 59.7,
+  "mulai": 39.467,
+  "selesai": 51.5,
   "bab": "Bab 1",
   "judul": "Satu Halaman",
-  "narasi": "Setiap orang cuma memegang satu halaman dari ceritamu. Orang tuamu kenal kamu sejak tangisan pertama."
+  "narasi": "Setiap orang cuma memegang satu halaman dari ceritamu. Orang tuamu kenal kamu sejak tangisan pertama. Tapi mereka nggak tahu"
  },
  {
   "no": 5,
-  "mulai": 59.7,
-  "selesai": 77.1,
+  "mulai": 51.5,
+  "selesai": 69.4,
   "bab": "Bab 1",
   "judul": "Belajar Diam",
-  "narasi": "Tapi mereka nggak tahu sudah berapa kali kamu menangis lagi sejak itu tanpa ada yang menggendongmu. Kamu belajar diam supaya mereka nggak khawatir."
+  "narasi": "sudah berapa kali kamu menangis lagi sejak itu. Tanpa ada yang menggendongmu. Kamu belajar diam supaya mereka nggak khawatir. Kamu belajar bilang nggak apa-apa. Bahkan saat semuanya apa-apa."
  },
  {
   "no": 6,
-  "mulai": 77.1,
-  "selesai": 85.1,
+  "mulai": 69.4,
+  "selesai": 82.6,
   "bab": "Bab 1",
-  "judul": "Nggak Apa-Apa",
-  "narasi": "Kamu belajar bilang nggak apa-apa. Bahkan saat semuanya apa-apa."
+  "judul": "Kursi yang Kosong",
+  "narasi": "Teman-temanmu kenal kamu yang dulu. Yang lucu. Yang selalu datang. Mereka nggak sadar. Kamu sudah lama berhenti datang. Dan nggak ada yang bertanya kenapa."
  },
  {
   "no": 7,
-  "mulai": 85.1,
-  "selesai": 99.9,
+  "mulai": 82.6,
+  "selesai": 94.9,
   "bab": "Bab 1",
-  "judul": "Kursi yang Kosong",
-  "narasi": "Teman-temanmu kenal kamu yang dulu. Yang lucu. Yang selalu datang. Mereka nggak sadar kamu sudah lama berhenti datang. Dan nggak ada yang bertanya kenapa."
+  "judul": "Singgah di Beberapa Bab",
+  "narasi": "Orang yang pernah kamu cintai cuma singgah di beberapa bab. Dia tahu caramu tertawa. Lagu kesukaanmu. Ketakutan terbesarmu."
  },
  {
   "no": 8,
-  "mulai": 99.9,
-  "selesai": 116.4,
+  "mulai": 94.9,
+  "selesai": 107.2,
   "bab": "Bab 1",
-  "judul": "Singgah di Beberapa Bab",
-  "narasi": "Orang yang pernah kamu cintai cuma singgah di beberapa bab. Dia tahu caramu tertawa. Lagu kesukaanmu. Ketakutan terbesarmu. Lalu dia pergi."
+  "judul": "Halaman Paling Hangat",
+  "narasi": "Lalu dia pergi. Membawa halaman-halaman paling hangat yang pernah kamu punya. Dan meninggalkanmu dengan halaman yang bahkan nggak sanggup kamu baca ulang."
  },
  {
   "no": 9,
-  "mulai": 116.4,
-  "selesai": 127.3,
-  "bab": "Bab 1",
-  "judul": "Halaman Paling Hangat",
-  "narasi": "Membawa halaman-halaman paling hangat yang pernah kamu punya. Dan meninggalkanmu dengan halaman yang bahkan nggak sanggup kamu baca ulang."
- },
- {
-  "no": 10,
-  "mulai": 127.3,
-  "selesai": 143.333,
+  "mulai": 107.2,
+  "selesai": 123.233,
   "bab": "Bab 1",
   "judul": "Yang Nanti Datang",
   "narasi": "Dan orang yang nanti datang cuma akan kenal kamu yang sudah kuat. Mereka nggak akan pernah tahu berapa kali kamu hampir runtuh untuk bisa sampai di sana."
  },
  {
-  "no": 11,
-  "mulai": 143.333,
-  "selesai": 161.3,
+  "no": 10,
+  "mulai": 123.233,
+  "selesai": 135.3,
   "bab": "Bab 2",
   "judul": "Halaman Tersembunyi",
-  "narasi": "Lalu, ada halaman-halaman yang kamu sembunyikan dari semua orang. Nggak ada yang lihat kamu menangis di kamar mandi, sambil menyalakan keran supaya suaramu tenggelam."
+  "narasi": "Lalu ada halaman-halaman yang kamu sembunyikan dari semua orang. Nggak ada yang lihat kamu menangis di kamar mandi, sambil menyalakan keran, supaya suaramu tenggelam."
+ },
+ {
+  "no": 11,
+  "mulai": 135.3,
+  "selesai": 148.0,
+  "bab": "Bab 2",
+  "judul": "Senyum di Cermin",
+  "narasi": "Nggak ada yang lihat kamu cuci muka, menatap cermin, lalu memaksa tersenyum lagi seolah nggak terjadi apa-apa. Nggak ada yang tahu pesan panjang yang kamu ketik malam itu."
  },
  {
   "no": 12,
-  "mulai": 161.3,
-  "selesai": 174.9,
+  "mulai": 148.0,
+  "selesai": 161.6,
   "bab": "Bab 2",
-  "judul": "Senyum di Cermin",
-  "narasi": "Nggak ada yang lihat kamu cuci muka, menatap cermin. Lalu memaksa tersenyum lagi, seolah nggak terjadi apa-apa."
+  "judul": "Pesan yang Dihapus",
+  "narasi": "Aku lagi nggak baik-baik aja. Lalu kamu hapus, huruf demi huruf, karena kamu takut jadi beban. Karena kamu takut nggak ada yang benar-benar peduli."
  },
  {
   "no": 13,
-  "mulai": 174.9,
-  "selesai": 192.8,
+  "mulai": 161.6,
+  "selesai": 179.2,
   "bab": "Bab 2",
-  "judul": "Pesan yang Dihapus",
-  "narasi": "Nggak ada yang tahu pesan panjang yang kamu ketik malam itu. Aku lagi nggak baik-baik aja. Lalu, kamu hapus huruf demi huruf."
+  "judul": "Tetap Berangkat",
+  "narasi": "Nggak ada yang tahu kamu pernah duduk lama di pinggir kasur, menatap lantai, nggak punya tenaga untuk memulai hari. Tapi kamu tetap berdiri, kamu tetap berangkat, dan nggak ada satu orang pun yang tahu betapa beratnya itu."
  },
  {
   "no": 14,
-  "mulai": 192.8,
-  "selesai": 206.4,
+  "mulai": 179.2,
+  "selesai": 191.2,
   "bab": "Bab 2",
-  "judul": "Takut Jadi Beban",
-  "narasi": "Karena kamu takut jadi beban. Karena kamu takut nggak ada yang benar-benar peduli."
+  "judul": "Luka yang Tak Terlihat",
+  "narasi": "Kadang yang paling menyakitkan bukan lukanya, tapi kenyataan bahwa nggak ada yang sadar kamu terluka."
  },
  {
   "no": 15,
-  "mulai": 206.4,
-  "selesai": 219.6,
-  "bab": "Bab 2",
-  "judul": "Pinggir Kasur",
-  "narasi": "Nggak ada yang tahu kamu pernah duduk lama di pinggir kasur, menatap lantai. Nggak punya tenaga untuk memulai hari."
+  "mulai": 191.2,
+  "selesai": 203.2,
+  "bab": "Bab 3",
+  "judul": "Dirimu Sendiri",
+  "narasi": "Dan dari semua orang, ada satu yang paling sering menyakitimu. Dirimu sendiri. Kamu ingat setiap kesalahanmu?"
  },
  {
   "no": 16,
-  "mulai": 219.6,
-  "selesai": 235.2,
-  "bab": "Bab 2",
-  "judul": "Tetap Berangkat",
-  "narasi": "Tapi kamu tetap berdiri. Kamu tetap berangkat. Dan nggak ada satu orang pun yang tahu Betapa beratnya itu."
+  "mulai": 203.2,
+  "selesai": 216.5,
+  "bab": "Bab 3",
+  "judul": "Ruang Arsip Kesalahan",
+  "narasi": "Setiap kalimat yang salah? Setiap orang yang pergi? Setiap kesempatan yang kamu lewatkan? Kamu membacanya berulang-ulang setiap malam."
  },
  {
   "no": 17,
-  "mulai": 235.2,
-  "selesai": 252.533,
-  "bab": "Bab 2",
-  "judul": "Luka yang Tak Terlihat",
-  "narasi": "Kadang, yang paling menyakitkan bukan lukanya. Tapi kenyataan bahwa Nggak ada yang sadar Kamu terluka."
+  "mulai": 216.5,
+  "selesai": 228.5,
+  "bab": "Bab 3",
+  "judul": "Setiap Malam",
+  "narasi": "Sampai kamu percaya, mungkin memang kamu yang salah. Mungkin memang kamu yang nggak cukup. Lalu kamu melihat hidup orang lain."
  },
  {
   "no": 18,
-  "mulai": 252.533,
-  "selesai": 262.7,
+  "mulai": 228.5,
+  "selesai": 240.6,
   "bab": "Bab 3",
-  "judul": "Dirimu Sendiri",
-  "narasi": "Dan dari semua orang, ada satu yang paling sering menyakitimu, dirimu sendiri."
+  "judul": "Jendela Orang Lain",
+  "narasi": "Mereka tampak bahagia, dicintai, berhasil. Dan kamu bertanya pelan. Kenapa cuma aku yang begini?"
  },
  {
   "no": 19,
-  "mulai": 262.7,
-  "selesai": 275.8,
+  "mulai": 240.6,
+  "selesai": 253.5,
   "bab": "Bab 3",
-  "judul": "Ruang Arsip Kesalahan",
-  "narasi": "Kamu ingat setiap kesalahanmu, setiap kalimat yang salah, setiap orang yang pergi, setiap kesempatan yang kamu lewatkan."
+  "judul": "Cuma Satu Halaman",
+  "narasi": "Padahal kamu cuma melihat satu halaman mereka. Sama seperti mereka yang cuma melihat satu halamanmu. Tapi malam itu, kamu tetap merasa sendirian."
  },
  {
   "no": 20,
-  "mulai": 275.8,
-  "selesai": 289.8,
+  "mulai": 253.5,
+  "selesai": 266.667,
   "bab": "Bab 3",
-  "judul": "Setiap Malam",
-  "narasi": "Kamu membacanya berulang-ulang, setiap malam, sampai kamu percaya, mungkin memang kamu yang salah. Mungkin memang kamu yang nggak cukup."
+  "judul": "Pelukan yang Belum Pernah",
+  "narasi": "Bukan karena nggak ada orang di sekitarmu. Tapi karena satu-satunya orang yang membaca semua halamanmu Nggak pernah sekalipun memelukmu."
  },
  {
   "no": 21,
-  "mulai": 289.8,
-  "selesai": 301.2,
-  "bab": "Bab 3",
-  "judul": "Jendela Orang Lain",
-  "narasi": "Lalu, kamu melihat hidup orang lain. Mereka tampak bahagia, dicintai, berhasil."
- },
- {
-  "no": 22,
-  "mulai": 301.2,
-  "selesai": 313.2,
-  "bab": "Bab 3",
-  "judul": "Cuma Satu Halaman",
-  "narasi": "Dan kamu bertanya pelan, kenapa cuma aku yang begini? Padahal, kamu cuma melihat satu halaman mereka."
- },
- {
-  "no": 23,
-  "mulai": 313.2,
-  "selesai": 323.6,
-  "bab": "Bab 3",
-  "judul": "Tetap Sendirian",
-  "narasi": "Sama seperti mereka, yang cuma melihat satu halamanmu. Tapi malam itu, kamu tetap merasa sendirian."
- },
- {
-  "no": 24,
-  "mulai": 323.6,
-  "selesai": 337.4,
-  "bab": "Bab 3",
-  "judul": "Pelukan yang Belum Pernah",
-  "narasi": "Bukan karena nggak ada orang di sekitarmu. Tapi, karena satu-satunya orang yang membaca semua halamanmu. Nggak pernah sekalipun memelukmu."
- },
- {
-  "no": 25,
-  "mulai": 337.4,
-  "selesai": 355.2,
+  "mulai": 266.667,
+  "selesai": 284.5,
   "bab": "Bab 4",
   "judul": "Cuma Kamu",
   "narasi": "Cuma kamu. Cuma kamu yang membaca semua halamannya. Dari awal sampai hari ini. Tapi justru karena itu, cuma kamu juga yang tahu seberapa jauh kamu sudah berjalan."
  },
  {
-  "no": 26,
-  "mulai": 355.2,
-  "selesai": 370.2,
+  "no": 22,
+  "mulai": 284.5,
+  "selesai": 300.2,
   "bab": "Bab 4",
   "judul": "Tiga Hari yang Berat",
   "narasi": "Kamu ingat hari ketika kamu nggak sanggup makan. Malam ketika kamu menangis sampai tertidur. Pagi ketika kamu bangun dan langsung berharap hari itu cepat selesai."
  },
  {
-  "no": 27,
-  "mulai": 370.2,
-  "selesai": 386.3,
+  "no": 23,
+  "mulai": 300.2,
+  "selesai": 316.2,
   "bab": "Bab 4",
   "judul": "Ternyata Kamu Lewati",
-  "narasi": "Malam ketika kamu berbisik, aku nggak kuat lagi. Tapi lihat, semua hari yang kamu kira nggak akan bisa kamu lewati. Ternyata kamu lewati juga."
+  "narasi": "Malam ketika kamu berbisik, aku nggak kuat lagi. Tapi lihat, semua hari yang kamu kira nggak akan bisa kamu lewati, ternyata kamu lewati juga."
+ },
+ {
+  "no": 24,
+  "mulai": 316.2,
+  "selesai": 333.867,
+  "bab": "Bab 4",
+  "judul": "Satu Jam Lagi",
+  "narasi": "Nggak dengan kuat. Nggak dengan anggun. Kadang sambil gemetar. Kadang cuma dengan bertahan satu jam lagi. Lalu satu jam lagi. Tapi kamu lewati. Nggak ada yang"
+ },
+ {
+  "no": 25,
+  "mulai": 333.867,
+  "selesai": 351.333,
+  "bab": "Bab 4",
+  "judul": "Kamu Hebat",
+  "narasi": "bertepuk tangan. Nggak ada yang bilang, aku bangga sama kamu. Jadi biar aku yang bilang malam ini. Kamu hebat. Kamu sudah bertahan sejauh ini. Sendirian."
+ },
+ {
+  "no": 26,
+  "mulai": 351.333,
+  "selesai": 364.2,
+  "bab": "Bab 5",
+  "judul": "Tempat Pulang",
+  "narasi": "Selama ini, kamu selalu jadi tempat pulang untuk orang lain. Kamu selalu bilang ke sahabatmu, Nggak apa-apa, pelan-pelan aja. Kamu nggak sendirian."
+ },
+ {
+  "no": 27,
+  "mulai": 364.2,
+  "selesai": 376.2,
+  "bab": "Bab 5",
+  "judul": "Untuk Dirimu Sendiri",
+  "narasi": "Tapi kalimat itu, nggak pernah kamu ucapkan untuk dirimu sendiri. Dalam psikologi, ini disebut self-compassion."
  },
  {
   "no": 28,
-  "mulai": 386.3,
-  "selesai": 401.3,
-  "bab": "Bab 4",
-  "judul": "Satu Jam Lagi",
-  "narasi": "Nggak dengan kuat. Nggak dengan anggun. Kadang sambil gemetar. Kadang cuma dengan bertahan satu jam lagi. Lalu satu jam lagi. Tapi kamu lewati."
- },
- {
-  "no": 29,
-  "mulai": 401.3,
-  "selesai": 411.4,
-  "bab": "Bab 4",
-  "judul": "Panggung Kosong",
-  "narasi": "Nggak ada yang bertepuk tangan. Nggak ada yang bilang, aku bangga sama kamu. Jadi biar aku yang bilang malam ini."
- },
- {
-  "no": 30,
-  "mulai": 411.4,
-  "selesai": 420.8,
-  "bab": "Bab 4",
-  "judul": "Kamu Hebat",
-  "narasi": "Kamu hebat. Kamu sudah bertahan sejauh ini. Sendirian."
- },
- {
-  "no": 31,
-  "mulai": 420.8,
-  "selesai": 433.9,
-  "bab": "Bab 5",
-  "judul": "Tempat Pulang",
-  "narasi": "Selama ini, kamu selalu jadi tempat pulang untuk orang lain. Kamu selalu bilang ke sahabatmu, nggak apa-apa. Pelan-pelan aja. Kamu nggak sendirian."
- },
- {
-  "no": 32,
-  "mulai": 433.9,
-  "selesai": 447.4,
-  "bab": "Bab 5",
-  "judul": "Untuk Dirimu Sendiri",
-  "narasi": "Tapi kalimat itu nggak pernah kamu ucapkan untuk dirimu sendiri. Dalam psikologi, ini disebut self-compassion."
- },
- {
-  "no": 33,
-  "mulai": 447.4,
-  "selesai": 460.933,
+  "mulai": 376.2,
+  "selesai": 389.0,
   "bab": "Bab 5",
   "judul": "Kelembutan yang Sama",
   "narasi": "Memperlakukan dirimu sendiri dengan kelembutan yang sama. Seperti kamu memperlakukan orang yang kamu sayangi. Malam ini, coba satu hal kecil."
  },
  {
-  "no": 34,
-  "mulai": 460.933,
-  "selesai": 473.5,
+  "no": 29,
+  "mulai": 389.0,
+  "selesai": 401.3,
   "bab": "Bab 5",
   "judul": "Tangan di Dada",
-  "narasi": "Taruh tanganmu di dada. Perasakan detaknya. Dia sudah berdetak untukmu di semua malam paling gelap. Bahkan saat kamu ingin menyerah."
+  "narasi": "Taruh tanganmu di dada. Rasakan detaknya. Dia sudah berdetak untukmu di semua malam paling gelap. Bahkan saat kamu ingin menyerah."
  },
  {
-  "no": 35,
-  "mulai": 473.5,
-  "selesai": 483.7,
+  "no": 30,
+  "mulai": 401.3,
+  "selesai": 415.2,
   "bab": "Bab 5",
   "judul": "Maaf Ya",
-  "narasi": "Tarik nafas pelan. Dan bilang, Maaf ya, Aku sudah terlalu keras sama kamu."
+  "narasi": "Tarik napas pelan dan bilang, Maaf ya, aku sudah terlalu keras sama kamu. Aku masih di sini. Aku nggak akan ninggalin kamu. Dan"
  },
  {
-  "no": 36,
-  "mulai": 483.7,
-  "selesai": 495.9,
-  "bab": "Bab 5",
-  "judul": "Aku Masih di Sini",
-  "narasi": "Aku masih di sini. Aku nggak akan ninggalin kamu. Dan kalau ada halaman yang terlalu berat Untuk kamu baca sendirian,"
- },
- {
-  "no": 37,
-  "mulai": 495.9,
-  "selesai": 509.2,
+  "no": 31,
+  "mulai": 415.2,
+  "selesai": 432.9,
   "bab": "Bab 5",
   "judul": "Kamu Pantas Ditemani",
-  "narasi": "Tolong, Jangan simpan sendiri. Ceritakan pada orang yang kamu percaya. Atau pada tenaga profesional. Kamu pantas ditemani. Terima kasih telah menonton."
+  "narasi": "kalau ada halaman yang terlalu berat untuk kamu baca sendirian, Tolong, jangan simpan sendiri. Ceritakan pada orang yang kamu percaya. Atau pada tenaga profesional. Kamu pantas ditemani."
  },
  {
-  "no": 38,
-  "mulai": 509.2,
-  "selesai": 526.6,
+  "no": 32,
+  "mulai": 432.9,
+  "selesai": 447.4,
   "bab": "Penutup",
   "judul": "Di Setiap Halaman",
-  "narasi": "Orang-orang akan datang dan pergi, tapi kamu menemani dirimu di setiap halaman, di setiap tangis, di setiap kehilangan, di setiap pagi yang berat."
+  "narasi": "Orang-orang akan datang dan pergi. Tapi kamu menemani dirimu di setiap halaman. Di setiap tangis, di setiap kehilangan, di setiap pagi yang berat."
  },
  {
-  "no": 39,
-  "mulai": 526.6,
-  "selesai": 544.5,
+  "no": 33,
+  "mulai": 447.4,
+  "selesai": 463.1,
   "bab": "Penutup",
   "judul": "Belum Ditulis",
-  "narasi": "Dan ceritamu belum selesai. Masih banyak halaman yang belum ditulis. Suatu hari nanti, akan datang orang yang ingin membaca ceritamu sampai habis dan tetap memilih tinggal."
+  "narasi": "Dan ceritamu belum selesai. Masih banyak halaman yang belum ditulis. Suatu hari nanti akan datang orang yang ingin membaca ceritamu sampai habis. Dan tetap memilih tinggal."
  },
  {
-  "no": 40,
-  "mulai": 544.5,
-  "selesai": 559.9,
+  "no": 34,
+  "mulai": 463.1,
+  "selesai": 476.667,
   "bab": "Penutup",
   "judul": "Menunggu di Sana",
   "narasi": "Sampai hari itu datang, jadilah orang itu untuk dirimu sendiri. Versi kamu yang lebih tenang, lebih kuat, dan lebih bahagia sedang menunggu di sana."
  },
  {
-  "no": 41,
-  "mulai": 559.9,
-  "selesai": 576.46,
+  "no": 35,
+  "mulai": 476.667,
+  "selesai": 492.85,
   "bab": "Penutup",
   "judul": "Peluk Dirimu",
   "narasi": "Jangan berhenti di halaman ini. Jadi, bertahanlah. Tumbuhlah pelan-pelan. Peluk dirimu pelan-pelan ya."

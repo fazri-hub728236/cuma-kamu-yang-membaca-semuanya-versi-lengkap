@@ -1,99 +1,136 @@
 {
  "audio": "Audio Final.wav",
- "durasi": 576.46,
+ "durasi": 492.85,
  "bahasa": "id",
  "model": "faster-whisper large-v3-turbo",
- "catatan": "Waktu mengikuti Audio Final.wav (detik). Kata dibaca dari rekaman bersih di folder Suara lalu digeser ke posisi terukurnya di Audio Final; dicocokkan dengan transkrip langsung dari Audio Final.",
+ "catatan": "Waktu mengikuti Audio Final.wav (detik). Kata dibaca dari rekaman bersih per bab lalu digeser ke posisi terukurnya di Audio Final.",
+ "bab": [
+  {
+   "bab": "Pembuka",
+   "mulai": 2.001,
+   "selesai": 36.461
+  },
+  {
+   "bab": "Bab 1",
+   "mulai": 39.461,
+   "selesai": 120.221
+  },
+  {
+   "bab": "Bab 2",
+   "mulai": 123.221,
+   "selesai": 188.201
+  },
+  {
+   "bab": "Bab 3",
+   "mulai": 191.201,
+   "selesai": 263.661
+  },
+  {
+   "bab": "Bab 4",
+   "mulai": 266.661,
+   "selesai": 348.321
+  },
+  {
+   "bab": "Bab 5",
+   "mulai": 351.321,
+   "selesai": 429.891
+  },
+  {
+   "bab": "Penutup",
+   "mulai": 432.891,
+   "selesai": 486.851
+  }
+ ],
  "segments": [
   {
    "id": 1,
    "bab": "Pembuka",
    "start": 2.0,
-   "end": 10.34,
-   "text": "Pernah sadar nggak? Nggak ada satu orang pun yang benar -benar melihat seluruh hidupmu.",
+   "end": 8.72,
+   "text": "Pernah sadar nggak? Nggak ada satu orang pun yang benar-benar melihat seluruh hidupmu.",
    "words": [
     {
      "word": "Pernah",
      "start": 2.0,
-     "end": 2.42,
-     "p": 0.971
+     "end": 2.64,
+     "p": 0.997
     },
     {
      "word": "sadar",
-     "start": 2.42,
-     "end": 2.92,
+     "start": 2.64,
+     "end": 2.96,
      "p": 1.0
     },
     {
      "word": "nggak?",
-     "start": 2.92,
-     "end": 3.1,
-     "p": 0.387
+     "start": 2.96,
+     "end": 3.14,
+     "p": 0.514
     },
     {
      "word": "Nggak",
-     "start": 4.28,
-     "end": 5.1,
-     "p": 0.992
+     "start": 3.66,
+     "end": 4.38,
+     "p": 0.995
     },
     {
      "word": "ada",
-     "start": 5.1,
-     "end": 5.38,
+     "start": 4.38,
+     "end": 4.88,
      "p": 1.0
     },
     {
      "word": "satu",
-     "start": 5.38,
-     "end": 5.7,
-     "p": 0.998
+     "start": 4.88,
+     "end": 5.24,
+     "p": 0.999
     },
     {
      "word": "orang",
-     "start": 5.7,
-     "end": 6.04,
+     "start": 5.24,
+     "end": 5.62,
      "p": 1.0
     },
     {
      "word": "pun",
-     "start": 6.04,
-     "end": 6.32,
-     "p": 0.938
+     "start": 5.62,
+     "end": 5.9,
+     "p": 0.974
     },
     {
      "word": "yang",
-     "start": 6.32,
-     "end": 6.7,
-     "p": 0.998
+     "start": 5.9,
+     "end": 6.26,
+     "p": 0.999
     },
     {
      "word": "benar",
-     "start": 6.7,
-     "end": 7.86,
-     "p": 0.875
+     "start": 6.26,
+     "end": 6.96,
+     "p": 0.897
     },
     {
      "word": "-benar",
-     "start": 7.86,
-     "end": 8.38,
+     "start": 6.96,
+     "end": 7.32,
      "p": 1.0
     },
     {
      "word": "melihat",
-     "start": 8.38,
-     "end": 9.42,
-     "p": 0.997
+     "start": 7.32,
+     "end": 7.8,
+     "p": 1.0
     },
     {
      "word": "seluruh",
-     "start": 9.42,
-     "end": 9.88,
+     "start": 7.8,
+     "end": 8.28,
      "p": 1.0
     },
     {
      "word": "hidupmu.",
-     "start": 9.88,
-     "end": 10.34,
+     "start": 8.28,
+     "end": 8.72,
      "p": 1.0
     }
    ]
@@ -101,405 +138,356 @@
   {
    "id": 2,
    "bab": "Pembuka",
-   "start": 12.2,
-   "end": 18.38,
-   "text": "Mereka lihat kamu tertawa. Mereka lihat kamu bilang, aku baik -baik aja.",
+   "start": 10.66,
+   "end": 16.02,
+   "text": "Mereka lihat kamu tertawa. Mereka lihat kamu bilang, aku baik-baik aja.",
    "words": [
     {
      "word": "Mereka",
-     "start": 12.2,
-     "end": 13.02,
-     "p": 0.998
+     "start": 10.66,
+     "end": 11.38,
+     "p": 0.999
     },
     {
      "word": "lihat",
-     "start": 13.02,
-     "end": 13.28,
-     "p": 0.976
+     "start": 11.38,
+     "end": 11.62,
+     "p": 0.939
     },
     {
      "word": "kamu",
-     "start": 13.28,
-     "end": 13.54,
+     "start": 11.62,
+     "end": 11.86,
      "p": 1.0
     },
     {
      "word": "tertawa.",
-     "start": 13.54,
-     "end": 14.22,
+     "start": 11.86,
+     "end": 12.48,
      "p": 0.999
     },
     {
      "word": "Mereka",
-     "start": 15.1,
-     "end": 15.76,
-     "p": 0.999
+     "start": 13.02,
+     "end": 13.64,
+     "p": 1.0
     },
     {
      "word": "lihat",
-     "start": 15.76,
-     "end": 16.02,
-     "p": 0.999
+     "start": 13.64,
+     "end": 13.86,
+     "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 16.02,
-     "end": 16.24,
+     "start": 13.86,
+     "end": 14.12,
      "p": 1.0
     },
     {
      "word": "bilang,",
-     "start": 16.24,
-     "end": 16.66,
+     "start": 14.12,
+     "end": 14.56,
      "p": 1.0
     },
     {
      "word": "aku",
-     "start": 16.86,
-     "end": 17.4,
-     "p": 0.901
+     "start": 14.76,
+     "end": 15.18,
+     "p": 0.96
     },
     {
      "word": "baik",
-     "start": 17.4,
-     "end": 17.76,
+     "start": 15.18,
+     "end": 15.44,
      "p": 1.0
     },
     {
      "word": "-baik",
-     "start": 17.76,
-     "end": 17.98,
+     "start": 15.44,
+     "end": 15.68,
      "p": 1.0
     },
     {
      "word": "aja.",
-     "start": 17.98,
-     "end": 18.38,
-     "p": 0.972
+     "start": 15.68,
+     "end": 16.02,
+     "p": 0.967
     }
    ]
   },
   {
    "id": 3,
    "bab": "Pembuka",
-   "start": 19.28,
-   "end": 28.96,
-   "text": "Tapi nggak ada yang lihat kamu jam 2 pagi memeluk lutut di pojok kamar, menahan tangis supaya nggak ada yang bangun.",
+   "start": 17.04,
+   "end": 19.44,
+   "text": "Tapi nggak ada yang lihat kamu jam 2 pagi.",
    "words": [
     {
      "word": "Tapi",
-     "start": 19.28,
-     "end": 19.74,
+     "start": 17.04,
+     "end": 17.76,
      "p": 1.0
     },
     {
      "word": "nggak",
-     "start": 19.74,
-     "end": 20.6,
-     "p": 0.901
+     "start": 17.76,
+     "end": 17.92,
+     "p": 0.995
     },
     {
      "word": "ada",
-     "start": 20.6,
-     "end": 20.84,
+     "start": 17.92,
+     "end": 18.08,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 20.84,
-     "end": 21.02,
+     "start": 18.08,
+     "end": 18.16,
      "p": 1.0
     },
     {
      "word": "lihat",
-     "start": 21.02,
-     "end": 21.26,
-     "p": 0.952
+     "start": 18.16,
+     "end": 18.36,
+     "p": 0.921
     },
     {
      "word": "kamu",
-     "start": 21.26,
-     "end": 21.64,
+     "start": 18.36,
+     "end": 18.64,
      "p": 1.0
     },
     {
      "word": "jam",
-     "start": 21.64,
-     "end": 21.84,
+     "start": 18.64,
+     "end": 18.82,
      "p": 1.0
     },
     {
      "word": "2",
-     "start": 21.84,
-     "end": 22.02,
-     "p": 0.793
+     "start": 18.82,
+     "end": 19.0,
+     "p": 0.88
     },
     {
-     "word": "pagi",
-     "start": 22.02,
-     "end": 22.6,
+     "word": "pagi.",
+     "start": 19.0,
+     "end": 19.44,
      "p": 0.999
-    },
-    {
-     "word": "memeluk",
-     "start": 22.6,
-     "end": 24.34,
-     "p": 0.784
-    },
-    {
-     "word": "lutut",
-     "start": 24.34,
-     "end": 24.72,
-     "p": 0.996
-    },
-    {
-     "word": "di",
-     "start": 24.72,
-     "end": 24.86,
-     "p": 1.0
-    },
-    {
-     "word": "pojok",
-     "start": 24.86,
-     "end": 25.2,
-     "p": 0.888,
-     "koreksi": true
-    },
-    {
-     "word": "kamar,",
-     "start": 25.2,
-     "end": 25.86,
-     "p": 1.0
-    },
-    {
-     "word": "menahan",
-     "start": 26.22,
-     "end": 27.04,
-     "p": 0.999
-    },
-    {
-     "word": "tangis",
-     "start": 27.04,
-     "end": 27.72,
-     "p": 0.997
-    },
-    {
-     "word": "supaya",
-     "start": 27.72,
-     "end": 28.18,
-     "p": 0.999
-    },
-    {
-     "word": "nggak",
-     "start": 28.18,
-     "end": 28.3,
-     "p": 0.997
-    },
-    {
-     "word": "ada",
-     "start": 28.3,
-     "end": 28.42,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 28.42,
-     "end": 28.52,
-     "p": 1.0
-    },
-    {
-     "word": "bangun.",
-     "start": 28.52,
-     "end": 28.96,
-     "p": 1.0
     }
    ]
   },
   {
    "id": 4,
    "bab": "Pembuka",
-   "start": 31.08,
-   "end": 36.96,
-   "text": "Nggak ada yang tahu kamu sudah lama sekali capek.",
+   "start": 20.72,
+   "end": 25.5,
+   "text": "Memeluk lutut di pojok kamar, menahan tangis supaya nggak ada yang bangun.",
    "words": [
     {
-     "word": "Nggak",
-     "start": 31.08,
-     "end": 32.04,
-     "p": 0.642
+     "word": "Memeluk",
+     "start": 20.72,
+     "end": 21.44,
+     "p": 0.99
+    },
+    {
+     "word": "lutut",
+     "start": 21.44,
+     "end": 21.84,
+     "p": 0.989
+    },
+    {
+     "word": "di",
+     "start": 21.84,
+     "end": 21.96,
+     "p": 1.0
+    },
+    {
+     "word": "pojok",
+     "start": 21.96,
+     "end": 22.28,
+     "p": 0.999
+    },
+    {
+     "word": "kamar,",
+     "start": 22.28,
+     "end": 22.76,
+     "p": 1.0
+    },
+    {
+     "word": "menahan",
+     "start": 23.0,
+     "end": 23.86,
+     "p": 0.998
+    },
+    {
+     "word": "tangis",
+     "start": 23.86,
+     "end": 24.36,
+     "p": 0.993
+    },
+    {
+     "word": "supaya",
+     "start": 24.36,
+     "end": 24.68,
+     "p": 0.999
+    },
+    {
+     "word": "nggak",
+     "start": 24.68,
+     "end": 24.82,
+     "p": 0.998
     },
     {
      "word": "ada",
-     "start": 32.04,
-     "end": 32.2,
+     "start": 24.82,
+     "end": 24.98,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 32.2,
-     "end": 32.38,
+     "start": 24.98,
+     "end": 25.08,
      "p": 1.0
     },
     {
-     "word": "tahu",
-     "start": 32.38,
-     "end": 32.82,
-     "p": 0.946
-    },
-    {
-     "word": "kamu",
-     "start": 32.82,
-     "end": 34.1,
-     "p": 0.594
-    },
-    {
-     "word": "sudah",
-     "start": 34.1,
-     "end": 35.18,
-     "p": 0.997
-    },
-    {
-     "word": "lama",
-     "start": 35.18,
-     "end": 35.66,
+     "word": "bangun.",
+     "start": 25.08,
+     "end": 25.5,
      "p": 1.0
-    },
-    {
-     "word": "sekali",
-     "start": 35.66,
-     "end": 36.24,
-     "p": 1.0
-    },
-    {
-     "word": "capek.",
-     "start": 36.24,
-     "end": 36.96,
-     "p": 0.999
     }
    ]
   },
   {
    "id": 5,
    "bab": "Pembuka",
-   "start": 38.3,
-   "end": 44.58,
-   "text": "Video ini untuk kamu yang selama ini membaca ceritanya sendirian.",
+   "start": 26.54,
+   "end": 30.18,
+   "text": "Nggak ada yang tahu, kamu sudah lama sekali capek.",
    "words": [
     {
-     "word": "Video",
-     "start": 38.3,
-     "end": 39.26,
+     "word": "Nggak",
+     "start": 26.54,
+     "end": 26.9,
      "p": 0.998
     },
     {
-     "word": "ini",
-     "start": 39.26,
-     "end": 39.52,
-     "p": 1.0
-    },
-    {
-     "word": "untuk",
-     "start": 39.52,
-     "end": 39.78,
-     "p": 1.0
-    },
-    {
-     "word": "kamu",
-     "start": 39.78,
-     "end": 40.22,
+     "word": "ada",
+     "start": 26.9,
+     "end": 27.06,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 40.22,
-     "end": 41.44,
-     "p": 0.927
-    },
-    {
-     "word": "selama",
-     "start": 41.44,
-     "end": 41.8,
+     "start": 27.06,
+     "end": 27.2,
      "p": 1.0
     },
     {
-     "word": "ini",
-     "start": 41.8,
-     "end": 42.2,
-     "p": 1.0
+     "word": "tahu,",
+     "start": 27.2,
+     "end": 27.52,
+     "p": 0.978
     },
     {
-     "word": "membaca",
-     "start": 42.2,
-     "end": 43.48,
-     "p": 1.0
-    },
-    {
-     "word": "ceritanya",
-     "start": 43.48,
-     "end": 44.02,
-     "p": 1.0
-    },
-    {
-     "word": "sendirian.",
-     "start": 44.02,
-     "end": 44.58,
+     "word": "kamu",
+     "start": 27.98,
+     "end": 28.56,
      "p": 0.999
+    },
+    {
+     "word": "sudah",
+     "start": 28.56,
+     "end": 28.78,
+     "p": 0.997
+    },
+    {
+     "word": "lama",
+     "start": 28.78,
+     "end": 29.02,
+     "p": 0.999
+    },
+    {
+     "word": "sekali",
+     "start": 29.02,
+     "end": 29.6,
+     "p": 0.999
+    },
+    {
+     "word": "capek.",
+     "start": 29.6,
+     "end": 30.18,
+     "p": 0.997
     }
    ]
   },
   {
    "id": 6,
-   "bab": "Bab 1",
-   "start": 47.7,
-   "end": 53.14,
-   "text": "Setiap orang cuma memegang satu halaman dari ceritamu.",
+   "bab": "Pembuka",
+   "start": 31.44,
+   "end": 36.3,
+   "text": "Video ini untuk kamu, yang selama ini membaca ceritanya sendirian.",
    "words": [
     {
-     "word": "Setiap",
-     "start": 47.7,
-     "end": 48.24,
-     "p": 0.987
+     "word": "Video",
+     "start": 31.44,
+     "end": 32.16,
+     "p": 0.917
     },
     {
-     "word": "orang",
-     "start": 48.24,
-     "end": 48.78,
+     "word": "ini",
+     "start": 32.16,
+     "end": 32.4,
+     "p": 0.997
+    },
+    {
+     "word": "untuk",
+     "start": 32.4,
+     "end": 32.62,
      "p": 1.0
     },
     {
-     "word": "cuma",
-     "start": 48.78,
-     "end": 50.06,
-     "p": 0.988
-    },
-    {
-     "word": "memegang",
-     "start": 50.06,
-     "end": 51.36,
+     "word": "kamu,",
+     "start": 32.62,
+     "end": 32.96,
      "p": 0.999
     },
     {
-     "word": "satu",
-     "start": 51.36,
-     "end": 51.68,
-     "p": 0.999
+     "word": "yang",
+     "start": 32.96,
+     "end": 34.12,
+     "p": 0.984
     },
     {
-     "word": "halaman",
-     "start": 51.68,
-     "end": 52.14,
+     "word": "selama",
+     "start": 34.12,
+     "end": 34.48,
      "p": 1.0
     },
     {
-     "word": "dari",
-     "start": 52.14,
-     "end": 52.38,
+     "word": "ini",
+     "start": 34.48,
+     "end": 34.7,
      "p": 1.0
     },
     {
-     "word": "ceritamu.",
-     "start": 52.38,
-     "end": 53.14,
+     "word": "membaca",
+     "start": 34.7,
+     "end": 35.22,
+     "p": 1.0
+    },
+    {
+     "word": "ceritanya",
+     "start": 35.22,
+     "end": 35.72,
+     "p": 1.0
+    },
+    {
+     "word": "sendirian.",
+     "start": 35.72,
+     "end": 36.3,
      "p": 0.999
     }
    ]
@@ -507,206 +495,188 @@
   {
    "id": 7,
    "bab": "Bab 1",
-   "start": 54.96,
-   "end": 58.94,
-   "text": "Orang tuamu kenal kamu sejak tangisan pertama.",
+   "start": 39.46,
+   "end": 43.74,
+   "text": "Setiap orang cuma memegang satu halaman dari ceritamu.",
    "words": [
     {
-     "word": "Orang",
-     "start": 54.66,
-     "end": 55.2,
+     "word": "Setiap",
+     "start": 39.46,
+     "end": 39.9,
+     "p": 0.983
+    },
+    {
+     "word": "orang",
+     "start": 39.9,
+     "end": 40.48,
      "p": 1.0
     },
     {
-     "word": "tuamu",
-     "start": 55.2,
-     "end": 55.88,
-     "p": 0.948
+     "word": "cuma",
+     "start": 40.48,
+     "end": 41.5,
+     "p": 0.963
     },
     {
-     "word": "kenal",
-     "start": 55.88,
-     "end": 56.98,
-     "p": 0.998
+     "word": "memegang",
+     "start": 41.5,
+     "end": 42.04,
+     "p": 1.0
     },
     {
-     "word": "kamu",
-     "start": 56.98,
-     "end": 57.4,
+     "word": "satu",
+     "start": 42.04,
+     "end": 42.32,
      "p": 0.999
     },
     {
-     "word": "sejak",
-     "start": 57.4,
-     "end": 57.86,
+     "word": "halaman",
+     "start": 42.32,
+     "end": 42.86,
      "p": 1.0
     },
     {
-     "word": "tangisan",
-     "start": 57.86,
-     "end": 58.34,
-     "p": 0.998
+     "word": "dari",
+     "start": 42.86,
+     "end": 43.06,
+     "p": 1.0
     },
     {
-     "word": "pertama.",
-     "start": 58.34,
-     "end": 58.94,
-     "p": 1.0
+     "word": "ceritamu.",
+     "start": 43.06,
+     "end": 43.74,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 8,
    "bab": "Bab 1",
-   "start": 60.4,
-   "end": 69.64,
-   "text": "Tapi mereka nggak tahu sudah berapa kali kamu menangis lagi sejak itu tanpa ada yang menggendongmu.",
+   "start": 45.39,
+   "end": 48.92,
+   "text": "Orang tuamu kenal kamu sejak tangisan pertama.",
    "words": [
     {
-     "word": "Tapi",
-     "start": 60.2,
-     "end": 60.74,
-     "p": 1.0
+     "word": "Orang",
+     "start": 45.39,
+     "end": 45.82,
+     "p": 0.999
     },
     {
-     "word": "mereka",
-     "start": 60.74,
-     "end": 62.2,
-     "p": 0.974
+     "word": "tuamu",
+     "start": 45.82,
+     "end": 46.36,
+     "p": 0.95
     },
     {
-     "word": "nggak",
-     "start": 62.2,
-     "end": 62.36,
-     "p": 0.284
-    },
-    {
-     "word": "tahu",
-     "start": 62.36,
-     "end": 62.84,
-     "p": 0.944
-    },
-    {
-     "word": "sudah",
-     "start": 62.84,
-     "end": 63.94,
-     "p": 0.952
-    },
-    {
-     "word": "berapa",
-     "start": 63.94,
-     "end": 64.4,
-     "p": 1.0
-    },
-    {
-     "word": "kali",
-     "start": 64.4,
-     "end": 64.92,
-     "p": 1.0
+     "word": "kenal",
+     "start": 46.36,
+     "end": 47.52,
+     "p": 0.971
     },
     {
      "word": "kamu",
-     "start": 64.92,
-     "end": 65.52,
+     "start": 47.52,
+     "end": 47.76,
      "p": 0.999
-    },
-    {
-     "word": "menangis",
-     "start": 65.52,
-     "end": 66.06,
-     "p": 0.999
-    },
-    {
-     "word": "lagi",
-     "start": 66.06,
-     "end": 66.42,
-     "p": 1.0
     },
     {
      "word": "sejak",
-     "start": 66.42,
-     "end": 66.8,
+     "start": 47.76,
+     "end": 48.08,
      "p": 1.0
     },
     {
-     "word": "itu",
-     "start": 66.8,
-     "end": 67.14,
-     "p": 1.0
+     "word": "tangisan",
+     "start": 48.08,
+     "end": 48.42,
+     "p": 0.982
     },
     {
-     "word": "tanpa",
-     "start": 67.14,
-     "end": 68.6,
-     "p": 0.924
-    },
-    {
-     "word": "ada",
-     "start": 68.6,
-     "end": 68.84,
+     "word": "pertama.",
+     "start": 48.42,
+     "end": 48.92,
      "p": 0.999
-    },
-    {
-     "word": "yang",
-     "start": 68.84,
-     "end": 68.96,
-     "p": 1.0
-    },
-    {
-     "word": "menggendongmu.",
-     "start": 68.96,
-     "end": 69.64,
-     "p": 0.963
     }
    ]
   },
   {
    "id": 9,
    "bab": "Bab 1",
-   "start": 71.06,
-   "end": 76.56,
-   "text": "Kamu belajar diam supaya mereka nggak khawatir.",
+   "start": 50.09,
+   "end": 54.7,
+   "text": "Tapi mereka nggak tahu sudah berapa kali kamu menangis lagi sejak itu.",
    "words": [
     {
-     "word": "Kamu",
-     "start": 71.06,
-     "end": 72.14,
+     "word": "Tapi",
+     "start": 50.09,
+     "end": 50.52,
      "p": 0.999
     },
     {
-     "word": "belajar",
-     "start": 72.14,
-     "end": 72.58,
-     "p": 1.0
-    },
-    {
-     "word": "diam",
-     "start": 72.58,
-     "end": 73.04,
-     "p": 0.996
-    },
-    {
-     "word": "supaya",
-     "start": 73.04,
-     "end": 74.58,
-     "p": 0.994
-    },
-    {
      "word": "mereka",
-     "start": 74.58,
-     "end": 75.62,
+     "start": 50.52,
+     "end": 50.82,
      "p": 1.0
     },
     {
      "word": "nggak",
-     "start": 75.62,
-     "end": 75.8,
-     "p": 0.998
+     "start": 50.82,
+     "end": 50.94,
+     "p": 0.543
     },
     {
-     "word": "khawatir.",
-     "start": 75.8,
-     "end": 76.56,
+     "word": "tahu",
+     "start": 50.94,
+     "end": 51.32,
+     "p": 0.944
+    },
+    {
+     "word": "sudah",
+     "start": 51.32,
+     "end": 52.52,
+     "p": 0.679
+    },
+    {
+     "word": "berapa",
+     "start": 52.52,
+     "end": 52.88,
+     "p": 1.0
+    },
+    {
+     "word": "kali",
+     "start": 52.88,
+     "end": 53.2,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 53.2,
+     "end": 53.44,
+     "p": 1.0
+    },
+    {
+     "word": "menangis",
+     "start": 53.44,
+     "end": 53.84,
+     "p": 1.0
+    },
+    {
+     "word": "lagi",
+     "start": 53.84,
+     "end": 54.08,
+     "p": 1.0
+    },
+    {
+     "word": "sejak",
+     "start": 54.08,
+     "end": 54.4,
+     "p": 1.0
+    },
+    {
+     "word": "itu.",
+     "start": 54.4,
+     "end": 54.7,
      "p": 1.0
     }
    ]
@@ -714,83 +684,83 @@
   {
    "id": 10,
    "bab": "Bab 1",
-   "start": 77.7,
-   "end": 80.52,
-   "text": "Kamu belajar bilang nggak apa -apa.",
+   "start": 55.22,
+   "end": 56.9,
+   "text": "Tanpa ada yang menggendongmu.",
    "words": [
     {
-     "word": "Kamu",
-     "start": 77.7,
-     "end": 78.38,
-     "p": 0.963
+     "word": "Tanpa",
+     "start": 55.22,
+     "end": 55.96,
+     "p": 0.998
     },
     {
-     "word": "belajar",
-     "start": 78.38,
-     "end": 78.76,
+     "word": "ada",
+     "start": 55.96,
+     "end": 56.14,
      "p": 1.0
     },
     {
-     "word": "bilang",
-     "start": 78.76,
-     "end": 79.26,
+     "word": "yang",
+     "start": 56.14,
+     "end": 56.28,
      "p": 1.0
     },
     {
-     "word": "nggak",
-     "start": 79.26,
-     "end": 79.98,
-     "p": 0.214
-    },
-    {
-     "word": "apa",
-     "start": 79.98,
-     "end": 80.18,
-     "p": 1.0
-    },
-    {
-     "word": "-apa.",
-     "start": 80.18,
-     "end": 80.52,
-     "p": 1.0
+     "word": "menggendongmu.",
+     "start": 56.28,
+     "end": 56.9,
+     "p": 0.982
     }
    ]
   },
   {
    "id": 11,
    "bab": "Bab 1",
-   "start": 81.0,
-   "end": 84.18,
-   "text": "Bahkan saat semuanya apa -apa.",
+   "start": 58.36,
+   "end": 62.44,
+   "text": "Kamu belajar diam supaya mereka nggak khawatir.",
    "words": [
     {
-     "word": "Bahkan",
-     "start": 81.0,
-     "end": 81.84,
+     "word": "Kamu",
+     "start": 58.36,
+     "end": 59.22,
      "p": 1.0
     },
     {
-     "word": "saat",
-     "start": 81.84,
-     "end": 82.9,
-     "p": 0.98
-    },
-    {
-     "word": "semuanya",
-     "start": 82.9,
-     "end": 83.54,
+     "word": "belajar",
+     "start": 59.22,
+     "end": 59.58,
      "p": 1.0
     },
     {
-     "word": "apa",
-     "start": 83.54,
-     "end": 83.82,
+     "word": "diam",
+     "start": 59.58,
+     "end": 59.88,
+     "p": 0.997
+    },
+    {
+     "word": "supaya",
+     "start": 59.88,
+     "end": 61.48,
+     "p": 0.712
+    },
+    {
+     "word": "mereka",
+     "start": 61.48,
+     "end": 61.72,
      "p": 1.0
     },
     {
-     "word": "-apa.",
-     "start": 83.82,
-     "end": 84.18,
+     "word": "nggak",
+     "start": 61.72,
+     "end": 61.84,
+     "p": 0.996
+    },
+    {
+     "word": "khawatir.",
+     "start": 61.84,
+     "end": 62.44,
      "p": 1.0
     }
    ]
@@ -798,65 +768,83 @@
   {
    "id": 12,
    "bab": "Bab 1",
-   "start": 86.0,
-   "end": 88.26,
-   "text": "Teman -temanmu kenal kamu yang dulu.",
+   "start": 63.51,
+   "end": 65.58,
+   "text": "Kamu belajar bilang nggak apa-apa.",
    "words": [
     {
-     "word": "Teman",
-     "start": 86.0,
-     "end": 86.88,
-     "p": 0.999
-    },
-    {
-     "word": "-temanmu",
-     "start": 86.88,
-     "end": 87.24,
-     "p": 0.957
-    },
-    {
-     "word": "kenal",
-     "start": 87.24,
-     "end": 87.54,
+     "word": "Kamu",
+     "start": 63.51,
+     "end": 63.94,
      "p": 1.0
     },
     {
-     "word": "kamu",
-     "start": 87.54,
-     "end": 87.82,
-     "p": 0.999
+     "word": "belajar",
+     "start": 63.94,
+     "end": 64.26,
+     "p": 1.0
     },
     {
-     "word": "yang",
-     "start": 87.82,
-     "end": 87.98,
-     "p": 0.999
+     "word": "bilang",
+     "start": 64.26,
+     "end": 64.7,
+     "p": 1.0
     },
     {
-     "word": "dulu.",
-     "start": 87.98,
-     "end": 88.26,
-     "p": 0.999
+     "word": "nggak",
+     "start": 64.7,
+     "end": 65.14,
+     "p": 0.979
+    },
+    {
+     "word": "apa",
+     "start": 65.14,
+     "end": 65.32,
+     "p": 0.991
+    },
+    {
+     "word": "-apa.",
+     "start": 65.32,
+     "end": 65.58,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 13,
    "bab": "Bab 1",
-   "start": 89.28,
-   "end": 89.94,
-   "text": "Yang lucu.",
+   "start": 66.93,
+   "end": 68.54,
+   "text": "Bahkan saat semuanya apa-apa.",
    "words": [
     {
-     "word": "Yang",
-     "start": 88.96,
-     "end": 89.4,
+     "word": "Bahkan",
+     "start": 66.93,
+     "end": 67.36,
+     "p": 0.999
+    },
+    {
+     "word": "saat",
+     "start": 67.36,
+     "end": 67.56,
      "p": 1.0
     },
     {
-     "word": "lucu.",
-     "start": 89.4,
-     "end": 89.94,
+     "word": "semuanya",
+     "start": 67.56,
+     "end": 67.98,
+     "p": 1.0
+    },
+    {
+     "word": "apa",
+     "start": 67.98,
+     "end": 68.26,
+     "p": 1.0
+    },
+    {
+     "word": "-apa.",
+     "start": 68.26,
+     "end": 68.54,
      "p": 1.0
     }
    ]
@@ -864,83 +852,65 @@
   {
    "id": 14,
    "bab": "Bab 1",
-   "start": 90.36,
-   "end": 91.84,
-   "text": "Yang selalu datang.",
+   "start": 70.28,
+   "end": 72.04,
+   "text": "Teman-temanmu kenal kamu yang dulu.",
    "words": [
     {
-     "word": "Yang",
-     "start": 90.36,
-     "end": 90.84,
-     "p": 1.0
+     "word": "Teman",
+     "start": 70.28,
+     "end": 70.72,
+     "p": 0.961
     },
     {
-     "word": "selalu",
-     "start": 90.84,
-     "end": 91.42,
-     "p": 1.0
+     "word": "-temanmu",
+     "start": 70.72,
+     "end": 71.06,
+     "p": 0.998
     },
     {
-     "word": "datang.",
-     "start": 91.42,
-     "end": 91.84,
+     "word": "kenal",
+     "start": 71.06,
+     "end": 71.34,
      "p": 0.999
+    },
+    {
+     "word": "kamu",
+     "start": 71.34,
+     "end": 71.56,
+     "p": 0.999
+    },
+    {
+     "word": "yang",
+     "start": 71.56,
+     "end": 71.72,
+     "p": 0.999
+    },
+    {
+     "word": "dulu.",
+     "start": 71.72,
+     "end": 72.04,
+     "p": 0.998
     }
    ]
   },
   {
    "id": 15,
    "bab": "Bab 1",
-   "start": 92.4,
-   "end": 96.04,
-   "text": "Mereka nggak sadar kamu sudah lama berhenti datang.",
+   "start": 72.74,
+   "end": 73.68,
+   "text": "Yang lucu.",
    "words": [
     {
-     "word": "Mereka",
-     "start": 92.4,
-     "end": 93.06,
-     "p": 1.0
-    },
-    {
-     "word": "nggak",
-     "start": 93.06,
-     "end": 93.22,
-     "p": 0.994
-    },
-    {
-     "word": "sadar",
-     "start": 93.22,
-     "end": 93.78,
-     "p": 1.0
-    },
-    {
-     "word": "kamu",
-     "start": 93.78,
-     "end": 94.62,
-     "p": 0.968
-    },
-    {
-     "word": "sudah",
-     "start": 94.62,
-     "end": 94.88,
+     "word": "Yang",
+     "start": 72.74,
+     "end": 73.18,
      "p": 0.999
     },
     {
-     "word": "lama",
-     "start": 94.88,
-     "end": 95.18,
-     "p": 1.0
-    },
-    {
-     "word": "berhenti",
-     "start": 95.18,
-     "end": 95.6,
-     "p": 1.0
-    },
-    {
-     "word": "datang.",
-     "start": 95.6,
-     "end": 96.04,
+     "word": "lucu.",
+     "start": 73.18,
+     "end": 73.68,
      "p": 1.0
     }
    ]
@@ -948,278 +918,260 @@
   {
    "id": 16,
    "bab": "Bab 1",
-   "start": 96.48,
-   "end": 98.4,
-   "text": "Dan nggak ada yang bertanya kenapa.",
+   "start": 74.06,
+   "end": 75.24,
+   "text": "Yang selalu datang.",
    "words": [
     {
-     "word": "Dan",
-     "start": 96.48,
-     "end": 97.12,
-     "p": 0.999
+     "word": "Yang",
+     "start": 74.06,
+     "end": 74.5,
+     "p": 1.0
     },
     {
-     "word": "nggak",
-     "start": 97.12,
-     "end": 97.26,
+     "word": "selalu",
+     "start": 74.5,
+     "end": 74.78,
      "p": 0.998
     },
     {
-     "word": "ada",
-     "start": 97.26,
-     "end": 97.5,
+     "word": "datang.",
+     "start": 74.78,
+     "end": 75.24,
      "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 97.5,
-     "end": 97.6,
-     "p": 1.0
-    },
-    {
-     "word": "bertanya",
-     "start": 97.6,
-     "end": 97.96,
-     "p": 0.978
-    },
-    {
-     "word": "kenapa.",
-     "start": 97.96,
-     "end": 98.4,
-     "p": 0.999
     }
    ]
   },
   {
    "id": 17,
    "bab": "Bab 1",
-   "start": 101.68,
-   "end": 106.9,
-   "text": "Orang yang pernah kamu cintai cuma singgah di beberapa bab.",
+   "start": 75.92,
+   "end": 77.14,
+   "text": "Mereka nggak sadar.",
    "words": [
     {
-     "word": "Orang",
-     "start": 101.68,
-     "end": 102.56,
-     "p": 0.995
+     "word": "Mereka",
+     "start": 75.92,
+     "end": 76.52,
+     "p": 0.999
     },
     {
-     "word": "yang",
-     "start": 102.56,
-     "end": 102.68,
+     "word": "nggak",
+     "start": 76.52,
+     "end": 76.62,
+     "p": 0.224
+    },
+    {
+     "word": "sadar.",
+     "start": 76.62,
+     "end": 77.14,
      "p": 1.0
-    },
-    {
-     "word": "pernah",
-     "start": 102.68,
-     "end": 102.88,
-     "p": 1.0
-    },
-    {
-     "word": "kamu",
-     "start": 102.88,
-     "end": 103.16,
-     "p": 1.0
-    },
-    {
-     "word": "cintai",
-     "start": 103.16,
-     "end": 103.8,
-     "p": 1.0
-    },
-    {
-     "word": "cuma",
-     "start": 103.8,
-     "end": 105.08,
-     "p": 0.913
-    },
-    {
-     "word": "singgah",
-     "start": 105.08,
-     "end": 106.04,
-     "p": 0.997
-    },
-    {
-     "word": "di",
-     "start": 106.04,
-     "end": 106.16,
-     "p": 1.0
-    },
-    {
-     "word": "beberapa",
-     "start": 106.16,
-     "end": 106.62,
-     "p": 1.0
-    },
-    {
-     "word": "bab.",
-     "start": 106.62,
-     "end": 106.9,
-     "p": 0.961
     }
    ]
   },
   {
    "id": 18,
    "bab": "Bab 1",
-   "start": 107.78,
-   "end": 109.76,
-   "text": "Dia tahu caramu tertawa.",
+   "start": 77.8,
+   "end": 79.46,
+   "text": "Kamu sudah lama berhenti datang.",
    "words": [
     {
-     "word": "Dia",
-     "start": 107.78,
-     "end": 108.58,
-     "p": 0.922
+     "word": "Kamu",
+     "start": 77.8,
+     "end": 78.24,
+     "p": 1.0
     },
     {
-     "word": "tahu",
-     "start": 108.58,
-     "end": 108.82,
-     "p": 0.959
-    },
-    {
-     "word": "caramu",
-     "start": 108.82,
-     "end": 109.2,
-     "p": 0.994
-    },
-    {
-     "word": "tertawa.",
-     "start": 109.2,
-     "end": 109.76,
+     "word": "sudah",
+     "start": 78.24,
+     "end": 78.4,
      "p": 0.999
+    },
+    {
+     "word": "lama",
+     "start": 78.4,
+     "end": 78.66,
+     "p": 1.0
+    },
+    {
+     "word": "berhenti",
+     "start": 78.66,
+     "end": 79.04,
+     "p": 0.999
+    },
+    {
+     "word": "datang.",
+     "start": 79.04,
+     "end": 79.46,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 19,
    "bab": "Bab 1",
-   "start": 110.28,
-   "end": 111.78,
-   "text": "Lagu kesukaanmu.",
+   "start": 80.06,
+   "end": 81.96,
+   "text": "Dan nggak ada yang bertanya kenapa.",
    "words": [
     {
-     "word": "Lagu",
-     "start": 110.28,
-     "end": 110.98,
-     "p": 0.997
+     "word": "Dan",
+     "start": 80.06,
+     "end": 80.7,
+     "p": 1.0
     },
     {
-     "word": "kesukaanmu.",
-     "start": 110.98,
-     "end": 111.78,
+     "word": "nggak",
+     "start": 80.7,
+     "end": 80.82,
+     "p": 0.994
+    },
+    {
+     "word": "ada",
+     "start": 80.82,
+     "end": 81.04,
      "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 81.04,
+     "end": 81.14,
+     "p": 1.0
+    },
+    {
+     "word": "bertanya",
+     "start": 81.14,
+     "end": 81.5,
+     "p": 1.0
+    },
+    {
+     "word": "kenapa.",
+     "start": 81.5,
+     "end": 81.96,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 20,
    "bab": "Bab 1",
-   "start": 112.48,
-   "end": 114.06,
-   "text": "Ketakutan terbesarmu.",
+   "start": 83.26,
+   "end": 87.62,
+   "text": "Orang yang pernah kamu cintai cuma singgah di beberapa bab.",
    "words": [
     {
-     "word": "Ketakutan",
-     "start": 112.48,
-     "end": 113.28,
+     "word": "Orang",
+     "start": 83.26,
+     "end": 84.14,
      "p": 0.999
     },
     {
-     "word": "terbesarmu.",
-     "start": 113.28,
-     "end": 114.06,
-     "p": 0.994
+     "word": "yang",
+     "start": 84.14,
+     "end": 84.26,
+     "p": 1.0
+    },
+    {
+     "word": "pernah",
+     "start": 84.26,
+     "end": 84.48,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 84.48,
+     "end": 84.74,
+     "p": 1.0
+    },
+    {
+     "word": "cintai",
+     "start": 84.74,
+     "end": 85.32,
+     "p": 1.0
+    },
+    {
+     "word": "cuma",
+     "start": 85.32,
+     "end": 86.52,
+     "p": 0.537
+    },
+    {
+     "word": "singgah",
+     "start": 86.52,
+     "end": 86.9,
+     "p": 0.999
+    },
+    {
+     "word": "di",
+     "start": 86.9,
+     "end": 87.0,
+     "p": 1.0
+    },
+    {
+     "word": "beberapa",
+     "start": 87.0,
+     "end": 87.42,
+     "p": 1.0
+    },
+    {
+     "word": "bab.",
+     "start": 87.42,
+     "end": 87.62,
+     "p": 0.952
     }
    ]
   },
   {
    "id": 21,
    "bab": "Bab 1",
-   "start": 114.82,
-   "end": 116.0,
-   "text": "Lalu dia pergi.",
+   "start": 88.64,
+   "end": 90.4,
+   "text": "Dia tahu caramu tertawa.",
    "words": [
     {
-     "word": "Lalu",
-     "start": 114.82,
-     "end": 115.5,
-     "p": 1.0
+     "word": "Dia",
+     "start": 88.64,
+     "end": 89.08,
+     "p": 0.999
     },
     {
-     "word": "dia",
-     "start": 115.5,
-     "end": 115.64,
-     "p": 0.998
+     "word": "tahu",
+     "start": 89.08,
+     "end": 89.34,
+     "p": 0.994
     },
     {
-     "word": "pergi.",
-     "start": 115.64,
-     "end": 116.0,
-     "p": 1.0
+     "word": "caramu",
+     "start": 89.34,
+     "end": 89.78,
+     "p": 0.992
+    },
+    {
+     "word": "tertawa.",
+     "start": 89.78,
+     "end": 90.4,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 22,
    "bab": "Bab 1",
-   "start": 116.74,
-   "end": 120.02,
-   "text": "Membawa halaman -halaman paling hangat yang pernah kamu punya.",
+   "start": 90.96,
+   "end": 92.44,
+   "text": "Lagu kesukaanmu.",
    "words": [
     {
-     "word": "Membawa",
-     "start": 116.74,
-     "end": 117.54,
-     "p": 0.995
+     "word": "Lagu",
+     "start": 90.96,
+     "end": 91.6,
+     "p": 0.993
     },
     {
-     "word": "halaman",
-     "start": 117.54,
-     "end": 117.94,
-     "p": 0.999
-    },
-    {
-     "word": "-halaman",
-     "start": 117.94,
-     "end": 118.32,
-     "p": 0.999
-    },
-    {
-     "word": "paling",
-     "start": 118.32,
-     "end": 118.64,
-     "p": 1.0
-    },
-    {
-     "word": "hangat",
-     "start": 118.64,
-     "end": 119.04,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 119.04,
-     "end": 119.18,
-     "p": 0.999
-    },
-    {
-     "word": "pernah",
-     "start": 119.18,
-     "end": 119.4,
-     "p": 1.0
-    },
-    {
-     "word": "kamu",
-     "start": 119.4,
-     "end": 119.66,
-     "p": 1.0
-    },
-    {
-     "word": "punya.",
-     "start": 119.66,
-     "end": 120.02,
+     "word": "kesukaanmu.",
+     "start": 91.6,
+     "end": 92.44,
      "p": 1.0
     }
    ]
@@ -1227,155 +1179,47 @@
   {
    "id": 23,
    "bab": "Bab 1",
-   "start": 120.82,
-   "end": 125.54,
-   "text": "Dan meninggalkanmu dengan halaman yang bahkan nggak sanggup kamu baca ulang.",
+   "start": 93.16,
+   "end": 94.36,
+   "text": "Ketakutan terbesarmu.",
    "words": [
     {
-     "word": "Dan",
-     "start": 120.66,
-     "end": 121.06,
-     "p": 0.999
+     "word": "Ketakutan",
+     "start": 93.16,
+     "end": 93.64,
+     "p": 0.997
     },
     {
-     "word": "meninggalkanmu",
-     "start": 121.06,
-     "end": 122.46,
-     "p": 0.999
-    },
-    {
-     "word": "dengan",
-     "start": 122.46,
-     "end": 122.66,
-     "p": 1.0
-    },
-    {
-     "word": "halaman",
-     "start": 122.66,
-     "end": 123.24,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 123.24,
-     "end": 123.46,
-     "p": 1.0
-    },
-    {
-     "word": "bahkan",
-     "start": 123.46,
-     "end": 124.08,
-     "p": 0.999
-    },
-    {
-     "word": "nggak",
-     "start": 124.08,
-     "end": 124.22,
-     "p": 0.139
-    },
-    {
-     "word": "sanggup",
-     "start": 124.22,
-     "end": 124.66,
-     "p": 1.0
-    },
-    {
-     "word": "kamu",
-     "start": 124.66,
-     "end": 124.86,
-     "p": 1.0
-    },
-    {
-     "word": "baca",
-     "start": 124.86,
-     "end": 125.16,
-     "p": 1.0
-    },
-    {
-     "word": "ulang.",
-     "start": 125.16,
-     "end": 125.54,
-     "p": 1.0
+     "word": "terbesarmu.",
+     "start": 93.64,
+     "end": 94.36,
+     "p": 0.997
     }
    ]
   },
   {
    "id": 24,
    "bab": "Bab 1",
-   "start": 128.18,
-   "end": 133.08,
-   "text": "Dan orang yang nanti datang cuma akan kenal kamu yang sudah kuat.",
+   "start": 95.48,
+   "end": 96.44,
+   "text": "Lalu dia pergi.",
    "words": [
     {
-     "word": "Dan",
-     "start": 128.18,
-     "end": 128.82,
-     "p": 0.83
+     "word": "Lalu",
+     "start": 95.48,
+     "end": 95.92,
+     "p": 1.0
     },
     {
-     "word": "orang",
-     "start": 128.82,
-     "end": 129.46,
-     "p": 0.956
-    },
-    {
-     "word": "yang",
-     "start": 129.46,
-     "end": 129.66,
+     "word": "dia",
+     "start": 95.92,
+     "end": 96.1,
      "p": 0.999
     },
     {
-     "word": "nanti",
-     "start": 129.66,
-     "end": 129.94,
-     "p": 1.0
-    },
-    {
-     "word": "datang",
-     "start": 129.94,
-     "end": 130.48,
-     "p": 0.999
-    },
-    {
-     "word": "cuma",
-     "start": 130.48,
-     "end": 131.52,
-     "p": 0.81
-    },
-    {
-     "word": "akan",
-     "start": 131.52,
-     "end": 131.76,
-     "p": 1.0
-    },
-    {
-     "word": "kenal",
-     "start": 131.76,
-     "end": 132.02,
-     "p": 1.0
-    },
-    {
-     "word": "kamu",
-     "start": 132.02,
-     "end": 132.3,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 132.3,
-     "end": 132.46,
-     "p": 1.0
-    },
-    {
-     "word": "sudah",
-     "start": 132.46,
-     "end": 132.7,
-     "p": 1.0
-    },
-    {
-     "word": "kuat.",
-     "start": 132.7,
-     "end": 133.08,
+     "word": "pergi.",
+     "start": 96.1,
+     "end": 96.44,
      "p": 1.0
     }
    ]
@@ -1383,330 +1227,317 @@
   {
    "id": 25,
    "bab": "Bab 1",
-   "start": 133.84,
-   "end": 140.18,
-   "text": "Mereka nggak akan pernah tahu berapa kali kamu hampir runtuh untuk bisa sampai di sana.",
+   "start": 97.64,
+   "end": 100.9,
+   "text": "Membawa halaman-halaman paling hangat yang pernah kamu punya.",
    "words": [
     {
-     "word": "Mereka",
-     "start": 133.84,
-     "end": 134.48,
+     "word": "Membawa",
+     "start": 97.64,
+     "end": 98.3,
+     "p": 0.886
+    },
+    {
+     "word": "halaman",
+     "start": 98.3,
+     "end": 98.72,
+     "p": 0.999
+    },
+    {
+     "word": "-halaman",
+     "start": 98.72,
+     "end": 99.1,
+     "p": 0.999
+    },
+    {
+     "word": "paling",
+     "start": 99.1,
+     "end": 99.4,
+     "p": 0.988
+    },
+    {
+     "word": "hangat",
+     "start": 99.4,
+     "end": 99.92,
      "p": 1.0
     },
     {
-     "word": "nggak",
-     "start": 134.48,
-     "end": 134.6,
-     "p": 0.28
-    },
-    {
-     "word": "akan",
-     "start": 134.6,
-     "end": 134.84,
-     "p": 1.0
+     "word": "yang",
+     "start": 99.92,
+     "end": 100.1,
+     "p": 0.975
     },
     {
      "word": "pernah",
-     "start": 134.84,
-     "end": 135.16,
-     "p": 1.0
-    },
-    {
-     "word": "tahu",
-     "start": 135.16,
-     "end": 135.58,
-     "p": 0.969
-    },
-    {
-     "word": "berapa",
-     "start": 135.58,
-     "end": 136.74,
-     "p": 0.993
-    },
-    {
-     "word": "kali",
-     "start": 136.74,
-     "end": 137.14,
+     "start": 100.1,
+     "end": 100.32,
      "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 137.14,
-     "end": 137.44,
-     "p": 1.0
+     "start": 100.32,
+     "end": 100.56,
+     "p": 0.999
     },
     {
-     "word": "hampir",
-     "start": 137.44,
-     "end": 137.8,
-     "p": 1.0
-    },
-    {
-     "word": "runtuh",
-     "start": 137.8,
-     "end": 138.26,
-     "p": 0.882,
-     "koreksi": true
-    },
-    {
-     "word": "untuk",
-     "start": 138.26,
-     "end": 139.1,
-     "p": 0.988
-    },
-    {
-     "word": "bisa",
-     "start": 139.1,
-     "end": 139.38,
-     "p": 1.0
-    },
-    {
-     "word": "sampai",
-     "start": 139.38,
-     "end": 139.78,
-     "p": 1.0
-    },
-    {
-     "word": "di",
-     "start": 139.78,
-     "end": 139.94,
-     "p": 0.966
-    },
-    {
-     "word": "sana.",
-     "start": 139.94,
-     "end": 140.18,
+     "word": "punya.",
+     "start": 100.56,
+     "end": 100.9,
      "p": 1.0
     }
    ]
   },
   {
    "id": 26,
-   "bab": "Bab 2",
-   "start": 143.34,
-   "end": 148.8,
-   "text": "Lalu, ada halaman -halaman yang kamu sembunyikan dari semua orang.",
+   "bab": "Bab 1",
+   "start": 101.54,
+   "end": 106.24,
+   "text": "Dan meninggalkanmu dengan halaman yang bahkan nggak sanggup kamu baca ulang.",
    "words": [
     {
-     "word": "Lalu,",
-     "start": 143.34,
-     "end": 143.92,
-     "p": 0.965
-    },
-    {
-     "word": "ada",
-     "start": 144.38,
-     "end": 145.16,
-     "p": 0.993
-    },
-    {
-     "word": "halaman",
-     "start": 145.16,
-     "end": 145.6,
-     "p": 0.999
-    },
-    {
-     "word": "-halaman",
-     "start": 145.6,
-     "end": 146.12,
-     "p": 0.999
-    },
-    {
-     "word": "yang",
-     "start": 146.12,
-     "end": 146.32,
-     "p": 0.999
-    },
-    {
-     "word": "kamu",
-     "start": 146.32,
-     "end": 146.6,
-     "p": 1.0
-    },
-    {
-     "word": "sembunyikan",
-     "start": 146.6,
-     "end": 147.4,
-     "p": 1.0
-    },
-    {
-     "word": "dari",
-     "start": 147.4,
-     "end": 148.06,
+     "word": "Dan",
+     "start": 101.54,
+     "end": 102.2,
      "p": 0.998
     },
     {
-     "word": "semua",
-     "start": 148.06,
-     "end": 148.4,
+     "word": "meninggalkanmu",
+     "start": 102.2,
+     "end": 102.88,
      "p": 1.0
     },
     {
-     "word": "orang.",
-     "start": 148.4,
-     "end": 148.8,
+     "word": "dengan",
+     "start": 102.88,
+     "end": 103.06,
+     "p": 1.0
+    },
+    {
+     "word": "halaman",
+     "start": 103.06,
+     "end": 103.62,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 103.62,
+     "end": 103.88,
+     "p": 1.0
+    },
+    {
+     "word": "bahkan",
+     "start": 103.88,
+     "end": 104.94,
+     "p": 0.981
+    },
+    {
+     "word": "nggak",
+     "start": 104.94,
+     "end": 105.06,
+     "p": 0.199
+    },
+    {
+     "word": "sanggup",
+     "start": 105.06,
+     "end": 105.46,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 105.46,
+     "end": 105.64,
+     "p": 1.0
+    },
+    {
+     "word": "baca",
+     "start": 105.64,
+     "end": 105.92,
+     "p": 1.0
+    },
+    {
+     "word": "ulang.",
+     "start": 105.92,
+     "end": 106.24,
      "p": 1.0
     }
    ]
   },
   {
    "id": 27,
-   "bab": "Bab 2",
-   "start": 151.6,
-   "end": 160.16,
-   "text": "Nggak ada yang lihat kamu menangis di kamar mandi, sambil menyalakan keran supaya suaramu tenggelam.",
+   "bab": "Bab 1",
+   "start": 108.1,
+   "end": 113.02,
+   "text": "Dan orang yang nanti datang cuma akan kenal kamu yang sudah kuat.",
    "words": [
     {
-     "word": "Nggak",
-     "start": 151.6,
-     "end": 152.52,
-     "p": 0.758
+     "word": "Dan",
+     "start": 108.1,
+     "end": 108.66,
+     "p": 0.888
     },
     {
-     "word": "ada",
-     "start": 152.52,
-     "end": 152.68,
-     "p": 1.0
+     "word": "orang",
+     "start": 108.66,
+     "end": 109.22,
+     "p": 0.964
     },
     {
      "word": "yang",
-     "start": 152.68,
-     "end": 152.8,
+     "start": 109.22,
+     "end": 109.4,
      "p": 1.0
     },
     {
-     "word": "lihat",
-     "start": 152.8,
-     "end": 153.06,
-     "p": 0.719
+     "word": "nanti",
+     "start": 109.4,
+     "end": 109.68,
+     "p": 1.0
+    },
+    {
+     "word": "datang",
+     "start": 109.68,
+     "end": 110.24,
+     "p": 0.999
+    },
+    {
+     "word": "cuma",
+     "start": 110.24,
+     "end": 111.52,
+     "p": 0.051
+    },
+    {
+     "word": "akan",
+     "start": 111.52,
+     "end": 111.76,
+     "p": 1.0
+    },
+    {
+     "word": "kenal",
+     "start": 111.76,
+     "end": 112.06,
+     "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 153.06,
-     "end": 153.32,
-     "p": 1.0
-    },
-    {
-     "word": "menangis",
-     "start": 153.32,
-     "end": 153.8,
-     "p": 1.0
-    },
-    {
-     "word": "di",
-     "start": 153.8,
-     "end": 153.94,
-     "p": 1.0
-    },
-    {
-     "word": "kamar",
-     "start": 153.94,
-     "end": 154.22,
+     "start": 112.06,
+     "end": 112.3,
      "p": 0.999
     },
     {
-     "word": "mandi,",
-     "start": 154.22,
-     "end": 154.74,
+     "word": "yang",
+     "start": 112.3,
+     "end": 112.46,
      "p": 1.0
     },
     {
-     "word": "sambil",
-     "start": 154.98,
-     "end": 156.8,
-     "p": 0.974
+     "word": "sudah",
+     "start": 112.46,
+     "end": 112.68,
+     "p": 1.0
     },
     {
-     "word": "menyalakan",
-     "start": 156.8,
-     "end": 157.3,
-     "p": 0.997
-    },
-    {
-     "word": "keran",
-     "start": 157.3,
-     "end": 157.72,
-     "p": 0.998
-    },
-    {
-     "word": "supaya",
-     "start": 157.72,
-     "end": 158.3,
-     "p": 0.997
-    },
-    {
-     "word": "suaramu",
-     "start": 158.3,
-     "end": 159.62,
-     "p": 0.999
-    },
-    {
-     "word": "tenggelam.",
-     "start": 159.62,
-     "end": 160.16,
-     "p": 0.999
+     "word": "kuat.",
+     "start": 112.68,
+     "end": 113.02,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 28,
-   "bab": "Bab 2",
-   "start": 162.46,
-   "end": 167.08,
-   "text": "Nggak ada yang lihat kamu cuci muka, menatap cermin.",
+   "bab": "Bab 1",
+   "start": 114.18,
+   "end": 120.0,
+   "text": "Mereka nggak akan pernah tahu berapa kali kamu hampir runtuh untuk bisa sampai di sana.",
    "words": [
     {
-     "word": "Nggak",
-     "start": 162.46,
-     "end": 163.38,
-     "p": 0.998
-    },
-    {
-     "word": "ada",
-     "start": 163.38,
-     "end": 163.56,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 163.56,
-     "end": 163.66,
-     "p": 1.0
-    },
-    {
-     "word": "lihat",
-     "start": 163.66,
-     "end": 163.88,
+     "word": "Mereka",
+     "start": 114.18,
+     "end": 114.74,
      "p": 0.999
+    },
+    {
+     "word": "nggak",
+     "start": 114.74,
+     "end": 114.86,
+     "p": 0.365
+    },
+    {
+     "word": "akan",
+     "start": 114.86,
+     "end": 115.04,
+     "p": 1.0
+    },
+    {
+     "word": "pernah",
+     "start": 115.04,
+     "end": 115.24,
+     "p": 1.0
+    },
+    {
+     "word": "tahu",
+     "start": 115.24,
+     "end": 115.62,
+     "p": 0.987
+    },
+    {
+     "word": "berapa",
+     "start": 115.62,
+     "end": 116.84,
+     "p": 0.989
+    },
+    {
+     "word": "kali",
+     "start": 116.84,
+     "end": 117.08,
+     "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 163.88,
-     "end": 164.14,
+     "start": 117.08,
+     "end": 117.3,
      "p": 1.0
     },
     {
-     "word": "cuci",
-     "start": 164.14,
-     "end": 164.44,
-     "p": 0.999
+     "word": "hampir",
+     "start": 117.3,
+     "end": 117.62,
+     "p": 1.0
     },
     {
-     "word": "muka,",
-     "start": 164.44,
-     "end": 164.9,
-     "p": 0.999
+     "word": "runtuh",
+     "start": 117.62,
+     "end": 118.02,
+     "p": 0.872
     },
     {
-     "word": "menatap",
-     "start": 165.92,
-     "end": 166.56,
-     "p": 0.999
+     "word": "untuk",
+     "start": 118.02,
+     "end": 119.12,
+     "p": 0.987
     },
     {
-     "word": "cermin.",
-     "start": 166.56,
-     "end": 167.08,
+     "word": "bisa",
+     "start": 119.12,
+     "end": 119.4,
+     "p": 1.0
+    },
+    {
+     "word": "sampai",
+     "start": 119.4,
+     "end": 119.68,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 119.68,
+     "end": 119.82,
+     "p": 0.988
+    },
+    {
+     "word": "sana.",
+     "start": 119.82,
+     "end": 120.0,
      "p": 1.0
     }
    ]
@@ -1714,62 +1545,68 @@
   {
    "id": 29,
    "bab": "Bab 2",
-   "start": 168.44,
-   "end": 173.12,
-   "text": "Lalu memaksa tersenyum lagi, seolah nggak terjadi apa -apa.",
+   "start": 123.22,
+   "end": 127.42,
+   "text": "Lalu ada halaman-halaman yang kamu sembunyikan dari semua orang.",
    "words": [
     {
      "word": "Lalu",
-     "start": 168.44,
-     "end": 169.36,
+     "start": 123.22,
+     "end": 123.68,
+     "p": 0.988
+    },
+    {
+     "word": "ada",
+     "start": 123.68,
+     "end": 124.26,
+     "p": 0.919
+    },
+    {
+     "word": "halaman",
+     "start": 124.26,
+     "end": 124.74,
+     "p": 1.0
+    },
+    {
+     "word": "-halaman",
+     "start": 124.74,
+     "end": 125.3,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 125.3,
+     "end": 125.5,
      "p": 0.999
     },
     {
-     "word": "memaksa",
-     "start": 169.36,
-     "end": 169.84,
-     "p": 0.99
-    },
-    {
-     "word": "tersenyum",
-     "start": 169.84,
-     "end": 170.28,
+     "word": "kamu",
+     "start": 125.5,
+     "end": 125.78,
      "p": 1.0
     },
     {
-     "word": "lagi,",
-     "start": 170.28,
-     "end": 170.7,
+     "word": "sembunyikan",
+     "start": 125.78,
+     "end": 126.44,
      "p": 1.0
     },
     {
-     "word": "seolah",
-     "start": 171.22,
-     "end": 172.06,
-     "p": 0.997
-    },
-    {
-     "word": "nggak",
-     "start": 172.06,
-     "end": 172.2,
-     "p": 0.969
-    },
-    {
-     "word": "terjadi",
-     "start": 172.2,
-     "end": 172.58,
+     "word": "dari",
+     "start": 126.44,
+     "end": 126.66,
      "p": 1.0
     },
     {
-     "word": "apa",
-     "start": 172.58,
-     "end": 172.84,
+     "word": "semua",
+     "start": 126.66,
+     "end": 127.04,
      "p": 1.0
     },
     {
-     "word": "-apa.",
-     "start": 172.84,
-     "end": 173.12,
+     "word": "orang.",
+     "start": 127.04,
+     "end": 127.42,
      "p": 1.0
     }
    ]
@@ -1777,203 +1614,401 @@
   {
    "id": 30,
    "bab": "Bab 2",
-   "start": 176.12,
-   "end": 180.3,
-   "text": "Nggak ada yang tahu pesan panjang yang kamu ketik malam itu.",
+   "start": 128.58,
+   "end": 134.92,
+   "text": "Nggak ada yang lihat kamu menangis di kamar mandi, sambil menyalakan keran, supaya suaramu tenggelam.",
    "words": [
     {
      "word": "Nggak",
-     "start": 176.12,
-     "end": 176.8,
-     "p": 0.677
+     "start": 128.58,
+     "end": 128.76,
+     "p": 0.739
     },
     {
      "word": "ada",
-     "start": 176.8,
-     "end": 176.98,
-     "p": 0.999
-    },
-    {
-     "word": "yang",
-     "start": 176.98,
-     "end": 177.12,
-     "p": 0.999
-    },
-    {
-     "word": "tahu",
-     "start": 177.12,
-     "end": 177.56,
-     "p": 0.956
-    },
-    {
-     "word": "pesan",
-     "start": 177.56,
-     "end": 178.48,
-     "p": 0.947
-    },
-    {
-     "word": "panjang",
-     "start": 178.48,
-     "end": 178.92,
+     "start": 128.76,
+     "end": 129.02,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 178.92,
-     "end": 179.06,
-     "p": 0.983
+     "start": 129.02,
+     "end": 129.16,
+     "p": 1.0
+    },
+    {
+     "word": "lihat",
+     "start": 129.16,
+     "end": 129.42,
+     "p": 0.818
     },
     {
      "word": "kamu",
-     "start": 179.06,
-     "end": 179.34,
-     "p": 0.999
-    },
-    {
-     "word": "ketik",
-     "start": 179.34,
-     "end": 179.66,
+     "start": 129.42,
+     "end": 129.7,
      "p": 1.0
     },
     {
-     "word": "malam",
-     "start": 179.66,
-     "end": 180.0,
+     "word": "menangis",
+     "start": 129.7,
+     "end": 130.14,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 130.14,
+     "end": 130.28,
      "p": 0.999
     },
     {
-     "word": "itu.",
-     "start": 180.0,
-     "end": 180.3,
+     "word": "kamar",
+     "start": 130.28,
+     "end": 130.56,
+     "p": 0.999
+    },
+    {
+     "word": "mandi,",
+     "start": 130.56,
+     "end": 131.0,
      "p": 1.0
+    },
+    {
+     "word": "sambil",
+     "start": 131.18,
+     "end": 131.96,
+     "p": 0.993
+    },
+    {
+     "word": "menyalakan",
+     "start": 131.96,
+     "end": 132.48,
+     "p": 0.998
+    },
+    {
+     "word": "keran,",
+     "start": 132.48,
+     "end": 133.02,
+     "p": 0.981
+    },
+    {
+     "word": "supaya",
+     "start": 133.28,
+     "end": 133.86,
+     "p": 1.0
+    },
+    {
+     "word": "suaramu",
+     "start": 133.86,
+     "end": 134.34,
+     "p": 0.999
+    },
+    {
+     "word": "tenggelam.",
+     "start": 134.34,
+     "end": 134.92,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 31,
    "bab": "Bab 2",
-   "start": 182.64,
-   "end": 184.54,
-   "text": "Aku lagi nggak baik -baik aja.",
+   "start": 135.7,
+   "end": 143.28,
+   "text": "Nggak ada yang lihat kamu cuci muka, menatap cermin, lalu memaksa tersenyum lagi seolah nggak terjadi apa-apa.",
    "words": [
     {
-     "word": "Aku",
-     "start": 182.64,
-     "end": 183.32,
-     "p": 0.995
+     "word": "Nggak",
+     "start": 135.7,
+     "end": 136.3,
+     "p": 0.997
     },
     {
-     "word": "lagi",
-     "start": 183.32,
-     "end": 183.58,
+     "word": "ada",
+     "start": 136.3,
+     "end": 136.48,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 136.48,
+     "end": 136.64,
+     "p": 1.0
+    },
+    {
+     "word": "lihat",
+     "start": 136.64,
+     "end": 136.92,
      "p": 0.999
     },
     {
+     "word": "kamu",
+     "start": 136.92,
+     "end": 137.16,
+     "p": 1.0
+    },
+    {
+     "word": "cuci",
+     "start": 137.16,
+     "end": 137.44,
+     "p": 0.999
+    },
+    {
+     "word": "muka,",
+     "start": 137.44,
+     "end": 137.9,
+     "p": 1.0
+    },
+    {
+     "word": "menatap",
+     "start": 138.56,
+     "end": 139.04,
+     "p": 0.999
+    },
+    {
+     "word": "cermin,",
+     "start": 139.04,
+     "end": 139.56,
+     "p": 1.0
+    },
+    {
+     "word": "lalu",
+     "start": 140.46,
+     "end": 140.72,
+     "p": 1.0
+    },
+    {
+     "word": "memaksa",
+     "start": 140.72,
+     "end": 141.16,
+     "p": 0.96
+    },
+    {
+     "word": "tersenyum",
+     "start": 141.16,
+     "end": 141.56,
+     "p": 0.999
+    },
+    {
+     "word": "lagi",
+     "start": 141.56,
+     "end": 141.86,
+     "p": 1.0
+    },
+    {
+     "word": "seolah",
+     "start": 141.86,
+     "end": 142.26,
+     "p": 0.997
+    },
+    {
      "word": "nggak",
-     "start": 183.58,
-     "end": 183.74,
-     "p": 0.956
+     "start": 142.26,
+     "end": 142.38,
+     "p": 0.971
     },
     {
-     "word": "baik",
-     "start": 183.74,
-     "end": 183.96,
+     "word": "terjadi",
+     "start": 142.38,
+     "end": 142.74,
      "p": 1.0
     },
     {
-     "word": "-baik",
-     "start": 183.96,
-     "end": 184.2,
+     "word": "apa",
+     "start": 142.74,
+     "end": 143.0,
      "p": 1.0
     },
     {
-     "word": "aja.",
-     "start": 184.2,
-     "end": 184.54,
-     "p": 0.964
+     "word": "-apa.",
+     "start": 143.0,
+     "end": 143.28,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 32,
    "bab": "Bab 2",
-   "start": 187.54,
-   "end": 192.26,
-   "text": "Lalu, kamu hapus huruf demi huruf.",
+   "start": 144.5,
+   "end": 150.26,
+   "text": "Nggak ada yang tahu pesan panjang yang kamu ketik malam itu. Aku lagi nggak baik-baik aja.",
    "words": [
     {
-     "word": "Lalu,",
-     "start": 187.54,
-     "end": 188.22,
-     "p": 0.996
+     "word": "Nggak",
+     "start": 144.5,
+     "end": 145.14,
+     "p": 0.998
+    },
+    {
+     "word": "ada",
+     "start": 145.14,
+     "end": 145.34,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 145.34,
+     "end": 145.5,
+     "p": 1.0
+    },
+    {
+     "word": "tahu",
+     "start": 145.5,
+     "end": 145.76,
+     "p": 0.998
+    },
+    {
+     "word": "pesan",
+     "start": 145.76,
+     "end": 146.08,
+     "p": 1.0
+    },
+    {
+     "word": "panjang",
+     "start": 146.08,
+     "end": 146.52,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 146.52,
+     "end": 146.7,
+     "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 188.22,
-     "end": 188.9,
-     "p": 0.996
-    },
-    {
-     "word": "hapus",
-     "start": 188.9,
-     "end": 189.4,
-     "p": 0.996
-    },
-    {
-     "word": "huruf",
-     "start": 189.4,
-     "end": 191.6,
-     "p": 0.698
-    },
-    {
-     "word": "demi",
-     "start": 191.6,
-     "end": 191.8,
+     "start": 146.7,
+     "end": 146.94,
      "p": 1.0
     },
     {
-     "word": "huruf.",
-     "start": 191.8,
-     "end": 192.26,
+     "word": "ketik",
+     "start": 146.94,
+     "end": 147.2,
      "p": 1.0
+    },
+    {
+     "word": "malam",
+     "start": 147.2,
+     "end": 147.48,
+     "p": 1.0
+    },
+    {
+     "word": "itu.",
+     "start": 147.48,
+     "end": 147.78,
+     "p": 1.0
+    },
+    {
+     "word": "Aku",
+     "start": 148.38,
+     "end": 149.02,
+     "p": 0.997
+    },
+    {
+     "word": "lagi",
+     "start": 149.02,
+     "end": 149.28,
+     "p": 1.0
+    },
+    {
+     "word": "nggak",
+     "start": 149.28,
+     "end": 149.44,
+     "p": 0.997
+    },
+    {
+     "word": "baik",
+     "start": 149.44,
+     "end": 149.64,
+     "p": 1.0
+    },
+    {
+     "word": "-baik",
+     "start": 149.64,
+     "end": 149.88,
+     "p": 1.0
+    },
+    {
+     "word": "aja.",
+     "start": 149.88,
+     "end": 150.26,
+     "p": 0.964
     }
    ]
   },
   {
    "id": 33,
    "bab": "Bab 2",
-   "start": 196.54,
-   "end": 198.46,
-   "text": "Karena kamu takut jadi beban.",
+   "start": 150.26,
+   "end": 157.16,
+   "text": "Lalu kamu hapus, huruf demi huruf, karena kamu takut jadi beban.",
    "words": [
     {
-     "word": "Karena",
-     "start": 196.54,
-     "end": 197.22,
-     "p": 0.991
+     "word": "Lalu",
+     "start": 150.26,
+     "end": 151.68,
+     "p": 0.954
     },
     {
      "word": "kamu",
-     "start": 197.22,
-     "end": 197.48,
+     "start": 151.68,
+     "end": 151.92,
+     "p": 0.995
+    },
+    {
+     "word": "hapus,",
+     "start": 151.92,
+     "end": 152.46,
      "p": 0.999
     },
     {
-     "word": "takut",
-     "start": 197.48,
-     "end": 197.76,
+     "word": "huruf",
+     "start": 153.04,
+     "end": 153.88,
+     "p": 0.999
+    },
+    {
+     "word": "demi",
+     "start": 153.88,
+     "end": 154.08,
+     "p": 1.0
+    },
+    {
+     "word": "huruf,",
+     "start": 154.08,
+     "end": 154.58,
+     "p": 1.0
+    },
+    {
+     "word": "karena",
+     "start": 154.84,
+     "end": 155.98,
      "p": 0.998
     },
     {
+     "word": "kamu",
+     "start": 155.98,
+     "end": 156.24,
+     "p": 1.0
+    },
+    {
+     "word": "takut",
+     "start": 156.24,
+     "end": 156.54,
+     "p": 1.0
+    },
+    {
      "word": "jadi",
-     "start": 197.76,
-     "end": 197.92,
+     "start": 156.54,
+     "end": 156.72,
      "p": 0.999
     },
     {
      "word": "beban.",
-     "start": 197.92,
-     "end": 198.46,
+     "start": 156.72,
+     "end": 157.16,
      "p": 1.0
     }
    ]
@@ -1981,149 +2016,185 @@
   {
    "id": 34,
    "bab": "Bab 2",
-   "start": 199.54,
-   "end": 202.78,
-   "text": "Karena kamu takut nggak ada yang benar -benar peduli.",
+   "start": 157.64,
+   "end": 160.84,
+   "text": "Karena kamu takut nggak ada yang benar-benar peduli.",
    "words": [
     {
      "word": "Karena",
-     "start": 199.54,
-     "end": 200.22,
+     "start": 157.64,
+     "end": 158.34,
      "p": 0.999
     },
     {
      "word": "kamu",
-     "start": 200.22,
-     "end": 200.48,
-     "p": 0.999
+     "start": 158.34,
+     "end": 158.6,
+     "p": 1.0
     },
     {
      "word": "takut",
-     "start": 200.48,
-     "end": 200.9,
+     "start": 158.6,
+     "end": 159.04,
      "p": 1.0
     },
     {
      "word": "nggak",
-     "start": 200.9,
-     "end": 201.5,
-     "p": 0.941
+     "start": 159.04,
+     "end": 159.44,
+     "p": 0.466
     },
     {
      "word": "ada",
-     "start": 201.5,
-     "end": 201.68,
+     "start": 159.44,
+     "end": 159.74,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 201.68,
-     "end": 201.78,
+     "start": 159.74,
+     "end": 159.9,
      "p": 1.0
     },
     {
      "word": "benar",
-     "start": 201.78,
-     "end": 202.06,
+     "start": 159.9,
+     "end": 160.18,
      "p": 1.0
     },
     {
      "word": "-benar",
-     "start": 202.06,
-     "end": 202.34,
+     "start": 160.18,
+     "end": 160.42,
      "p": 1.0
     },
     {
      "word": "peduli.",
-     "start": 202.34,
-     "end": 202.78,
-     "p": 0.999
+     "start": 160.42,
+     "end": 160.84,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 35,
    "bab": "Bab 2",
-   "start": 207.76,
-   "end": 213.26,
-   "text": "Nggak ada yang tahu kamu pernah duduk lama di pinggir kasur, menatap lantai.",
+   "start": 162.38,
+   "end": 169.86,
+   "text": "Nggak ada yang tahu kamu pernah duduk lama di pinggir kasur, menatap lantai, nggak punya tenaga untuk memulai hari.",
    "words": [
     {
      "word": "Nggak",
-     "start": 207.76,
-     "end": 208.38,
-     "p": 0.647
+     "start": 162.38,
+     "end": 162.74,
+     "p": 0.998
     },
     {
      "word": "ada",
-     "start": 208.38,
-     "end": 208.52,
+     "start": 162.74,
+     "end": 162.96,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 208.52,
-     "end": 208.62,
+     "start": 162.96,
+     "end": 163.14,
      "p": 1.0
     },
     {
      "word": "tahu",
-     "start": 208.62,
-     "end": 208.92,
-     "p": 0.983
+     "start": 163.14,
+     "end": 163.52,
+     "p": 0.996
     },
     {
      "word": "kamu",
-     "start": 208.92,
-     "end": 209.2,
-     "p": 0.981
+     "start": 163.52,
+     "end": 163.86,
+     "p": 0.999
     },
     {
      "word": "pernah",
-     "start": 209.2,
-     "end": 209.44,
-     "p": 0.998
+     "start": 163.86,
+     "end": 164.12,
+     "p": 0.999
     },
     {
      "word": "duduk",
-     "start": 209.44,
-     "end": 209.76,
+     "start": 164.12,
+     "end": 164.48,
      "p": 1.0
     },
     {
      "word": "lama",
-     "start": 209.76,
-     "end": 210.0,
+     "start": 164.48,
+     "end": 164.78,
      "p": 1.0
     },
     {
      "word": "di",
-     "start": 210.0,
-     "end": 210.14,
-     "p": 0.998
+     "start": 164.78,
+     "end": 164.96,
+     "p": 1.0
     },
     {
      "word": "pinggir",
-     "start": 210.14,
-     "end": 210.42,
+     "start": 164.96,
+     "end": 165.24,
      "p": 1.0
     },
     {
      "word": "kasur,",
-     "start": 210.42,
-     "end": 210.94,
+     "start": 165.24,
+     "end": 165.72,
      "p": 1.0
     },
     {
      "word": "menatap",
-     "start": 212.0,
-     "end": 212.66,
-     "p": 0.92
+     "start": 166.48,
+     "end": 166.8,
+     "p": 0.982
     },
     {
-     "word": "lantai.",
-     "start": 212.66,
-     "end": 213.26,
+     "word": "lantai,",
+     "start": 166.8,
+     "end": 167.3,
+     "p": 1.0
+    },
+    {
+     "word": "nggak",
+     "start": 168.14,
+     "end": 168.26,
+     "p": 0.993
+    },
+    {
+     "word": "punya",
+     "start": 168.26,
+     "end": 168.5,
+     "p": 1.0
+    },
+    {
+     "word": "tenaga",
+     "start": 168.5,
+     "end": 168.94,
+     "p": 1.0
+    },
+    {
+     "word": "untuk",
+     "start": 168.94,
+     "end": 169.2,
+     "p": 1.0
+    },
+    {
+     "word": "memulai",
+     "start": 169.2,
+     "end": 169.6,
+     "p": 1.0
+    },
+    {
+     "word": "hari.",
+     "start": 169.6,
+     "end": 169.86,
      "p": 1.0
     }
    ]
@@ -2131,44 +2202,116 @@
   {
    "id": 36,
    "bab": "Bab 2",
-   "start": 215.2,
-   "end": 217.54,
-   "text": "Nggak punya tenaga untuk memulai hari.",
+   "start": 170.62,
+   "end": 178.68,
+   "text": "Tapi kamu tetap berdiri, kamu tetap berangkat, dan nggak ada satu orang pun yang tahu betapa beratnya itu.",
    "words": [
     {
-     "word": "Nggak",
-     "start": 215.2,
-     "end": 215.82,
-     "p": 0.993
+     "word": "Tapi",
+     "start": 170.62,
+     "end": 171.34,
+     "p": 1.0
     },
     {
-     "word": "punya",
-     "start": 215.82,
-     "end": 216.06,
+     "word": "kamu",
+     "start": 171.34,
+     "end": 171.62,
      "p": 0.999
     },
     {
-     "word": "tenaga",
-     "start": 216.06,
-     "end": 216.54,
-     "p": 0.994
-    },
-    {
-     "word": "untuk",
-     "start": 216.54,
-     "end": 216.76,
+     "word": "tetap",
+     "start": 171.62,
+     "end": 171.92,
      "p": 1.0
     },
     {
-     "word": "memulai",
-     "start": 216.76,
-     "end": 217.24,
+     "word": "berdiri,",
+     "start": 171.92,
+     "end": 172.42,
      "p": 1.0
     },
     {
-     "word": "hari.",
-     "start": 217.24,
-     "end": 217.54,
+     "word": "kamu",
+     "start": 172.88,
+     "end": 173.46,
+     "p": 1.0
+    },
+    {
+     "word": "tetap",
+     "start": 173.46,
+     "end": 173.76,
+     "p": 1.0
+    },
+    {
+     "word": "berangkat,",
+     "start": 173.76,
+     "end": 174.32,
+     "p": 1.0
+    },
+    {
+     "word": "dan",
+     "start": 174.94,
+     "end": 175.54,
+     "p": 1.0
+    },
+    {
+     "word": "nggak",
+     "start": 175.54,
+     "end": 175.68,
+     "p": 0.998
+    },
+    {
+     "word": "ada",
+     "start": 175.68,
+     "end": 175.92,
+     "p": 1.0
+    },
+    {
+     "word": "satu",
+     "start": 175.92,
+     "end": 176.18,
+     "p": 1.0
+    },
+    {
+     "word": "orang",
+     "start": 176.18,
+     "end": 176.5,
+     "p": 1.0
+    },
+    {
+     "word": "pun",
+     "start": 176.5,
+     "end": 176.72,
+     "p": 0.979
+    },
+    {
+     "word": "yang",
+     "start": 176.72,
+     "end": 176.88,
+     "p": 1.0
+    },
+    {
+     "word": "tahu",
+     "start": 176.88,
+     "end": 177.24,
+     "p": 1.0
+    },
+    {
+     "word": "betapa",
+     "start": 177.24,
+     "end": 177.86,
+     "p": 1.0
+    },
+    {
+     "word": "beratnya",
+     "start": 177.86,
+     "end": 178.38,
+     "p": 1.0
+    },
+    {
+     "word": "itu.",
+     "start": 178.38,
+     "end": 178.68,
      "p": 1.0
     }
    ]
@@ -2176,350 +2319,428 @@
   {
    "id": 37,
    "bab": "Bab 2",
-   "start": 221.58,
-   "end": 223.12,
-   "text": "Tapi kamu tetap berdiri.",
+   "start": 180.26,
+   "end": 187.9,
+   "text": "Kadang yang paling menyakitkan bukan lukanya, tapi kenyataan bahwa nggak ada yang sadar kamu terluka.",
    "words": [
     {
-     "word": "Tapi",
-     "start": 221.58,
-     "end": 222.18,
+     "word": "Kadang",
+     "start": 180.26,
+     "end": 180.64,
+     "p": 0.922
+    },
+    {
+     "word": "yang",
+     "start": 180.64,
+     "end": 180.76,
+     "p": 0.979
+    },
+    {
+     "word": "paling",
+     "start": 180.76,
+     "end": 181.02,
+     "p": 0.999
+    },
+    {
+     "word": "menyakitkan",
+     "start": 181.02,
+     "end": 181.8,
+     "p": 0.999
+    },
+    {
+     "word": "bukan",
+     "start": 181.8,
+     "end": 182.58,
      "p": 0.95
     },
     {
-     "word": "kamu",
-     "start": 222.18,
-     "end": 222.4,
-     "p": 0.99
-    },
-    {
-     "word": "tetap",
-     "start": 222.4,
-     "end": 222.68,
+     "word": "lukanya,",
+     "start": 182.58,
+     "end": 183.12,
      "p": 0.998
     },
     {
-     "word": "berdiri.",
-     "start": 222.68,
-     "end": 223.12,
+     "word": "tapi",
+     "start": 183.62,
+     "end": 184.5,
+     "p": 0.992
+    },
+    {
+     "word": "kenyataan",
+     "start": 184.5,
+     "end": 185.14,
      "p": 1.0
+    },
+    {
+     "word": "bahwa",
+     "start": 185.14,
+     "end": 185.42,
+     "p": 0.999
+    },
+    {
+     "word": "nggak",
+     "start": 185.42,
+     "end": 185.54,
+     "p": 0.39
+    },
+    {
+     "word": "ada",
+     "start": 185.54,
+     "end": 185.74,
+     "p": 0.999
+    },
+    {
+     "word": "yang",
+     "start": 185.74,
+     "end": 185.88,
+     "p": 0.999
+    },
+    {
+     "word": "sadar",
+     "start": 185.88,
+     "end": 186.44,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 186.44,
+     "end": 187.38,
+     "p": 0.538
+    },
+    {
+     "word": "terluka.",
+     "start": 187.38,
+     "end": 187.9,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 38,
-   "bab": "Bab 2",
-   "start": 224.58,
-   "end": 225.98,
-   "text": "Kamu tetap berangkat.",
+   "bab": "Bab 3",
+   "start": 191.2,
+   "end": 196.38,
+   "text": "Dan dari semua orang, ada satu yang paling sering menyakitimu.",
    "words": [
     {
-     "word": "Kamu",
-     "start": 224.58,
-     "end": 225.18,
+     "word": "Dan",
+     "start": 191.2,
+     "end": 191.38,
+     "p": 0.958
+    },
+    {
+     "word": "dari",
+     "start": 191.38,
+     "end": 191.74,
+     "p": 1.0
+    },
+    {
+     "word": "semua",
+     "start": 191.74,
+     "end": 192.12,
+     "p": 1.0
+    },
+    {
+     "word": "orang,",
+     "start": 192.12,
+     "end": 192.7,
+     "p": 1.0
+    },
+    {
+     "word": "ada",
+     "start": 193.12,
+     "end": 194.12,
+     "p": 0.993
+    },
+    {
+     "word": "satu",
+     "start": 194.12,
+     "end": 194.64,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 194.64,
+     "end": 194.9,
+     "p": 1.0
+    },
+    {
+     "word": "paling",
+     "start": 194.9,
+     "end": 195.2,
+     "p": 1.0
+    },
+    {
+     "word": "sering",
+     "start": 195.2,
+     "end": 195.58,
+     "p": 1.0
+    },
+    {
+     "word": "menyakitimu.",
+     "start": 195.58,
+     "end": 196.38,
      "p": 0.999
-    },
-    {
-     "word": "tetap",
-     "start": 225.18,
-     "end": 225.44,
-     "p": 1.0
-    },
-    {
-     "word": "berangkat.",
-     "start": 225.44,
-     "end": 225.98,
-     "p": 1.0
     }
    ]
   },
   {
    "id": 39,
-   "bab": "Bab 2",
-   "start": 227.94,
-   "end": 230.2,
-   "text": "Dan nggak ada satu orang pun yang tahu",
+   "bab": "Bab 3",
+   "start": 197.66,
+   "end": 198.44,
+   "text": "Dirimu sendiri.",
    "words": [
     {
-     "word": "Dan",
-     "start": 227.94,
-     "end": 228.54,
-     "p": 0.998
-    },
-    {
-     "word": "nggak",
-     "start": 228.54,
-     "end": 228.68,
-     "p": 0.226
-    },
-    {
-     "word": "ada",
-     "start": 228.68,
-     "end": 228.9,
-     "p": 1.0
-    },
-    {
-     "word": "satu",
-     "start": 228.9,
-     "end": 229.14,
-     "p": 0.998
-    },
-    {
-     "word": "orang",
-     "start": 229.14,
-     "end": 229.46,
-     "p": 1.0
-    },
-    {
-     "word": "pun",
-     "start": 229.46,
-     "end": 229.68,
-     "p": 0.981
-    },
-    {
-     "word": "yang",
-     "start": 229.68,
-     "end": 229.84,
+     "word": "Dirimu",
+     "start": 197.66,
+     "end": 198.1,
      "p": 0.999
     },
     {
-     "word": "tahu",
-     "start": 229.84,
-     "end": 230.2,
-     "p": 0.976
+     "word": "sendiri.",
+     "start": 198.1,
+     "end": 198.44,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 40,
-   "bab": "Bab 2",
-   "start": 230.2,
-   "end": 232.9,
-   "text": "Betapa beratnya itu.",
+   "bab": "Bab 3",
+   "start": 200.54,
+   "end": 202.38,
+   "text": "Kamu ingat setiap kesalahanmu?",
    "words": [
     {
-     "word": "Betapa",
-     "start": 230.2,
-     "end": 232.22,
-     "p": 0.883
+     "word": "Kamu",
+     "start": 200.54,
+     "end": 200.98,
+     "p": 0.998
     },
     {
-     "word": "beratnya",
-     "start": 232.22,
-     "end": 232.66,
+     "word": "ingat",
+     "start": 200.98,
+     "end": 201.36,
+     "p": 0.999
+    },
+    {
+     "word": "setiap",
+     "start": 201.36,
+     "end": 201.72,
      "p": 1.0
     },
     {
-     "word": "itu.",
-     "start": 232.66,
-     "end": 232.9,
-     "p": 0.999
+     "word": "kesalahanmu?",
+     "start": 201.72,
+     "end": 202.38,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 41,
-   "bab": "Bab 2",
-   "start": 237.24,
-   "end": 240.98,
-   "text": "Kadang, yang paling menyakitkan bukan lukanya.",
+   "bab": "Bab 3",
+   "start": 203.98,
+   "end": 205.44,
+   "text": "Setiap kalimat yang salah?",
    "words": [
     {
-     "word": "Kadang,",
-     "start": 237.24,
-     "end": 237.86,
-     "p": 0.984
-    },
-    {
-     "word": "yang",
-     "start": 238.38,
-     "end": 239.48,
-     "p": 0.953
-    },
-    {
-     "word": "paling",
-     "start": 239.48,
-     "end": 239.72,
+     "word": "Setiap",
+     "start": 203.98,
+     "end": 204.42,
      "p": 1.0
     },
     {
-     "word": "menyakitkan",
-     "start": 239.72,
-     "end": 240.26,
+     "word": "kalimat",
+     "start": 204.42,
+     "end": 204.84,
      "p": 0.999
     },
     {
-     "word": "bukan",
-     "start": 240.26,
-     "end": 240.5,
-     "p": 0.999
+     "word": "yang",
+     "start": 204.84,
+     "end": 205.0,
+     "p": 1.0
     },
     {
-     "word": "lukanya.",
-     "start": 240.5,
-     "end": 240.98,
-     "p": 0.996
+     "word": "salah?",
+     "start": 205.0,
+     "end": 205.44,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 42,
-   "bab": "Bab 2",
-   "start": 242.32,
-   "end": 244.72,
-   "text": "Tapi kenyataan bahwa",
+   "bab": "Bab 3",
+   "start": 206.74,
+   "end": 208.02,
+   "text": "Setiap orang yang pergi?",
    "words": [
     {
-     "word": "Tapi",
-     "start": 242.32,
-     "end": 243.44,
-     "p": 0.998
+     "word": "Setiap",
+     "start": 206.74,
+     "end": 207.18,
+     "p": 1.0
     },
     {
-     "word": "kenyataan",
-     "start": 243.44,
-     "end": 244.1,
+     "word": "orang",
+     "start": 207.18,
+     "end": 207.46,
      "p": 0.999
     },
     {
-     "word": "bahwa",
-     "start": 244.1,
-     "end": 244.72,
+     "word": "yang",
+     "start": 207.46,
+     "end": 207.64,
+     "p": 1.0
+    },
+    {
+     "word": "pergi?",
+     "start": 207.64,
+     "end": 208.02,
      "p": 1.0
     }
    ]
   },
   {
    "id": 43,
-   "bab": "Bab 2",
-   "start": 244.72,
-   "end": 247.04,
-   "text": "Nggak ada yang sadar",
+   "bab": "Bab 3",
+   "start": 209.2,
+   "end": 211.24,
+   "text": "Setiap kesempatan yang kamu lewatkan?",
    "words": [
     {
-     "word": "Nggak",
-     "start": 244.72,
-     "end": 246.16,
-     "p": 0.499
+     "word": "Setiap",
+     "start": 209.2,
+     "end": 209.64,
+     "p": 1.0
     },
     {
-     "word": "ada",
-     "start": 246.16,
-     "end": 246.32,
+     "word": "kesempatan",
+     "start": 209.64,
+     "end": 210.32,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 246.32,
-     "end": 246.46,
+     "start": 210.32,
+     "end": 210.44,
      "p": 1.0
     },
     {
-     "word": "sadar",
-     "start": 246.46,
-     "end": 247.04,
+     "word": "kamu",
+     "start": 210.44,
+     "end": 210.66,
+     "p": 1.0
+    },
+    {
+     "word": "lewatkan?",
+     "start": 210.66,
+     "end": 211.24,
      "p": 1.0
     }
    ]
   },
   {
    "id": 44,
-   "bab": "Bab 2",
-   "start": 247.04,
-   "end": 249.4,
-   "text": "Kamu terluka.",
+   "bab": "Bab 3",
+   "start": 212.26,
+   "end": 216.06,
+   "text": "Kamu membacanya berulang-ulang setiap malam.",
    "words": [
     {
      "word": "Kamu",
-     "start": 247.04,
-     "end": 249.0,
-     "p": 0.669
+     "start": 212.26,
+     "end": 213.14,
+     "p": 1.0
     },
     {
-     "word": "terluka.",
-     "start": 249.0,
-     "end": 249.4,
-     "p": 0.993
+     "word": "membacanya",
+     "start": 213.14,
+     "end": 213.74,
+     "p": 0.999
+    },
+    {
+     "word": "berulang",
+     "start": 213.74,
+     "end": 214.5,
+     "p": 1.0
+    },
+    {
+     "word": "-ulang",
+     "start": 214.5,
+     "end": 214.96,
+     "p": 1.0
+    },
+    {
+     "word": "setiap",
+     "start": 214.96,
+     "end": 215.66,
+     "p": 0.998
+    },
+    {
+     "word": "malam.",
+     "start": 215.66,
+     "end": 216.06,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 45,
    "bab": "Bab 3",
-   "start": 252.55,
-   "end": 261.71,
-   "text": "Dan dari semua orang, ada satu yang paling sering menyakitimu, dirimu sendiri.",
+   "start": 217.08,
+   "end": 220.6,
+   "text": "Sampai kamu percaya, mungkin memang kamu yang salah.",
    "words": [
     {
-     "word": "Dan",
-     "start": 252.55,
-     "end": 252.95,
-     "p": 0.965
+     "word": "Sampai",
+     "start": 217.08,
+     "end": 217.52,
+     "p": 0.999
     },
     {
-     "word": "dari",
-     "start": 252.95,
-     "end": 254.25,
-     "p": 0.974
-    },
-    {
-     "word": "semua",
-     "start": 254.25,
-     "end": 254.61,
+     "word": "kamu",
+     "start": 217.52,
+     "end": 217.76,
      "p": 1.0
     },
     {
-     "word": "orang,",
-     "start": 254.61,
-     "end": 255.11,
+     "word": "percaya,",
+     "start": 217.76,
+     "end": 218.2,
      "p": 1.0
     },
     {
-     "word": "ada",
-     "start": 255.39,
-     "end": 256.75,
-     "p": 0.992
+     "word": "mungkin",
+     "start": 218.84,
+     "end": 219.54,
+     "p": 1.0
     },
     {
-     "word": "satu",
-     "start": 256.75,
-     "end": 257.11,
+     "word": "memang",
+     "start": 219.54,
+     "end": 219.82,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 219.82,
+     "end": 220.12,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 257.11,
-     "end": 257.37,
+     "start": 220.12,
+     "end": 220.28,
      "p": 1.0
     },
     {
-     "word": "paling",
-     "start": 257.37,
-     "end": 258.17,
-     "p": 1.0
-    },
-    {
-     "word": "sering",
-     "start": 258.17,
-     "end": 258.51,
-     "p": 1.0
-    },
-    {
-     "word": "menyakitimu,",
-     "start": 258.51,
-     "end": 259.35,
-     "p": 0.998
-    },
-    {
-     "word": "dirimu",
-     "start": 260.23,
-     "end": 261.35,
-     "p": 0.999
-    },
-    {
-     "word": "sendiri.",
-     "start": 261.35,
-     "end": 261.71,
+     "word": "salah.",
+     "start": 220.28,
+     "end": 220.6,
      "p": 1.0
     }
    ]
@@ -2527,110 +2748,44 @@
   {
    "id": 46,
    "bab": "Bab 3",
-   "start": 263.71,
-   "end": 274.65,
-   "text": "Kamu ingat setiap kesalahanmu, setiap kalimat yang salah, setiap orang yang pergi, setiap kesempatan yang kamu lewatkan.",
+   "start": 221.78,
+   "end": 223.68,
+   "text": "Mungkin memang kamu yang nggak cukup.",
    "words": [
     {
-     "word": "Kamu",
-     "start": 263.71,
-     "end": 264.91,
-     "p": 0.994
+     "word": "Mungkin",
+     "start": 221.78,
+     "end": 222.2,
+     "p": 0.917
     },
     {
-     "word": "ingat",
-     "start": 264.91,
-     "end": 265.31,
-     "p": 0.999
-    },
-    {
-     "word": "setiap",
-     "start": 265.31,
-     "end": 265.95,
-     "p": 1.0
-    },
-    {
-     "word": "kesalahanmu,",
-     "start": 265.95,
-     "end": 266.69,
-     "p": 1.0
-    },
-    {
-     "word": "setiap",
-     "start": 267.57,
-     "end": 268.39,
-     "p": 1.0
-    },
-    {
-     "word": "kalimat",
-     "start": 268.39,
-     "end": 268.79,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 268.79,
-     "end": 268.95,
-     "p": 1.0
-    },
-    {
-     "word": "salah,",
-     "start": 268.95,
-     "end": 269.43,
-     "p": 0.999
-    },
-    {
-     "word": "setiap",
-     "start": 270.07,
-     "end": 270.79,
-     "p": 1.0
-    },
-    {
-     "word": "orang",
-     "start": 270.79,
-     "end": 271.05,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 271.05,
-     "end": 271.23,
-     "p": 1.0
-    },
-    {
-     "word": "pergi,",
-     "start": 271.23,
-     "end": 271.65,
-     "p": 1.0
-    },
-    {
-     "word": "setiap",
-     "start": 272.35,
-     "end": 273.09,
-     "p": 1.0
-    },
-    {
-     "word": "kesempatan",
-     "start": 273.09,
-     "end": 273.69,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 273.69,
-     "end": 273.83,
+     "word": "memang",
+     "start": 222.2,
+     "end": 222.56,
      "p": 0.999
     },
     {
      "word": "kamu",
-     "start": 273.83,
-     "end": 274.05,
+     "start": 222.56,
+     "end": 222.98,
+     "p": 0.996
+    },
+    {
+     "word": "yang",
+     "start": 222.98,
+     "end": 223.14,
      "p": 1.0
     },
     {
-     "word": "lewatkan.",
-     "start": 274.05,
-     "end": 274.65,
+     "word": "nggak",
+     "start": 223.14,
+     "end": 223.26,
+     "p": 0.411
+    },
+    {
+     "word": "cukup.",
+     "start": 223.26,
+     "end": 223.68,
      "p": 1.0
     }
    ]
@@ -2638,221 +2793,155 @@
   {
    "id": 47,
    "bab": "Bab 3",
-   "start": 276.95,
-   "end": 285.77,
-   "text": "Kamu membacanya berulang -ulang, setiap malam, sampai kamu percaya, mungkin memang kamu yang salah.",
+   "start": 225.6,
+   "end": 227.52,
+   "text": "Lalu kamu melihat hidup orang lain.",
    "words": [
     {
-     "word": "Kamu",
-     "start": 276.95,
-     "end": 277.83,
-     "p": 0.981
-    },
-    {
-     "word": "membacanya",
-     "start": 277.83,
-     "end": 278.71,
-     "p": 0.98
-    },
-    {
-     "word": "berulang",
-     "start": 278.71,
-     "end": 279.11,
-     "p": 1.0
-    },
-    {
-     "word": "-ulang,",
-     "start": 279.11,
-     "end": 279.55,
-     "p": 1.0
-    },
-    {
-     "word": "setiap",
-     "start": 279.85,
-     "end": 280.69,
-     "p": 0.993
-    },
-    {
-     "word": "malam,",
-     "start": 280.69,
-     "end": 281.13,
-     "p": 1.0
-    },
-    {
-     "word": "sampai",
-     "start": 281.71,
-     "end": 282.41,
-     "p": 0.967
+     "word": "Lalu",
+     "start": 225.6,
+     "end": 226.02,
+     "p": 0.777
     },
     {
      "word": "kamu",
-     "start": 282.41,
-     "end": 282.63,
+     "start": 226.02,
+     "end": 226.24,
+     "p": 0.995
+    },
+    {
+     "word": "melihat",
+     "start": 226.24,
+     "end": 226.68,
      "p": 1.0
     },
     {
-     "word": "percaya,",
-     "start": 282.63,
-     "end": 283.21,
-     "p": 1.0
+     "word": "hidup",
+     "start": 226.68,
+     "end": 226.98,
+     "p": 0.999
     },
     {
-     "word": "mungkin",
-     "start": 283.65,
-     "end": 284.73,
-     "p": 0.998
+     "word": "orang",
+     "start": 226.98,
+     "end": 227.18,
+     "p": 0.999
     },
     {
-     "word": "memang",
-     "start": 284.73,
-     "end": 284.99,
-     "p": 0.998
-    },
-    {
-     "word": "kamu",
-     "start": 284.99,
-     "end": 285.25,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 285.25,
-     "end": 285.45,
-     "p": 1.0
-    },
-    {
-     "word": "salah.",
-     "start": 285.45,
-     "end": 285.77,
-     "p": 1.0
+     "word": "lain.",
+     "start": 227.18,
+     "end": 227.52,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 48,
    "bab": "Bab 3",
-   "start": 287.11,
-   "end": 288.57,
-   "text": "Mungkin memang kamu yang nggak cukup.",
+   "start": 228.96,
+   "end": 233.76,
+   "text": "Mereka tampak bahagia, dicintai, berhasil.",
    "words": [
     {
-     "word": "Mungkin",
-     "start": 286.87,
-     "end": 287.31,
+     "word": "Mereka",
+     "start": 228.96,
+     "end": 229.38,
      "p": 1.0
     },
     {
-     "word": "memang",
-     "start": 287.31,
-     "end": 287.53,
-     "p": 0.891
-    },
-    {
-     "word": "kamu",
-     "start": 287.53,
-     "end": 287.83,
+     "word": "tampak",
+     "start": 229.38,
+     "end": 229.7,
      "p": 1.0
     },
     {
-     "word": "yang",
-     "start": 287.83,
-     "end": 288.01,
+     "word": "bahagia,",
+     "start": 229.7,
+     "end": 230.3,
      "p": 1.0
     },
     {
-     "word": "nggak",
-     "start": 288.01,
-     "end": 288.13,
-     "p": 0.334
+     "word": "dicintai,",
+     "start": 231.44,
+     "end": 232.12,
+     "p": 0.995
     },
     {
-     "word": "cukup.",
-     "start": 288.13,
-     "end": 288.57,
-     "p": 1.0
+     "word": "berhasil.",
+     "start": 233.12,
+     "end": 233.76,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 49,
    "bab": "Bab 3",
-   "start": 291.07,
-   "end": 293.49,
-   "text": "Lalu, kamu melihat hidup orang lain.",
+   "start": 234.6,
+   "end": 236.5,
+   "text": "Dan kamu bertanya pelan.",
    "words": [
     {
-     "word": "Lalu,",
-     "start": 290.97,
-     "end": 291.41,
+     "word": "Dan",
+     "start": 234.6,
+     "end": 235.44,
      "p": 0.999
     },
     {
      "word": "kamu",
-     "start": 291.71,
-     "end": 292.25,
-     "p": 0.999
-    },
-    {
-     "word": "melihat",
-     "start": 292.25,
-     "end": 292.61,
+     "start": 235.44,
+     "end": 235.68,
      "p": 1.0
     },
     {
-     "word": "hidup",
-     "start": 292.61,
-     "end": 292.89,
-     "p": 0.999
+     "word": "bertanya",
+     "start": 235.68,
+     "end": 236.08,
+     "p": 1.0
     },
     {
-     "word": "orang",
-     "start": 292.89,
-     "end": 293.11,
-     "p": 0.999
-    },
-    {
-     "word": "lain.",
-     "start": 293.11,
-     "end": 293.49,
-     "p": 0.999
+     "word": "pelan.",
+     "start": 236.08,
+     "end": 236.5,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 50,
    "bab": "Bab 3",
-   "start": 295.03,
-   "end": 299.79,
-   "text": "Mereka tampak bahagia, dicintai, berhasil.",
+   "start": 237.46,
+   "end": 239.78,
+   "text": "Kenapa cuma aku yang begini?",
    "words": [
     {
-     "word": "Mereka",
-     "start": 295.03,
-     "end": 295.91,
-     "p": 0.992
-    },
-    {
-     "word": "tampak",
-     "start": 295.91,
-     "end": 296.19,
-     "p": 1.0
-    },
-    {
-     "word": "bahagia,",
-     "start": 296.19,
-     "end": 296.75,
-     "p": 1.0
-    },
-    {
-     "word": "dicintai,",
-     "start": 297.69,
-     "end": 298.27,
+     "word": "Kenapa",
+     "start": 237.46,
+     "end": 238.3,
      "p": 0.999
     },
     {
-     "word": "berhasil.",
-     "start": 299.17,
-     "end": 299.79,
+     "word": "cuma",
+     "start": 238.3,
+     "end": 238.58,
+     "p": 1.0
+    },
+    {
+     "word": "aku",
+     "start": 238.58,
+     "end": 239.06,
+     "p": 0.999
+    },
+    {
+     "word": "yang",
+     "start": 239.06,
+     "end": 239.28,
+     "p": 1.0
+    },
+    {
+     "word": "begini?",
+     "start": 239.28,
+     "end": 239.78,
      "p": 1.0
     }
    ]
@@ -2860,62 +2949,50 @@
   {
    "id": 51,
    "bab": "Bab 3",
-   "start": 302.27,
-   "end": 306.91,
-   "text": "Dan kamu bertanya pelan, kenapa cuma aku yang begini?",
+   "start": 241.5,
+   "end": 243.9,
+   "text": "Padahal kamu cuma melihat satu halaman mereka.",
    "words": [
     {
-     "word": "Dan",
-     "start": 302.27,
-     "end": 303.07,
-     "p": 0.91
+     "word": "Padahal",
+     "start": 241.5,
+     "end": 241.92,
+     "p": 0.999
     },
     {
      "word": "kamu",
-     "start": 303.07,
-     "end": 303.31,
-     "p": 0.999
-    },
-    {
-     "word": "bertanya",
-     "start": 303.31,
-     "end": 303.69,
+     "start": 241.92,
+     "end": 242.16,
      "p": 1.0
-    },
-    {
-     "word": "pelan,",
-     "start": 303.69,
-     "end": 304.09,
-     "p": 0.999
-    },
-    {
-     "word": "kenapa",
-     "start": 304.83,
-     "end": 305.67,
-     "p": 0.912
     },
     {
      "word": "cuma",
-     "start": 305.67,
-     "end": 305.91,
+     "start": 242.16,
+     "end": 242.4,
+     "p": 1.0
+    },
+    {
+     "word": "melihat",
+     "start": 242.4,
+     "end": 242.78,
+     "p": 1.0
+    },
+    {
+     "word": "satu",
+     "start": 242.78,
+     "end": 243.1,
      "p": 0.999
     },
     {
-     "word": "aku",
-     "start": 305.91,
-     "end": 306.19,
+     "word": "halaman",
+     "start": 243.1,
+     "end": 243.5,
      "p": 1.0
     },
     {
-     "word": "yang",
-     "start": 306.19,
-     "end": 306.37,
-     "p": 1.0
-    },
-    {
-     "word": "begini?",
-     "start": 306.37,
-     "end": 306.91,
+     "word": "mereka.",
+     "start": 243.5,
+     "end": 243.9,
      "p": 1.0
     }
    ]
@@ -2923,209 +3000,221 @@
   {
    "id": 52,
    "bab": "Bab 3",
-   "start": 309.07,
-   "end": 312.53,
-   "text": "Padahal, kamu cuma melihat satu halaman mereka.",
+   "start": 245.0,
+   "end": 248.1,
+   "text": "Sama seperti mereka yang cuma melihat satu halamanmu.",
    "words": [
     {
-     "word": "Padahal,",
-     "start": 309.07,
-     "end": 309.87,
+     "word": "Sama",
+     "start": 245.0,
+     "end": 245.42,
      "p": 0.999
     },
     {
-     "word": "kamu",
-     "start": 310.17,
-     "end": 310.95,
-     "p": 0.999
+     "word": "seperti",
+     "start": 245.42,
+     "end": 245.72,
+     "p": 1.0
+    },
+    {
+     "word": "mereka",
+     "start": 245.72,
+     "end": 246.08,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 246.08,
+     "end": 246.4,
+     "p": 1.0
     },
     {
      "word": "cuma",
-     "start": 310.95,
-     "end": 311.17,
-     "p": 0.999
+     "start": 246.4,
+     "end": 246.82,
+     "p": 0.998
     },
     {
      "word": "melihat",
-     "start": 311.17,
-     "end": 311.51,
+     "start": 246.82,
+     "end": 247.16,
      "p": 1.0
     },
     {
      "word": "satu",
-     "start": 311.51,
-     "end": 311.75,
+     "start": 247.16,
+     "end": 247.48,
+     "p": 1.0
+    },
+    {
+     "word": "halamanmu.",
+     "start": 247.48,
+     "end": 248.1,
      "p": 0.999
-    },
-    {
-     "word": "halaman",
-     "start": 311.75,
-     "end": 312.13,
-     "p": 1.0
-    },
-    {
-     "word": "mereka.",
-     "start": 312.13,
-     "end": 312.53,
-     "p": 1.0
     }
    ]
   },
   {
    "id": 53,
    "bab": "Bab 3",
-   "start": 313.77,
-   "end": 317.15,
-   "text": "Sama seperti mereka, yang cuma melihat satu halamanmu.",
+   "start": 249.06,
+   "end": 252.96,
+   "text": "Tapi malam itu, kamu tetap merasa sendirian.",
    "words": [
     {
-     "word": "Sama",
-     "start": 313.57,
-     "end": 313.97,
+     "word": "Tapi",
+     "start": 249.06,
+     "end": 249.86,
+     "p": 0.953
+    },
+    {
+     "word": "malam",
+     "start": 249.86,
+     "end": 250.22,
      "p": 0.999
     },
     {
-     "word": "seperti",
-     "start": 313.97,
-     "end": 314.27,
+     "word": "itu,",
+     "start": 250.22,
+     "end": 250.56,
      "p": 1.0
     },
     {
-     "word": "mereka,",
-     "start": 314.27,
-     "end": 314.71,
+     "word": "kamu",
+     "start": 251.06,
+     "end": 251.74,
+     "p": 0.994
+    },
+    {
+     "word": "tetap",
+     "start": 251.74,
+     "end": 252.06,
+     "p": 0.996
+    },
+    {
+     "word": "merasa",
+     "start": 252.06,
+     "end": 252.42,
      "p": 1.0
     },
     {
-     "word": "yang",
-     "start": 315.11,
-     "end": 315.69,
+     "word": "sendirian.",
+     "start": 252.42,
+     "end": 252.96,
      "p": 0.999
-    },
-    {
-     "word": "cuma",
-     "start": 315.69,
-     "end": 315.93,
-     "p": 1.0
-    },
-    {
-     "word": "melihat",
-     "start": 315.93,
-     "end": 316.31,
-     "p": 1.0
-    },
-    {
-     "word": "satu",
-     "start": 316.31,
-     "end": 316.55,
-     "p": 1.0
-    },
-    {
-     "word": "halamanmu.",
-     "start": 316.55,
-     "end": 317.15,
-     "p": 1.0
     }
    ]
   },
   {
    "id": 54,
    "bab": "Bab 3",
-   "start": 318.89,
-   "end": 322.97,
-   "text": "Tapi malam itu, kamu tetap merasa sendirian.",
+   "start": 254.18,
+   "end": 256.2,
+   "text": "Bukan karena nggak ada orang di sekitarmu.",
    "words": [
     {
-     "word": "Tapi",
-     "start": 318.89,
-     "end": 319.69,
+     "word": "Bukan",
+     "start": 254.18,
+     "end": 254.58,
      "p": 1.0
     },
     {
-     "word": "malam",
-     "start": 319.69,
-     "end": 320.03,
-     "p": 0.998
-    },
-    {
-     "word": "itu,",
-     "start": 320.03,
-     "end": 320.35,
+     "word": "karena",
+     "start": 254.58,
+     "end": 254.88,
      "p": 1.0
     },
     {
-     "word": "kamu",
-     "start": 321.07,
-     "end": 321.79,
+     "word": "nggak",
+     "start": 254.88,
+     "end": 255.02,
+     "p": 0.515
+    },
+    {
+     "word": "ada",
+     "start": 255.02,
+     "end": 255.24,
+     "p": 1.0
+    },
+    {
+     "word": "orang",
+     "start": 255.24,
+     "end": 255.44,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 255.44,
+     "end": 255.58,
      "p": 0.999
     },
     {
-     "word": "tetap",
-     "start": 321.79,
-     "end": 322.07,
-     "p": 0.995
-    },
-    {
-     "word": "merasa",
-     "start": 322.07,
-     "end": 322.41,
-     "p": 1.0
-    },
-    {
-     "word": "sendirian.",
-     "start": 322.41,
-     "end": 322.97,
-     "p": 0.998
+     "word": "sekitarmu.",
+     "start": 255.58,
+     "end": 256.2,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 55,
    "bab": "Bab 3",
-   "start": 324.23,
-   "end": 326.43,
-   "text": "Bukan karena nggak ada orang di sekitarmu.",
+   "start": 257.2,
+   "end": 261.2,
+   "text": "Tapi karena satu-satunya orang yang membaca semua halamanmu",
    "words": [
     {
-     "word": "Bukan",
-     "start": 324.07,
-     "end": 324.47,
+     "word": "Tapi",
+     "start": 257.2,
+     "end": 257.6,
      "p": 0.999
     },
     {
      "word": "karena",
-     "start": 324.47,
-     "end": 324.83,
+     "start": 257.6,
+     "end": 257.94,
      "p": 1.0
     },
     {
-     "word": "nggak",
-     "start": 324.83,
-     "end": 325.35,
-     "p": 0.306
+     "word": "satu",
+     "start": 257.94,
+     "end": 258.34,
+     "p": 1.0
     },
     {
-     "word": "ada",
-     "start": 325.35,
-     "end": 325.53,
+     "word": "-satunya",
+     "start": 258.34,
+     "end": 258.74,
      "p": 1.0
     },
     {
      "word": "orang",
-     "start": 325.53,
-     "end": 325.75,
+     "start": 258.74,
+     "end": 259.16,
      "p": 1.0
     },
     {
-     "word": "di",
-     "start": 325.75,
-     "end": 325.89,
+     "word": "yang",
+     "start": 259.16,
+     "end": 259.48,
      "p": 0.999
     },
     {
-     "word": "sekitarmu.",
-     "start": 325.89,
-     "end": 326.43,
+     "word": "membaca",
+     "start": 259.48,
+     "end": 260.02,
+     "p": 1.0
+    },
+    {
+     "word": "semua",
+     "start": 260.02,
+     "end": 260.5,
+     "p": 0.999
+    },
+    {
+     "word": "halamanmu",
+     "start": 260.5,
+     "end": 261.2,
      "p": 0.999
     }
    ]
@@ -3133,191 +3222,221 @@
   {
    "id": 56,
    "bab": "Bab 3",
-   "start": 326.43,
-   "end": 331.83,
-   "text": "Tapi, karena satu -satunya orang yang membaca semua halamanmu.",
+   "start": 261.2,
+   "end": 263.48,
+   "text": "Nggak pernah sekalipun memelukmu.",
    "words": [
     {
-     "word": "Tapi,",
-     "start": 326.43,
-     "end": 327.97,
-     "p": 0.665
+     "word": "Nggak",
+     "start": 261.2,
+     "end": 262.16,
+     "p": 0.58
     },
     {
-     "word": "karena",
-     "start": 328.31,
-     "end": 328.89,
-     "p": 0.966
-    },
-    {
-     "word": "satu",
-     "start": 328.89,
-     "end": 329.13,
-     "p": 0.998
-    },
-    {
-     "word": "-satunya",
-     "start": 329.13,
-     "end": 329.51,
+     "word": "pernah",
+     "start": 262.16,
+     "end": 262.38,
      "p": 1.0
     },
     {
-     "word": "orang",
-     "start": 329.51,
-     "end": 329.91,
-     "p": 0.993
+     "word": "sekalipun",
+     "start": 262.38,
+     "end": 262.94,
+     "p": 0.997
     },
     {
-     "word": "yang",
-     "start": 329.91,
-     "end": 330.33,
-     "p": 0.94
-    },
-    {
-     "word": "membaca",
-     "start": 330.33,
-     "end": 330.87,
-     "p": 1.0
-    },
-    {
-     "word": "semua",
-     "start": 330.87,
-     "end": 331.17,
+     "word": "memelukmu.",
+     "start": 262.94,
+     "end": 263.48,
      "p": 0.999
-    },
-    {
-     "word": "halamanmu.",
-     "start": 331.17,
-     "end": 331.83,
-     "p": 0.96
     }
    ]
   },
   {
    "id": 57,
-   "bab": "Bab 3",
-   "start": 332.77,
-   "end": 334.29,
-   "text": "Nggak pernah sekalipun memelukmu.",
+   "bab": "Bab 4",
+   "start": 266.66,
+   "end": 271.74,
+   "text": "Cuma kamu. Cuma kamu yang membaca semua halamannya.",
    "words": [
     {
-     "word": "Nggak",
-     "start": 332.5,
-     "end": 332.91,
-     "p": 0.666
+     "word": "Cuma",
+     "start": 266.66,
+     "end": 266.96,
+     "p": 0.985
     },
     {
-     "word": "pernah",
-     "start": 332.91,
-     "end": 333.15,
+     "word": "kamu.",
+     "start": 266.96,
+     "end": 267.36,
+     "p": 0.998
+    },
+    {
+     "word": "Cuma",
+     "start": 268.1,
+     "end": 268.9,
+     "p": 0.999
+    },
+    {
+     "word": "kamu",
+     "start": 268.9,
+     "end": 269.3,
      "p": 1.0
     },
     {
-     "word": "sekalipun",
-     "start": 333.15,
-     "end": 333.69,
-     "p": 0.996
+     "word": "yang",
+     "start": 269.3,
+     "end": 270.32,
+     "p": 0.931
     },
     {
-     "word": "memelukmu.",
-     "start": 333.69,
-     "end": 334.29,
+     "word": "membaca",
+     "start": 270.32,
+     "end": 270.76,
      "p": 1.0
+    },
+    {
+     "word": "semua",
+     "start": 270.76,
+     "end": 271.12,
+     "p": 0.999
+    },
+    {
+     "word": "halamannya.",
+     "start": 271.12,
+     "end": 271.74,
+     "p": 0.752
     }
    ]
   },
   {
    "id": 58,
    "bab": "Bab 4",
-   "start": 337.4,
-   "end": 342.32,
-   "text": "Cuma kamu. Cuma kamu yang membaca semua halamannya.",
+   "start": 273.12,
+   "end": 275.76,
+   "text": "Dari awal sampai hari ini.",
    "words": [
     {
-     "word": "Cuma",
-     "start": 337.4,
-     "end": 337.82,
-     "p": 0.971
-    },
-    {
-     "word": "kamu.",
-     "start": 337.82,
-     "end": 338.38,
-     "p": 0.998
-    },
-    {
-     "word": "Cuma",
-     "start": 339.28,
-     "end": 340.16,
-     "p": 0.999
-    },
-    {
-     "word": "kamu",
-     "start": 340.16,
-     "end": 340.5,
+     "word": "Dari",
+     "start": 273.12,
+     "end": 273.52,
      "p": 1.0
     },
     {
-     "word": "yang",
-     "start": 340.5,
-     "end": 340.7,
-     "p": 0.998
-    },
-    {
-     "word": "membaca",
-     "start": 340.7,
-     "end": 341.14,
+     "word": "awal",
+     "start": 273.52,
+     "end": 274.08,
      "p": 1.0
     },
     {
-     "word": "semua",
-     "start": 341.14,
-     "end": 341.6,
-     "p": 0.999
+     "word": "sampai",
+     "start": 274.08,
+     "end": 275.22,
+     "p": 0.938
     },
     {
-     "word": "halamannya.",
-     "start": 341.6,
-     "end": 342.32,
-     "p": 0.996
+     "word": "hari",
+     "start": 275.22,
+     "end": 275.5,
+     "p": 1.0
+    },
+    {
+     "word": "ini.",
+     "start": 275.5,
+     "end": 275.76,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 59,
    "bab": "Bab 4",
-   "start": 343.5,
-   "end": 346.2,
-   "text": "Dari awal sampai hari ini.",
+   "start": 277.28,
+   "end": 283.4,
+   "text": "Tapi justru karena itu, cuma kamu juga yang tahu seberapa jauh kamu sudah berjalan.",
    "words": [
     {
-     "word": "Dari",
-     "start": 343.3,
-     "end": 343.74,
+     "word": "Tapi",
+     "start": 277.28,
+     "end": 278.08,
      "p": 0.999
     },
     {
-     "word": "awal",
-     "start": 343.74,
-     "end": 344.42,
+     "word": "justru",
+     "start": 278.08,
+     "end": 278.48,
      "p": 1.0
     },
     {
-     "word": "sampai",
-     "start": 344.42,
-     "end": 345.6,
-     "p": 0.664
-    },
-    {
-     "word": "hari",
-     "start": 345.6,
-     "end": 345.88,
+     "word": "karena",
+     "start": 278.48,
+     "end": 278.74,
      "p": 1.0
     },
     {
-     "word": "ini.",
-     "start": 345.88,
-     "end": 346.2,
+     "word": "itu,",
+     "start": 278.74,
+     "end": 279.1,
+     "p": 1.0
+    },
+    {
+     "word": "cuma",
+     "start": 279.66,
+     "end": 280.46,
+     "p": 0.946
+    },
+    {
+     "word": "kamu",
+     "start": 280.46,
+     "end": 280.7,
+     "p": 1.0
+    },
+    {
+     "word": "juga",
+     "start": 280.7,
+     "end": 281.02,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 281.02,
+     "end": 281.26,
+     "p": 1.0
+    },
+    {
+     "word": "tahu",
+     "start": 281.26,
+     "end": 281.56,
+     "p": 0.99
+    },
+    {
+     "word": "seberapa",
+     "start": 281.56,
+     "end": 282.04,
+     "p": 1.0
+    },
+    {
+     "word": "jauh",
+     "start": 282.04,
+     "end": 282.42,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 282.42,
+     "end": 282.64,
+     "p": 1.0
+    },
+    {
+     "word": "sudah",
+     "start": 282.64,
+     "end": 282.84,
+     "p": 1.0
+    },
+    {
+     "word": "berjalan.",
+     "start": 282.84,
+     "end": 283.4,
      "p": 1.0
     }
    ]
@@ -3325,92 +3444,56 @@
   {
    "id": 60,
    "bab": "Bab 4",
-   "start": 347.56,
-   "end": 354.48,
-   "text": "Tapi justru karena itu, cuma kamu juga yang tahu seberapa jauh kamu sudah berjalan.",
+   "start": 285.6,
+   "end": 289.04,
+   "text": "Kamu ingat hari ketika kamu nggak sanggup makan.",
    "words": [
     {
-     "word": "Tapi",
-     "start": 347.56,
-     "end": 348.44,
+     "word": "Kamu",
+     "start": 285.6,
+     "end": 286.4,
      "p": 0.999
     },
     {
-     "word": "justru",
-     "start": 348.44,
-     "end": 348.92,
-     "p": 1.0
+     "word": "ingat",
+     "start": 286.4,
+     "end": 286.7,
+     "p": 0.989
     },
     {
-     "word": "karena",
-     "start": 348.92,
-     "end": 349.18,
-     "p": 1.0
+     "word": "hari",
+     "start": 286.7,
+     "end": 287.62,
+     "p": 0.972
     },
     {
-     "word": "itu,",
-     "start": 349.18,
-     "end": 349.6,
-     "p": 1.0
-    },
-    {
-     "word": "cuma",
-     "start": 350.38,
-     "end": 351.32,
-     "p": 0.876
-    },
-    {
-     "word": "kamu",
-     "start": 351.32,
-     "end": 351.6,
-     "p": 1.0
-    },
-    {
-     "word": "juga",
-     "start": 351.6,
-     "end": 351.84,
-     "p": 0.999
-    },
-    {
-     "word": "yang",
-     "start": 351.84,
-     "end": 352.04,
-     "p": 1.0
-    },
-    {
-     "word": "tahu",
-     "start": 352.04,
-     "end": 352.42,
-     "p": 0.961
-    },
-    {
-     "word": "seberapa",
-     "start": 352.42,
-     "end": 353.16,
-     "p": 0.999
-    },
-    {
-     "word": "jauh",
-     "start": 353.16,
-     "end": 353.52,
+     "word": "ketika",
+     "start": 287.62,
+     "end": 287.96,
      "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 353.52,
-     "end": 353.74,
+     "start": 287.96,
+     "end": 288.2,
      "p": 1.0
     },
     {
-     "word": "sudah",
-     "start": 353.74,
-     "end": 353.94,
-     "p": 1.0
+     "word": "nggak",
+     "start": 288.2,
+     "end": 288.32,
+     "p": 0.372
     },
     {
-     "word": "berjalan.",
-     "start": 353.94,
-     "end": 354.48,
+     "word": "sanggup",
+     "start": 288.32,
+     "end": 288.66,
+     "p": 0.999
+    },
+    {
+     "word": "makan.",
+     "start": 288.66,
+     "end": 289.04,
      "p": 1.0
     }
    ]
@@ -3418,56 +3501,44 @@
   {
    "id": 61,
    "bab": "Bab 4",
-   "start": 356.04,
-   "end": 358.92,
-   "text": "Kamu ingat hari ketika kamu nggak sanggup makan.",
+   "start": 290.42,
+   "end": 293.16,
+   "text": "Malam ketika kamu menangis sampai tertidur.",
    "words": [
     {
-     "word": "Kamu",
-     "start": 356.04,
-     "end": 356.92,
-     "p": 1.0
-    },
-    {
-     "word": "ingat",
-     "start": 356.92,
-     "end": 357.24,
+     "word": "Malam",
+     "start": 290.42,
+     "end": 291.22,
      "p": 0.999
     },
     {
-     "word": "hari",
-     "start": 357.24,
-     "end": 357.5,
-     "p": 1.0
-    },
-    {
      "word": "ketika",
-     "start": 357.5,
-     "end": 357.82,
+     "start": 291.22,
+     "end": 291.52,
      "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 357.82,
-     "end": 358.06,
+     "start": 291.52,
+     "end": 291.76,
      "p": 1.0
     },
     {
-     "word": "nggak",
-     "start": 358.06,
-     "end": 358.18,
-     "p": 0.373
-    },
-    {
-     "word": "sanggup",
-     "start": 358.18,
-     "end": 358.52,
+     "word": "menangis",
+     "start": 291.76,
+     "end": 292.32,
      "p": 0.999
     },
     {
-     "word": "makan.",
-     "start": 358.52,
-     "end": 358.92,
+     "word": "sampai",
+     "start": 292.32,
+     "end": 292.56,
+     "p": 0.999
+    },
+    {
+     "word": "tertidur.",
+     "start": 292.56,
+     "end": 293.16,
      "p": 1.0
     }
    ]
@@ -3475,44 +3546,74 @@
   {
    "id": 62,
    "bab": "Bab 4",
-   "start": 360.02,
-   "end": 363.34,
-   "text": "Malam ketika kamu menangis sampai tertidur.",
+   "start": 294.7,
+   "end": 299.5,
+   "text": "Pagi ketika kamu bangun dan langsung berharap hari itu cepat selesai.",
    "words": [
     {
-     "word": "Malam",
-     "start": 360.02,
-     "end": 360.9,
-     "p": 0.999
+     "word": "Pagi",
+     "start": 294.7,
+     "end": 295.54,
+     "p": 0.996
     },
     {
      "word": "ketika",
-     "start": 360.9,
-     "end": 361.58,
-     "p": 0.914
-    },
-    {
-     "word": "kamu",
-     "start": 361.58,
-     "end": 361.82,
-     "p": 1.0
-    },
-    {
-     "word": "menangis",
-     "start": 361.82,
-     "end": 362.36,
-     "p": 1.0
-    },
-    {
-     "word": "sampai",
-     "start": 362.36,
-     "end": 362.64,
+     "start": 295.54,
+     "end": 295.9,
      "p": 0.999
     },
     {
-     "word": "tertidur.",
-     "start": 362.64,
-     "end": 363.34,
+     "word": "kamu",
+     "start": 295.9,
+     "end": 296.14,
+     "p": 1.0
+    },
+    {
+     "word": "bangun",
+     "start": 296.14,
+     "end": 296.66,
+     "p": 1.0
+    },
+    {
+     "word": "dan",
+     "start": 296.66,
+     "end": 297.52,
+     "p": 0.819
+    },
+    {
+     "word": "langsung",
+     "start": 297.52,
+     "end": 297.8,
+     "p": 1.0
+    },
+    {
+     "word": "berharap",
+     "start": 297.8,
+     "end": 298.24,
+     "p": 1.0
+    },
+    {
+     "word": "hari",
+     "start": 298.24,
+     "end": 298.48,
+     "p": 1.0
+    },
+    {
+     "word": "itu",
+     "start": 298.48,
+     "end": 298.68,
+     "p": 1.0
+    },
+    {
+     "word": "cepat",
+     "start": 298.68,
+     "end": 298.96,
+     "p": 1.0
+    },
+    {
+     "word": "selesai.",
+     "start": 298.96,
+     "end": 299.5,
      "p": 1.0
     }
    ]
@@ -3520,131 +3621,137 @@
   {
    "id": 63,
    "bab": "Bab 4",
-   "start": 364.42,
-   "end": 369.34,
-   "text": "Pagi ketika kamu bangun dan langsung berharap hari itu cepat selesai.",
+   "start": 300.9,
+   "end": 305.14,
+   "text": "Malam ketika kamu berbisik, aku nggak kuat lagi.",
    "words": [
     {
-     "word": "Pagi",
-     "start": 364.42,
-     "end": 365.42,
-     "p": 0.982
-    },
-    {
-     "word": "ketika",
-     "start": 365.42,
-     "end": 366.36,
-     "p": 0.726
-    },
-    {
-     "word": "kamu",
-     "start": 366.36,
-     "end": 366.6,
+     "word": "Malam",
+     "start": 300.9,
+     "end": 301.74,
      "p": 0.999
     },
     {
-     "word": "bangun",
-     "start": 366.6,
-     "end": 367.16,
+     "word": "ketika",
+     "start": 301.74,
+     "end": 302.02,
      "p": 1.0
     },
     {
-     "word": "dan",
-     "start": 367.16,
-     "end": 367.9,
-     "p": 0.919
-    },
-    {
-     "word": "langsung",
-     "start": 367.9,
-     "end": 368.18,
+     "word": "kamu",
+     "start": 302.02,
+     "end": 302.26,
      "p": 1.0
     },
     {
-     "word": "berharap",
-     "start": 368.18,
-     "end": 368.6,
+     "word": "berbisik,",
+     "start": 302.26,
+     "end": 302.88,
+     "p": 0.999
+    },
+    {
+     "word": "aku",
+     "start": 303.44,
+     "end": 304.34,
+     "p": 0.997
+    },
+    {
+     "word": "nggak",
+     "start": 304.34,
+     "end": 304.46,
+     "p": 0.452
+    },
+    {
+     "word": "kuat",
+     "start": 304.46,
+     "end": 304.8,
      "p": 1.0
     },
     {
-     "word": "hari",
-     "start": 368.6,
-     "end": 368.8,
-     "p": 1.0
-    },
-    {
-     "word": "itu",
-     "start": 368.8,
-     "end": 368.98,
-     "p": 1.0
-    },
-    {
-     "word": "cepat",
-     "start": 368.98,
-     "end": 369.26,
-     "p": 1.0
-    },
-    {
-     "word": "selesai.",
-     "start": 369.26,
-     "end": 369.76,
-     "p": 1.0
+     "word": "lagi.",
+     "start": 304.8,
+     "end": 305.14,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 64,
    "bab": "Bab 4",
-   "start": 371.14,
-   "end": 375.3,
-   "text": "Malam ketika kamu berbisik, aku nggak kuat lagi.",
+   "start": 307.08,
+   "end": 312.22,
+   "text": "Tapi lihat, semua hari yang kamu kira nggak akan bisa kamu lewati,",
    "words": [
     {
-     "word": "Malam",
-     "start": 371.14,
-     "end": 372.14,
-     "p": 0.999
+     "word": "Tapi",
+     "start": 307.08,
+     "end": 307.5,
+     "p": 1.0
     },
     {
-     "word": "ketika",
-     "start": 372.14,
-     "end": 372.4,
+     "word": "lihat,",
+     "start": 307.5,
+     "end": 307.86,
+     "p": 0.961
+    },
+    {
+     "word": "semua",
+     "start": 308.78,
+     "end": 309.5,
+     "p": 0.998
+    },
+    {
+     "word": "hari",
+     "start": 309.5,
+     "end": 309.92,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 309.92,
+     "end": 310.12,
      "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 372.4,
-     "end": 372.62,
+     "start": 310.12,
+     "end": 310.36,
      "p": 1.0
     },
     {
-     "word": "berbisik,",
-     "start": 372.62,
-     "end": 373.28,
-     "p": 0.999
-    },
-    {
-     "word": "aku",
-     "start": 373.7,
-     "end": 374.46,
-     "p": 0.999
+     "word": "kira",
+     "start": 310.36,
+     "end": 310.66,
+     "p": 0.998
     },
     {
      "word": "nggak",
-     "start": 374.46,
-     "end": 374.6,
-     "p": 0.411
+     "start": 310.66,
+     "end": 310.84,
+     "p": 0.996
     },
     {
-     "word": "kuat",
-     "start": 374.6,
-     "end": 374.88,
+     "word": "akan",
+     "start": 310.84,
+     "end": 311.12,
      "p": 1.0
     },
     {
-     "word": "lagi.",
-     "start": 374.88,
-     "end": 375.3,
+     "word": "bisa",
+     "start": 311.12,
+     "end": 311.4,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 311.4,
+     "end": 311.66,
+     "p": 1.0
+    },
+    {
+     "word": "lewati,",
+     "start": 311.66,
+     "end": 312.22,
      "p": 1.0
     }
    ]
@@ -3652,80 +3759,32 @@
   {
    "id": 65,
    "bab": "Bab 4",
-   "start": 377.26,
-   "end": 382.6,
-   "text": "Tapi lihat, semua hari yang kamu kira nggak akan bisa kamu lewati.",
+   "start": 313.46,
+   "end": 314.9,
+   "text": "ternyata kamu lewati juga.",
    "words": [
     {
-     "word": "Tapi",
-     "start": 377.26,
-     "end": 378.26,
-     "p": 0.998
-    },
-    {
-     "word": "lihat,",
-     "start": 378.26,
-     "end": 378.66,
-     "p": 0.996
-    },
-    {
-     "word": "semua",
-     "start": 379.3,
-     "end": 380.0,
-     "p": 0.999
-    },
-    {
-     "word": "hari",
-     "start": 380.0,
-     "end": 380.28,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 380.28,
-     "end": 380.4,
+     "word": "ternyata",
+     "start": 313.46,
+     "end": 313.88,
      "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 380.4,
-     "end": 380.62,
+     "start": 313.88,
+     "end": 314.1,
      "p": 1.0
     },
     {
-     "word": "kira",
-     "start": 380.62,
-     "end": 381.0,
+     "word": "lewati",
+     "start": 314.1,
+     "end": 314.5,
      "p": 1.0
     },
     {
-     "word": "nggak",
-     "start": 381.0,
-     "end": 381.3,
-     "p": 0.973
-    },
-    {
-     "word": "akan",
-     "start": 381.3,
-     "end": 381.52,
-     "p": 1.0
-    },
-    {
-     "word": "bisa",
-     "start": 381.52,
-     "end": 381.82,
-     "p": 1.0
-    },
-    {
-     "word": "kamu",
-     "start": 381.82,
-     "end": 382.06,
-     "p": 1.0
-    },
-    {
-     "word": "lewati.",
-     "start": 382.06,
-     "end": 382.6,
+     "word": "juga.",
+     "start": 314.5,
+     "end": 314.9,
      "p": 1.0
     }
    ]
@@ -3733,32 +3792,26 @@
   {
    "id": 66,
    "bab": "Bab 4",
-   "start": 383.1,
-   "end": 385.8,
-   "text": "Ternyata kamu lewati juga.",
+   "start": 316.62,
+   "end": 317.82,
+   "text": "Nggak dengan kuat.",
    "words": [
     {
-     "word": "Ternyata",
-     "start": 383.1,
-     "end": 384.02,
-     "p": 0.998
+     "word": "Nggak",
+     "start": 316.62,
+     "end": 317.04,
+     "p": 0.994
     },
     {
-     "word": "kamu",
-     "start": 384.02,
-     "end": 384.98,
-     "p": 0.735
-    },
-    {
-     "word": "lewati",
-     "start": 384.98,
-     "end": 385.42,
+     "word": "dengan",
+     "start": 317.04,
+     "end": 317.28,
      "p": 1.0
     },
     {
-     "word": "juga.",
-     "start": 385.42,
-     "end": 385.8,
+     "word": "kuat.",
+     "start": 317.28,
+     "end": 317.82,
      "p": 1.0
     }
    ]
@@ -3766,131 +3819,137 @@
   {
    "id": 67,
    "bab": "Bab 4",
-   "start": 386.88,
-   "end": 387.74,
-   "text": "Nggak dengan kuat.",
+   "start": 318.56,
+   "end": 320.0,
+   "text": "Nggak dengan anggun.",
    "words": [
     {
      "word": "Nggak",
-     "start": 386.48,
-     "end": 386.98,
-     "p": 0.996
+     "start": 318.56,
+     "end": 319.22,
+     "p": 0.999
     },
     {
      "word": "dengan",
-     "start": 386.98,
-     "end": 387.22,
+     "start": 319.22,
+     "end": 319.48,
      "p": 1.0
     },
     {
-     "word": "kuat.",
-     "start": 387.22,
-     "end": 387.74,
-     "p": 1.0
+     "word": "anggun.",
+     "start": 319.48,
+     "end": 320.0,
+     "p": 0.996
     }
    ]
   },
   {
    "id": 68,
    "bab": "Bab 4",
-   "start": 388.26,
-   "end": 389.64,
-   "text": "Nggak dengan anggun.",
+   "start": 321.12,
+   "end": 322.78,
+   "text": "Kadang sambil gemetar.",
    "words": [
     {
-     "word": "Nggak",
-     "start": 388.26,
-     "end": 388.78,
-     "p": 0.999
+     "word": "Kadang",
+     "start": 321.12,
+     "end": 321.9,
+     "p": 0.969
     },
     {
-     "word": "dengan",
-     "start": 388.78,
-     "end": 389.04,
-     "p": 1.0
+     "word": "sambil",
+     "start": 321.9,
+     "end": 322.18,
+     "p": 0.996
     },
     {
-     "word": "anggun.",
-     "start": 389.04,
-     "end": 389.64,
-     "p": 0.994
+     "word": "gemetar.",
+     "start": 322.18,
+     "end": 322.78,
+     "p": 0.998
     }
    ]
   },
   {
    "id": 69,
    "bab": "Bab 4",
-   "start": 390.78,
-   "end": 392.58,
-   "text": "Kadang sambil gemetar.",
+   "start": 324.05,
+   "end": 326.12,
+   "text": "Kadang cuma dengan bertahan satu jam lagi.",
    "words": [
     {
      "word": "Kadang",
-     "start": 390.62,
-     "end": 391.12,
-     "p": 0.997
+     "start": 324.05,
+     "end": 324.44,
+     "p": 1.0
     },
     {
-     "word": "sambil",
-     "start": 391.12,
-     "end": 392.0,
-     "p": 0.971
+     "word": "cuma",
+     "start": 324.44,
+     "end": 324.66,
+     "p": 0.998
     },
     {
-     "word": "gemetar.",
-     "start": 392.0,
-     "end": 392.58,
-     "p": 0.951
+     "word": "dengan",
+     "start": 324.66,
+     "end": 324.84,
+     "p": 1.0
+    },
+    {
+     "word": "bertahan",
+     "start": 324.84,
+     "end": 325.3,
+     "p": 1.0
+    },
+    {
+     "word": "satu",
+     "start": 325.3,
+     "end": 325.54,
+     "p": 0.982
+    },
+    {
+     "word": "jam",
+     "start": 325.54,
+     "end": 325.74,
+     "p": 1.0
+    },
+    {
+     "word": "lagi.",
+     "start": 325.74,
+     "end": 326.12,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 70,
    "bab": "Bab 4",
-   "start": 393.34,
-   "end": 396.36,
-   "text": "Kadang cuma dengan bertahan satu jam lagi.",
+   "start": 327.33,
+   "end": 328.52,
+   "text": "Lalu satu jam lagi.",
    "words": [
     {
-     "word": "Kadang",
-     "start": 393.34,
-     "end": 393.8,
-     "p": 0.971
-    },
-    {
-     "word": "cuma",
-     "start": 393.8,
-     "end": 394.68,
-     "p": 0.874
-    },
-    {
-     "word": "dengan",
-     "start": 394.68,
-     "end": 394.86,
+     "word": "Lalu",
+     "start": 327.33,
+     "end": 327.72,
      "p": 0.999
     },
     {
-     "word": "bertahan",
-     "start": 394.86,
-     "end": 395.4,
-     "p": 0.995
-    },
-    {
      "word": "satu",
-     "start": 395.4,
-     "end": 395.68,
-     "p": 0.976
+     "start": 327.72,
+     "end": 327.94,
+     "p": 0.998
     },
     {
      "word": "jam",
-     "start": 395.68,
-     "end": 395.94,
+     "start": 327.94,
+     "end": 328.14,
      "p": 1.0
     },
     {
      "word": "lagi.",
-     "start": 395.94,
-     "end": 396.36,
+     "start": 328.14,
+     "end": 328.52,
      "p": 1.0
     }
    ]
@@ -3898,32 +3957,26 @@
   {
    "id": 71,
    "bab": "Bab 4",
-   "start": 397.38,
-   "end": 398.42,
-   "text": "Lalu satu jam lagi.",
+   "start": 329.99,
+   "end": 331.1,
+   "text": "Tapi kamu lewati.",
    "words": [
     {
-     "word": "Lalu",
-     "start": 397.2,
-     "end": 397.6,
+     "word": "Tapi",
+     "start": 329.99,
+     "end": 330.38,
      "p": 0.999
     },
     {
-     "word": "satu",
-     "start": 397.6,
-     "end": 397.8,
+     "word": "kamu",
+     "start": 330.38,
+     "end": 330.62,
      "p": 0.999
     },
     {
-     "word": "jam",
-     "start": 397.8,
-     "end": 398.04,
-     "p": 1.0
-    },
-    {
-     "word": "lagi.",
-     "start": 398.04,
-     "end": 398.42,
+     "word": "lewati.",
+     "start": 330.62,
+     "end": 331.1,
      "p": 1.0
     }
    ]
@@ -3931,65 +3984,71 @@
   {
    "id": 72,
    "bab": "Bab 4",
-   "start": 399.64,
-   "end": 400.66,
-   "text": "Tapi kamu lewati.",
+   "start": 332.7,
+   "end": 334.78,
+   "text": "Nggak ada yang bertepuk tangan.",
    "words": [
     {
-     "word": "Tapi",
-     "start": 399.44,
-     "end": 399.84,
-     "p": 0.999
+     "word": "Nggak",
+     "start": 332.7,
+     "end": 333.48,
+     "p": 0.723
     },
     {
-     "word": "kamu",
-     "start": 399.84,
-     "end": 400.1,
-     "p": 0.999
+     "word": "ada",
+     "start": 333.48,
+     "end": 333.72,
+     "p": 1.0
     },
     {
-     "word": "lewati.",
-     "start": 400.1,
-     "end": 400.66,
-     "p": 0.999
+     "word": "yang",
+     "start": 333.72,
+     "end": 333.86,
+     "p": 1.0
+    },
+    {
+     "word": "bertepuk",
+     "start": 333.86,
+     "end": 334.26,
+     "p": 1.0
+    },
+    {
+     "word": "tangan.",
+     "start": 334.26,
+     "end": 334.78,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 73,
    "bab": "Bab 4",
-   "start": 401.98,
-   "end": 403.96,
-   "text": "Nggak ada yang bertepuk tangan.",
+   "start": 335.77,
+   "end": 336.76,
+   "text": "Nggak ada yang bilang,",
    "words": [
     {
      "word": "Nggak",
-     "start": 401.98,
-     "end": 402.78,
-     "p": 0.708
+     "start": 335.77,
+     "end": 336.16,
+     "p": 0.998
     },
     {
      "word": "ada",
-     "start": 402.78,
-     "end": 402.92,
+     "start": 336.16,
+     "end": 336.3,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 402.92,
-     "end": 403.02,
+     "start": 336.3,
+     "end": 336.42,
      "p": 1.0
     },
     {
-     "word": "bertepuk",
-     "start": 403.02,
-     "end": 403.44,
-     "p": 1.0
-    },
-    {
-     "word": "tangan.",
-     "start": 403.44,
-     "end": 403.96,
+     "word": "bilang,",
+     "start": 336.42,
+     "end": 336.76,
      "p": 1.0
     }
    ]
@@ -3997,32 +4056,32 @@
   {
    "id": 74,
    "bab": "Bab 4",
-   "start": 404.6,
-   "end": 405.8,
-   "text": "Nggak ada yang bilang,",
+   "start": 337.0,
+   "end": 338.48,
+   "text": "aku bangga sama kamu.",
    "words": [
     {
-     "word": "Nggak",
-     "start": 404.6,
-     "end": 405.16,
-     "p": 0.998
+     "word": "aku",
+     "start": 337.0,
+     "end": 337.52,
+     "p": 0.865
     },
     {
-     "word": "ada",
-     "start": 405.16,
-     "end": 405.3,
+     "word": "bangga",
+     "start": 337.52,
+     "end": 337.92,
+     "p": 0.999
+    },
+    {
+     "word": "sama",
+     "start": 337.92,
+     "end": 338.1,
      "p": 1.0
     },
     {
-     "word": "yang",
-     "start": 405.3,
-     "end": 405.42,
-     "p": 1.0
-    },
-    {
-     "word": "bilang,",
-     "start": 405.42,
-     "end": 405.8,
+     "word": "kamu.",
+     "start": 338.1,
+     "end": 338.48,
      "p": 1.0
     }
    ]
@@ -4030,32 +4089,50 @@
   {
    "id": 75,
    "bab": "Bab 4",
-   "start": 406.04,
-   "end": 407.38,
-   "text": "aku bangga sama kamu.",
+   "start": 340.05,
+   "end": 341.8,
+   "text": "Jadi biar aku yang bilang malam ini.",
    "words": [
     {
-     "word": "aku",
-     "start": 406.04,
-     "end": 406.4,
-     "p": 0.893
-    },
-    {
-     "word": "bangga",
-     "start": 406.4,
-     "end": 406.82,
-     "p": 0.999
-    },
-    {
-     "word": "sama",
-     "start": 406.82,
-     "end": 407.0,
+     "word": "Jadi",
+     "start": 340.05,
+     "end": 340.44,
      "p": 1.0
     },
     {
-     "word": "kamu.",
-     "start": 407.0,
-     "end": 407.38,
+     "word": "biar",
+     "start": 340.44,
+     "end": 340.68,
+     "p": 0.994
+    },
+    {
+     "word": "aku",
+     "start": 340.68,
+     "end": 340.88,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 340.88,
+     "end": 341.0,
+     "p": 1.0
+    },
+    {
+     "word": "bilang",
+     "start": 341.0,
+     "end": 341.28,
+     "p": 1.0
+    },
+    {
+     "word": "malam",
+     "start": 341.28,
+     "end": 341.58,
+     "p": 0.999
+    },
+    {
+     "word": "ini.",
+     "start": 341.58,
+     "end": 341.8,
      "p": 1.0
     }
    ]
@@ -4063,194 +4140,182 @@
   {
    "id": 76,
    "bab": "Bab 4",
-   "start": 408.62,
-   "end": 410.8,
-   "text": "Jadi biar aku yang bilang malam ini.",
+   "start": 343.25,
+   "end": 344.04,
+   "text": "Kamu hebat.",
    "words": [
     {
-     "word": "Jadi",
-     "start": 408.62,
-     "end": 409.42,
+     "word": "Kamu",
+     "start": 343.25,
+     "end": 343.64,
      "p": 0.999
     },
     {
-     "word": "biar",
-     "start": 409.42,
-     "end": 409.7,
-     "p": 0.997
-    },
-    {
-     "word": "aku",
-     "start": 409.7,
-     "end": 409.92,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 409.92,
-     "end": 410.04,
-     "p": 1.0
-    },
-    {
-     "word": "bilang",
-     "start": 410.04,
-     "end": 410.3,
-     "p": 1.0
-    },
-    {
-     "word": "malam",
-     "start": 410.3,
-     "end": 410.6,
-     "p": 1.0
-    },
-    {
-     "word": "ini.",
-     "start": 410.6,
-     "end": 410.8,
-     "p": 1.0
+     "word": "hebat.",
+     "start": 343.64,
+     "end": 344.04,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 77,
    "bab": "Bab 4",
-   "start": 412.02,
-   "end": 413.24,
-   "text": "Kamu hebat.",
+   "start": 344.82,
+   "end": 346.96,
+   "text": "Kamu sudah bertahan sejauh ini.",
    "words": [
     {
      "word": "Kamu",
-     "start": 412.02,
-     "end": 412.82,
+     "start": 344.82,
+     "end": 345.58,
+     "p": 0.867
+    },
+    {
+     "word": "sudah",
+     "start": 345.58,
+     "end": 345.72,
      "p": 0.999
     },
     {
-     "word": "hebat.",
-     "start": 412.82,
-     "end": 413.24,
+     "word": "bertahan",
+     "start": 345.72,
+     "end": 346.26,
      "p": 0.999
+    },
+    {
+     "word": "sejauh",
+     "start": 346.26,
+     "end": 346.74,
+     "p": 0.999
+    },
+    {
+     "word": "ini.",
+     "start": 346.74,
+     "end": 346.96,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 78,
    "bab": "Bab 4",
-   "start": 413.9,
-   "end": 416.26,
-   "text": "Kamu sudah bertahan sejauh ini.",
+   "start": 347.46,
+   "end": 348.22,
+   "text": "Sendirian.",
    "words": [
     {
-     "word": "Kamu",
-     "start": 413.9,
-     "end": 414.56,
-     "p": 0.999
-    },
-    {
-     "word": "sudah",
-     "start": 414.56,
-     "end": 414.74,
-     "p": 0.999
-    },
-    {
-     "word": "bertahan",
-     "start": 414.74,
-     "end": 415.38,
-     "p": 1.0
-    },
-    {
-     "word": "sejauh",
-     "start": 415.38,
-     "end": 415.96,
-     "p": 1.0
-    },
-    {
-     "word": "ini.",
-     "start": 415.96,
-     "end": 416.26,
-     "p": 1.0
+     "word": "Sendirian.",
+     "start": 347.46,
+     "end": 348.22,
+     "p": 0.997
     }
    ]
   },
   {
    "id": 79,
-   "bab": "Bab 4",
-   "start": 416.86,
-   "end": 417.66,
-   "text": "Sendirian.",
+   "bab": "Bab 5",
+   "start": 351.32,
+   "end": 355.5,
+   "text": "Selama ini, kamu selalu jadi tempat pulang untuk orang lain.",
    "words": [
     {
-     "word": "Sendirian.",
-     "start": 416.86,
-     "end": 417.66,
-     "p": 0.985
+     "word": "Selama",
+     "start": 351.32,
+     "end": 351.68,
+     "p": 0.986
+    },
+    {
+     "word": "ini,",
+     "start": 351.68,
+     "end": 352.12,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 352.62,
+     "end": 353.3,
+     "p": 0.998
+    },
+    {
+     "word": "selalu",
+     "start": 353.3,
+     "end": 353.84,
+     "p": 1.0
+    },
+    {
+     "word": "jadi",
+     "start": 353.84,
+     "end": 354.06,
+     "p": 0.999
+    },
+    {
+     "word": "tempat",
+     "start": 354.06,
+     "end": 354.4,
+     "p": 1.0
+    },
+    {
+     "word": "pulang",
+     "start": 354.4,
+     "end": 354.72,
+     "p": 1.0
+    },
+    {
+     "word": "untuk",
+     "start": 354.72,
+     "end": 354.9,
+     "p": 1.0
+    },
+    {
+     "word": "orang",
+     "start": 354.9,
+     "end": 355.16,
+     "p": 1.0
+    },
+    {
+     "word": "lain.",
+     "start": 355.16,
+     "end": 355.5,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 80,
    "bab": "Bab 5",
-   "start": 420.8,
-   "end": 425.5,
-   "text": "Selama ini, kamu selalu jadi tempat pulang untuk orang lain.",
+   "start": 356.52,
+   "end": 358.46,
+   "text": "Kamu selalu bilang ke sahabatmu,",
    "words": [
     {
-     "word": "Selama",
-     "start": 420.8,
-     "end": 421.46,
-     "p": 0.965
-    },
-    {
-     "word": "ini,",
-     "start": 421.46,
-     "end": 421.84,
-     "p": 1.0
-    },
-    {
-     "word": "kamu",
-     "start": 422.42,
-     "end": 423.1,
-     "p": 0.992
+     "word": "Kamu",
+     "start": 356.52,
+     "end": 356.96,
+     "p": 0.999
     },
     {
      "word": "selalu",
-     "start": 423.1,
-     "end": 423.54,
+     "start": 356.96,
+     "end": 357.3,
      "p": 1.0
     },
     {
-     "word": "jadi",
-     "start": 423.54,
-     "end": 423.84,
-     "p": 0.999
-    },
-    {
-     "word": "tempat",
-     "start": 423.84,
-     "end": 424.24,
+     "word": "bilang",
+     "start": 357.3,
+     "end": 357.64,
      "p": 1.0
     },
     {
-     "word": "pulang",
-     "start": 424.24,
-     "end": 424.66,
+     "word": "ke",
+     "start": 357.64,
+     "end": 357.8,
      "p": 1.0
     },
     {
-     "word": "untuk",
-     "start": 424.66,
-     "end": 424.86,
-     "p": 0.999
-    },
-    {
-     "word": "orang",
-     "start": 424.86,
-     "end": 425.12,
-     "p": 0.998
-    },
-    {
-     "word": "lain.",
-     "start": 425.12,
-     "end": 425.5,
+     "word": "sahabatmu,",
+     "start": 357.8,
+     "end": 358.46,
      "p": 1.0
     }
    ]
@@ -4258,92 +4323,62 @@
   {
    "id": 81,
    "bab": "Bab 5",
-   "start": 426.68,
-   "end": 433.58,
-   "text": "Kamu selalu bilang ke sahabatmu, nggak apa -apa. Pelan -pelan aja. Kamu nggak sendirian.",
+   "start": 359.22,
+   "end": 363.7,
+   "text": "Nggak apa-apa, pelan-pelan aja. Kamu nggak sendirian.",
    "words": [
     {
-     "word": "Kamu",
-     "start": 426.48,
-     "end": 426.92,
-     "p": 0.997
-    },
-    {
-     "word": "selalu",
-     "start": 426.92,
-     "end": 427.26,
-     "p": 1.0
-    },
-    {
-     "word": "bilang",
-     "start": 427.26,
-     "end": 427.62,
-     "p": 1.0
-    },
-    {
-     "word": "ke",
-     "start": 427.62,
-     "end": 427.78,
-     "p": 1.0
-    },
-    {
-     "word": "sahabatmu,",
-     "start": 427.78,
-     "end": 428.44,
-     "p": 1.0
-    },
-    {
-     "word": "nggak",
-     "start": 429.02,
-     "end": 429.32,
-     "p": 0.1
+     "word": "Nggak",
+     "start": 359.22,
+     "end": 359.86,
+     "p": 0.507
     },
     {
      "word": "apa",
-     "start": 429.32,
-     "end": 429.54,
-     "p": 0.971
+     "start": 359.86,
+     "end": 360.0,
+     "p": 0.974
     },
     {
-     "word": "-apa.",
-     "start": 429.54,
-     "end": 429.86,
+     "word": "-apa,",
+     "start": 360.0,
+     "end": 360.44,
      "p": 1.0
     },
     {
-     "word": "Pelan",
-     "start": 430.4,
-     "end": 430.98,
-     "p": 0.987
+     "word": "pelan",
+     "start": 360.96,
+     "end": 361.18,
+     "p": 1.0
     },
     {
      "word": "-pelan",
-     "start": 430.98,
-     "end": 431.28,
-     "p": 0.999
+     "start": 361.18,
+     "end": 361.48,
+     "p": 1.0
     },
     {
      "word": "aja.",
-     "start": 431.28,
-     "end": 431.7,
-     "p": 0.958
+     "start": 361.48,
+     "end": 361.86,
+     "p": 0.931
     },
     {
      "word": "Kamu",
-     "start": 432.22,
-     "end": 432.82,
+     "start": 362.4,
+     "end": 362.98,
      "p": 0.998
     },
     {
      "word": "nggak",
-     "start": 432.82,
-     "end": 432.92,
-     "p": 0.993
+     "start": 362.98,
+     "end": 363.08,
+     "p": 0.991
     },
     {
      "word": "sendirian.",
-     "start": 432.92,
-     "end": 433.58,
+     "start": 363.08,
+     "end": 363.7,
      "p": 0.999
     }
    ]
@@ -4351,68 +4386,68 @@
   {
    "id": 82,
    "bab": "Bab 5",
-   "start": 435.24,
-   "end": 440.08,
-   "text": "Tapi kalimat itu nggak pernah kamu ucapkan untuk dirimu sendiri.",
+   "start": 364.8,
+   "end": 369.76,
+   "text": "Tapi kalimat itu, nggak pernah kamu ucapkan untuk dirimu sendiri.",
    "words": [
     {
      "word": "Tapi",
-     "start": 435.24,
-     "end": 436.12,
-     "p": 0.997
-    },
-    {
-     "word": "kalimat",
-     "start": 436.12,
-     "end": 436.6,
+     "start": 364.8,
+     "end": 365.68,
      "p": 0.999
     },
     {
-     "word": "itu",
-     "start": 436.6,
-     "end": 437.0,
+     "word": "kalimat",
+     "start": 365.68,
+     "end": 366.1,
+     "p": 0.999
+    },
+    {
+     "word": "itu,",
+     "start": 366.1,
+     "end": 366.5,
      "p": 1.0
     },
     {
      "word": "nggak",
-     "start": 437.0,
-     "end": 438.0,
-     "p": 0.603
+     "start": 367.14,
+     "end": 367.78,
+     "p": 0.418
     },
     {
      "word": "pernah",
-     "start": 438.0,
-     "end": 438.34,
+     "start": 367.78,
+     "end": 368.08,
      "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 438.34,
-     "end": 438.66,
-     "p": 0.999
+     "start": 368.08,
+     "end": 368.36,
+     "p": 1.0
     },
     {
      "word": "ucapkan",
-     "start": 438.66,
-     "end": 439.16,
+     "start": 368.36,
+     "end": 368.82,
      "p": 1.0
     },
     {
      "word": "untuk",
-     "start": 439.16,
-     "end": 439.36,
-     "p": 0.998
+     "start": 368.82,
+     "end": 369.02,
+     "p": 0.999
     },
     {
      "word": "dirimu",
-     "start": 439.36,
-     "end": 439.74,
+     "start": 369.02,
+     "end": 369.42,
      "p": 1.0
     },
     {
      "word": "sendiri.",
-     "start": 439.74,
-     "end": 440.08,
+     "start": 369.42,
+     "end": 369.76,
      "p": 1.0
     }
    ]
@@ -4420,95 +4455,95 @@
   {
    "id": 83,
    "bab": "Bab 5",
-   "start": 442.84,
-   "end": 446.88,
-   "text": "Dalam psikologi, ini disebut self -compassion.",
+   "start": 371.42,
+   "end": 375.56,
+   "text": "Dalam psikologi, ini disebut self-compassion.",
    "words": [
     {
      "word": "Dalam",
-     "start": 442.84,
-     "end": 443.72,
-     "p": 0.982
+     "start": 371.42,
+     "end": 372.3,
+     "p": 0.999
     },
     {
      "word": "psikologi,",
-     "start": 443.72,
-     "end": 444.52,
+     "start": 372.3,
+     "end": 373.18,
      "p": 1.0
     },
     {
      "word": "ini",
-     "start": 444.8,
-     "end": 445.28,
-     "p": 0.998
+     "start": 373.6,
+     "end": 374.04,
+     "p": 0.996
     },
     {
      "word": "disebut",
-     "start": 445.28,
-     "end": 445.82,
+     "start": 374.04,
+     "end": 374.52,
      "p": 1.0
     },
     {
      "word": "self",
-     "start": 445.82,
-     "end": 446.18,
-     "p": 0.999
+     "start": 374.52,
+     "end": 374.9,
+     "p": 0.998
     },
     {
      "word": "-compassion.",
-     "start": 446.18,
-     "end": 446.88,
-     "p": 0.972
+     "start": 374.9,
+     "end": 375.56,
+     "p": 0.98
     }
    ]
   },
   {
    "id": 84,
    "bab": "Bab 5",
-   "start": 447.96,
-   "end": 451.88,
+   "start": 376.8,
+   "end": 380.72,
    "text": "Memperlakukan dirimu sendiri dengan kelembutan yang sama.",
    "words": [
     {
      "word": "Memperlakukan",
-     "start": 447.96,
-     "end": 448.9,
-     "p": 0.979
+     "start": 376.8,
+     "end": 377.68,
+     "p": 0.998
     },
     {
      "word": "dirimu",
-     "start": 448.9,
-     "end": 449.34,
+     "start": 377.68,
+     "end": 378.06,
      "p": 1.0
     },
     {
      "word": "sendiri",
-     "start": 449.34,
-     "end": 449.74,
+     "start": 378.06,
+     "end": 378.52,
      "p": 1.0
     },
     {
      "word": "dengan",
-     "start": 449.74,
-     "end": 450.58,
-     "p": 0.983
+     "start": 378.52,
+     "end": 379.52,
+     "p": 0.978
     },
     {
      "word": "kelembutan",
-     "start": 450.58,
-     "end": 451.3,
-     "p": 0.992
+     "start": 379.52,
+     "end": 380.08,
+     "p": 0.999
     },
     {
      "word": "yang",
-     "start": 451.3,
-     "end": 451.48,
+     "start": 380.08,
+     "end": 380.28,
      "p": 1.0
     },
     {
      "word": "sama.",
-     "start": 451.48,
-     "end": 451.88,
+     "start": 380.28,
+     "end": 380.72,
      "p": 1.0
     }
    ]
@@ -4516,50 +4551,50 @@
   {
    "id": 85,
    "bab": "Bab 5",
-   "start": 452.16,
-   "end": 455.28,
+   "start": 381.32,
+   "end": 383.94,
    "text": "Seperti kamu memperlakukan orang yang kamu sayangi.",
    "words": [
     {
      "word": "Seperti",
-     "start": 452.16,
-     "end": 453.0,
-     "p": 0.999
+     "start": 381.32,
+     "end": 381.74,
+     "p": 0.979
     },
     {
      "word": "kamu",
-     "start": 453.0,
-     "end": 453.34,
-     "p": 0.999
+     "start": 381.74,
+     "end": 382.0,
+     "p": 1.0
     },
     {
      "word": "memperlakukan",
-     "start": 453.34,
-     "end": 454.06,
-     "p": 1.0
-    },
-    {
-     "word": "orang",
-     "start": 454.06,
-     "end": 454.28,
+     "start": 382.0,
+     "end": 382.8,
      "p": 0.999
     },
     {
+     "word": "orang",
+     "start": 382.8,
+     "end": 383.08,
+     "p": 0.998
+    },
+    {
      "word": "yang",
-     "start": 454.28,
-     "end": 454.48,
+     "start": 383.08,
+     "end": 383.24,
      "p": 1.0
     },
     {
      "word": "kamu",
-     "start": 454.48,
-     "end": 454.74,
+     "start": 383.24,
+     "end": 383.46,
      "p": 1.0
     },
     {
      "word": "sayangi.",
-     "start": 454.74,
-     "end": 455.28,
+     "start": 383.46,
+     "end": 383.94,
      "p": 1.0
     }
    ]
@@ -4567,44 +4602,44 @@
   {
    "id": 86,
    "bab": "Bab 5",
-   "start": 457.14,
-   "end": 460.56,
+   "start": 385.38,
+   "end": 388.58,
    "text": "Malam ini, coba satu hal kecil.",
    "words": [
     {
      "word": "Malam",
-     "start": 457.14,
-     "end": 458.08,
+     "start": 385.38,
+     "end": 386.22,
      "p": 0.999
     },
     {
      "word": "ini,",
-     "start": 458.08,
-     "end": 458.42,
+     "start": 386.22,
+     "end": 386.62,
      "p": 1.0
     },
     {
      "word": "coba",
-     "start": 458.9,
-     "end": 459.62,
+     "start": 387.12,
+     "end": 387.74,
      "p": 0.999
     },
     {
      "word": "satu",
-     "start": 459.62,
-     "end": 459.86,
+     "start": 387.74,
+     "end": 387.96,
      "p": 1.0
     },
     {
      "word": "hal",
-     "start": 459.86,
-     "end": 460.08,
+     "start": 387.96,
+     "end": 388.14,
      "p": 1.0
     },
     {
      "word": "kecil.",
-     "start": 460.08,
-     "end": 460.56,
+     "start": 388.14,
+     "end": 388.58,
      "p": 1.0
     }
    ]
@@ -4612,53 +4647,107 @@
   {
    "id": 87,
    "bab": "Bab 5",
-   "start": 461.36,
-   "end": 462.96,
-   "text": "Taruh tanganmu di dada.",
+   "start": 389.58,
+   "end": 393.52,
+   "text": "Taruh tanganmu di dada. Rasakan detaknya.",
    "words": [
     {
      "word": "Taruh",
-     "start": 461.36,
-     "end": 462.02,
-     "p": 0.996
+     "start": 389.58,
+     "end": 390.42,
+     "p": 0.999
     },
     {
      "word": "tanganmu",
-     "start": 462.02,
-     "end": 462.48,
+     "start": 390.42,
+     "end": 390.9,
      "p": 0.999
     },
     {
      "word": "di",
-     "start": 462.48,
-     "end": 462.64,
-     "p": 0.999
+     "start": 390.9,
+     "end": 391.04,
+     "p": 1.0
     },
     {
      "word": "dada.",
-     "start": 462.64,
-     "end": 462.96,
-     "p": 0.998
+     "start": 391.04,
+     "end": 391.38,
+     "p": 1.0
+    },
+    {
+     "word": "Rasakan",
+     "start": 392.16,
+     "end": 393.0,
+     "p": 0.999
+    },
+    {
+     "word": "detaknya.",
+     "start": 393.0,
+     "end": 393.52,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 88,
    "bab": "Bab 5",
-   "start": 463.58,
-   "end": 464.96,
-   "text": "Perasakan detaknya.",
+   "start": 394.84,
+   "end": 398.26,
+   "text": "Dia sudah berdetak untukmu di semua malam paling gelap.",
    "words": [
     {
-     "word": "Perasakan",
-     "start": 463.58,
-     "end": 464.42,
-     "p": 0.8
+     "word": "Dia",
+     "start": 394.84,
+     "end": 395.26,
+     "p": 0.999
     },
     {
-     "word": "detaknya.",
-     "start": 464.42,
-     "end": 464.96,
+     "word": "sudah",
+     "start": 395.26,
+     "end": 395.5,
+     "p": 1.0
+    },
+    {
+     "word": "berdetak",
+     "start": 395.5,
+     "end": 396.04,
+     "p": 1.0
+    },
+    {
+     "word": "untukmu",
+     "start": 396.04,
+     "end": 396.5,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 396.5,
+     "end": 396.66,
+     "p": 1.0
+    },
+    {
+     "word": "semua",
+     "start": 396.66,
+     "end": 397.24,
+     "p": 1.0
+    },
+    {
+     "word": "malam",
+     "start": 397.24,
+     "end": 397.64,
+     "p": 1.0
+    },
+    {
+     "word": "paling",
+     "start": 397.64,
+     "end": 397.88,
+     "p": 0.999
+    },
+    {
+     "word": "gelap.",
+     "start": 397.88,
+     "end": 398.26,
      "p": 1.0
     }
    ]
@@ -4666,62 +4755,38 @@
   {
    "id": 89,
    "bab": "Bab 5",
-   "start": 466.52,
-   "end": 470.18,
-   "text": "Dia sudah berdetak untukmu di semua malam paling gelap.",
+   "start": 398.68,
+   "end": 400.58,
+   "text": "Bahkan saat kamu ingin menyerah.",
    "words": [
     {
-     "word": "Dia",
-     "start": 466.21,
-     "end": 466.68,
+     "word": "Bahkan",
+     "start": 398.68,
+     "end": 399.44,
      "p": 0.999
     },
     {
-     "word": "sudah",
-     "start": 466.68,
-     "end": 466.92,
+     "word": "saat",
+     "start": 399.44,
+     "end": 399.62,
      "p": 1.0
     },
     {
-     "word": "berdetak",
-     "start": 466.92,
-     "end": 467.48,
+     "word": "kamu",
+     "start": 399.62,
+     "end": 399.88,
      "p": 1.0
     },
     {
-     "word": "untukmu",
-     "start": 467.48,
-     "end": 468.14,
-     "p": 0.999
-    },
-    {
-     "word": "di",
-     "start": 468.14,
-     "end": 468.7,
-     "p": 0.999
-    },
-    {
-     "word": "semua",
-     "start": 468.7,
-     "end": 469.08,
+     "word": "ingin",
+     "start": 399.88,
+     "end": 400.12,
      "p": 1.0
     },
     {
-     "word": "malam",
-     "start": 469.08,
-     "end": 469.48,
-     "p": 1.0
-    },
-    {
-     "word": "paling",
-     "start": 469.48,
-     "end": 469.76,
-     "p": 1.0
-    },
-    {
-     "word": "gelap.",
-     "start": 469.76,
-     "end": 470.18,
+     "word": "menyerah.",
+     "start": 400.12,
+     "end": 400.58,
      "p": 1.0
     }
    ]
@@ -4729,38 +4794,38 @@
   {
    "id": 90,
    "bab": "Bab 5",
-   "start": 470.7,
-   "end": 472.72,
-   "text": "Bahkan saat kamu ingin menyerah.",
+   "start": 401.94,
+   "end": 404.4,
+   "text": "Tarik napas pelan dan bilang,",
    "words": [
     {
-     "word": "Bahkan",
-     "start": 470.7,
-     "end": 471.38,
+     "word": "Tarik",
+     "start": 401.94,
+     "end": 402.36,
      "p": 0.999
     },
     {
-     "word": "saat",
-     "start": 471.38,
-     "end": 471.58,
+     "word": "napas",
+     "start": 402.36,
+     "end": 402.62,
+     "p": 0.813
+    },
+    {
+     "word": "pelan",
+     "start": 402.62,
+     "end": 403.18,
      "p": 1.0
     },
     {
-     "word": "kamu",
-     "start": 471.58,
-     "end": 471.96,
-     "p": 1.0
+     "word": "dan",
+     "start": 403.18,
+     "end": 404.08,
+     "p": 0.606
     },
     {
-     "word": "ingin",
-     "start": 471.96,
-     "end": 472.22,
-     "p": 1.0
-    },
-    {
-     "word": "menyerah.",
-     "start": 472.22,
-     "end": 472.72,
+     "word": "bilang,",
+     "start": 404.08,
+     "end": 404.4,
      "p": 1.0
     }
    ]
@@ -4768,47 +4833,89 @@
   {
    "id": 91,
    "bab": "Bab 5",
-   "start": 474.38,
-   "end": 476.04,
-   "text": "Tarik nafas pelan.",
+   "start": 405.8,
+   "end": 409.24,
+   "text": "Maaf ya, aku sudah terlalu keras sama kamu.",
    "words": [
     {
-     "word": "Tarik",
-     "start": 474.38,
-     "end": 475.32,
+     "word": "Maaf",
+     "start": 405.8,
+     "end": 406.64,
+     "p": 0.961
+    },
+    {
+     "word": "ya,",
+     "start": 406.64,
+     "end": 406.82,
      "p": 0.999
     },
     {
-     "word": "nafas",
-     "start": 475.32,
-     "end": 475.66,
-     "p": 0.997
+     "word": "aku",
+     "start": 407.34,
+     "end": 407.86,
+     "p": 0.998
     },
     {
-     "word": "pelan.",
-     "start": 475.66,
-     "end": 476.04,
-     "p": 0.997
+     "word": "sudah",
+     "start": 407.86,
+     "end": 408.08,
+     "p": 1.0
+    },
+    {
+     "word": "terlalu",
+     "start": 408.08,
+     "end": 408.4,
+     "p": 1.0
+    },
+    {
+     "word": "keras",
+     "start": 408.4,
+     "end": 408.7,
+     "p": 1.0
+    },
+    {
+     "word": "sama",
+     "start": 408.7,
+     "end": 408.92,
+     "p": 1.0
+    },
+    {
+     "word": "kamu.",
+     "start": 408.92,
+     "end": 409.24,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 92,
    "bab": "Bab 5",
-   "start": 476.88,
-   "end": 477.58,
-   "text": "Dan bilang,",
+   "start": 410.02,
+   "end": 411.16,
+   "text": "Aku masih di sini.",
    "words": [
     {
-     "word": "Dan",
-     "start": 476.88,
-     "end": 477.14,
-     "p": 0.825
+     "word": "Aku",
+     "start": 410.02,
+     "end": 410.44,
+     "p": 0.999
     },
     {
-     "word": "bilang,",
-     "start": 477.14,
-     "end": 477.58,
+     "word": "masih",
+     "start": 410.44,
+     "end": 410.68,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 410.68,
+     "end": 410.86,
+     "p": 0.911
+    },
+    {
+     "word": "sini.",
+     "start": 410.86,
+     "end": 411.16,
      "p": 1.0
     }
    ]
@@ -4816,98 +4923,146 @@
   {
    "id": 93,
    "bab": "Bab 5",
-   "start": 479.62,
-   "end": 480.62,
-   "text": "Maaf ya,",
+   "start": 411.32,
+   "end": 413.32,
+   "text": "Aku nggak akan ninggalin kamu.",
    "words": [
     {
-     "word": "Maaf",
-     "start": 479.62,
-     "end": 480.4,
-     "p": 0.643
+     "word": "Aku",
+     "start": 411.32,
+     "end": 412.2,
+     "p": 0.562
     },
     {
-     "word": "ya,",
-     "start": 480.4,
-     "end": 480.62,
-     "p": 0.998
+     "word": "nggak",
+     "start": 412.2,
+     "end": 412.36,
+     "p": 0.363
+    },
+    {
+     "word": "akan",
+     "start": 412.36,
+     "end": 412.68,
+     "p": 1.0
+    },
+    {
+     "word": "ninggalin",
+     "start": 412.68,
+     "end": 413.04,
+     "p": 0.986
+    },
+    {
+     "word": "kamu.",
+     "start": 413.04,
+     "end": 413.32,
+     "p": 0.999
     }
    ]
   },
   {
    "id": 94,
    "bab": "Bab 5",
-   "start": 481.04,
-   "end": 483.28,
-   "text": "Aku sudah terlalu keras sama kamu.",
+   "start": 414.68,
+   "end": 418.89,
+   "text": "Dan kalau ada halaman yang terlalu berat untuk kamu baca sendirian,",
    "words": [
     {
-     "word": "Aku",
-     "start": 481.04,
-     "end": 481.66,
-     "p": 0.036
+     "word": "Dan",
+     "start": 414.68,
+     "end": 415.38,
+     "p": 0.999
     },
     {
-     "word": "sudah",
-     "start": 481.66,
-     "end": 481.92,
+     "word": "kalau",
+     "start": 415.38,
+     "end": 416.08,
+     "p": 0.865
+    },
+    {
+     "word": "ada",
+     "start": 416.08,
+     "end": 416.34,
+     "p": 1.0
+    },
+    {
+     "word": "halaman",
+     "start": 416.34,
+     "end": 416.9,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 416.9,
+     "end": 417.12,
      "p": 0.999
     },
     {
      "word": "terlalu",
-     "start": 481.92,
-     "end": 482.32,
+     "start": 417.12,
+     "end": 417.5,
      "p": 1.0
     },
     {
-     "word": "keras",
-     "start": 482.32,
-     "end": 482.68,
-     "p": 0.997
+     "word": "berat",
+     "start": 417.5,
+     "end": 417.84,
+     "p": 1.0
     },
     {
-     "word": "sama",
-     "start": 482.68,
-     "end": 482.94,
-     "p": 0.997
+     "word": "untuk",
+     "start": 417.84,
+     "end": 418.0,
+     "p": 0.996
     },
     {
-     "word": "kamu.",
-     "start": 482.94,
-     "end": 483.28,
-     "p": 0.997
+     "word": "kamu",
+     "start": 418.0,
+     "end": 418.26,
+     "p": 1.0
+    },
+    {
+     "word": "baca",
+     "start": 418.26,
+     "end": 418.54,
+     "p": 1.0
+    },
+    {
+     "word": "sendirian,",
+     "start": 418.54,
+     "end": 418.89,
+     "p": 0.998
     }
    ]
   },
   {
    "id": 95,
    "bab": "Bab 5",
-   "start": 484.04,
-   "end": 485.62,
-   "text": "Aku masih di sini.",
+   "start": 420.08,
+   "end": 421.94,
+   "text": "Tolong, jangan simpan sendiri.",
    "words": [
     {
-     "word": "Aku",
-     "start": 484.04,
-     "end": 484.82,
-     "p": 0.999
+     "word": "Tolong,",
+     "start": 420.08,
+     "end": 420.42,
+     "p": 0.538
     },
     {
-     "word": "masih",
-     "start": 484.82,
-     "end": 485.14,
-     "p": 1.0
+     "word": "jangan",
+     "start": 420.72,
+     "end": 421.28,
+     "p": 0.99
     },
     {
-     "word": "di",
-     "start": 485.14,
-     "end": 485.34,
-     "p": 0.795
+     "word": "simpan",
+     "start": 421.28,
+     "end": 421.6,
+     "p": 0.993
     },
     {
-     "word": "sini.",
-     "start": 485.34,
-     "end": 485.62,
+     "word": "sendiri.",
+     "start": 421.6,
+     "end": 421.94,
      "p": 1.0
     }
    ]
@@ -4915,38 +5070,44 @@
   {
    "id": 96,
    "bab": "Bab 5",
-   "start": 486.58,
-   "end": 487.94,
-   "text": "Aku nggak akan ninggalin kamu.",
+   "start": 422.88,
+   "end": 424.82,
+   "text": "Ceritakan pada orang yang kamu percaya.",
    "words": [
     {
-     "word": "Aku",
-     "start": 486.39,
-     "end": 486.78,
-     "p": 0.999
-    },
-    {
-     "word": "nggak",
-     "start": 486.78,
-     "end": 486.96,
-     "p": 0.367
-    },
-    {
-     "word": "akan",
-     "start": 486.96,
-     "end": 487.2,
+     "word": "Ceritakan",
+     "start": 422.88,
+     "end": 423.58,
      "p": 1.0
     },
     {
-     "word": "ninggalin",
-     "start": 487.2,
-     "end": 487.62,
-     "p": 0.989
+     "word": "pada",
+     "start": 423.58,
+     "end": 423.78,
+     "p": 0.997
     },
     {
-     "word": "kamu.",
-     "start": 487.62,
-     "end": 487.94,
+     "word": "orang",
+     "start": 423.78,
+     "end": 424.0,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 424.0,
+     "end": 424.14,
+     "p": 1.0
+    },
+    {
+     "word": "kamu",
+     "start": 424.14,
+     "end": 424.34,
+     "p": 1.0
+    },
+    {
+     "word": "percaya.",
+     "start": 424.34,
+     "end": 424.82,
      "p": 1.0
     }
    ]
@@ -4954,416 +5115,422 @@
   {
    "id": 97,
    "bab": "Bab 5",
-   "start": 490.44,
-   "end": 493.58,
-   "text": "Dan kalau ada halaman yang terlalu berat",
+   "start": 425.26,
+   "end": 426.89,
+   "text": "Atau pada tenaga profesional.",
    "words": [
     {
-     "word": "Dan",
-     "start": 490.44,
-     "end": 491.22,
-     "p": 0.996
-    },
-    {
-     "word": "kalau",
-     "start": 491.22,
-     "end": 491.52,
-     "p": 0.997
-    },
-    {
-     "word": "ada",
-     "start": 491.52,
-     "end": 491.9,
-     "p": 1.0
-    },
-    {
-     "word": "halaman",
-     "start": 491.9,
-     "end": 492.54,
+     "word": "Atau",
+     "start": 425.26,
+     "end": 425.96,
      "p": 0.999
     },
     {
-     "word": "yang",
-     "start": 492.54,
-     "end": 492.7,
-     "p": 0.999
-    },
-    {
-     "word": "terlalu",
-     "start": 492.7,
-     "end": 493.12,
+     "word": "pada",
+     "start": 425.96,
+     "end": 426.16,
      "p": 1.0
     },
     {
-     "word": "berat",
-     "start": 493.12,
-     "end": 493.58,
+     "word": "tenaga",
+     "start": 426.16,
+     "end": 426.54,
      "p": 1.0
+    },
+    {
+     "word": "profesional.",
+     "start": 426.54,
+     "end": 426.89,
+     "p": 0.998
     }
    ]
   },
   {
    "id": 98,
    "bab": "Bab 5",
-   "start": 493.58,
-   "end": 495.28,
-   "text": "Untuk kamu baca sendirian,",
+   "start": 428.04,
+   "end": 429.78,
+   "text": "Kamu pantas ditemani.",
    "words": [
     {
-     "word": "Untuk",
-     "start": 493.58,
-     "end": 494.1,
-     "p": 0.533
-    },
-    {
-     "word": "kamu",
-     "start": 494.1,
-     "end": 494.32,
+     "word": "Kamu",
+     "start": 428.04,
+     "end": 428.74,
      "p": 1.0
     },
     {
-     "word": "baca",
-     "start": 494.32,
-     "end": 494.62,
-     "p": 1.0
-    },
-    {
-     "word": "sendirian,",
-     "start": 494.62,
-     "end": 495.28,
+     "word": "pantas",
+     "start": 428.74,
+     "end": 429.26,
      "p": 0.999
+    },
+    {
+     "word": "ditemani.",
+     "start": 429.26,
+     "end": 429.78,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 99,
-   "bab": "Bab 5",
-   "start": 496.36,
-   "end": 496.78,
-   "text": "Tolong,",
+   "bab": "Penutup",
+   "start": 432.89,
+   "end": 434.75,
+   "text": "Orang-orang akan datang dan pergi.",
    "words": [
     {
-     "word": "Tolong,",
-     "start": 496.36,
-     "end": 496.78,
-     "p": 0.989
+     "word": "Orang",
+     "start": 432.89,
+     "end": 433.11,
+     "p": 0.926
+    },
+    {
+     "word": "-orang",
+     "start": 433.11,
+     "end": 433.35,
+     "p": 1.0
+    },
+    {
+     "word": "akan",
+     "start": 433.35,
+     "end": 433.95,
+     "p": 1.0
+    },
+    {
+     "word": "datang",
+     "start": 433.95,
+     "end": 434.25,
+     "p": 1.0
+    },
+    {
+     "word": "dan",
+     "start": 434.25,
+     "end": 434.39,
+     "p": 1.0
+    },
+    {
+     "word": "pergi.",
+     "start": 434.39,
+     "end": 434.75,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 100,
-   "bab": "Bab 5",
-   "start": 496.98,
-   "end": 498.36,
-   "text": "Jangan simpan sendiri.",
+   "bab": "Penutup",
+   "start": 435.87,
+   "end": 440.35,
+   "text": "Tapi kamu menemani dirimu di setiap halaman.",
    "words": [
     {
-     "word": "Jangan",
-     "start": 496.98,
-     "end": 497.64,
-     "p": 0.692
-    },
-    {
-     "word": "simpan",
-     "start": 497.64,
-     "end": 497.98,
-     "p": 0.998
-    },
-    {
-     "word": "sendiri.",
-     "start": 497.98,
-     "end": 498.36,
+     "word": "Tapi",
+     "start": 435.87,
+     "end": 436.33,
      "p": 0.999
+    },
+    {
+     "word": "kamu",
+     "start": 436.33,
+     "end": 436.93,
+     "p": 0.997
+    },
+    {
+     "word": "menemani",
+     "start": 436.93,
+     "end": 438.41,
+     "p": 0.996
+    },
+    {
+     "word": "dirimu",
+     "start": 438.41,
+     "end": 439.07,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 439.07,
+     "end": 439.45,
+     "p": 0.999
+    },
+    {
+     "word": "setiap",
+     "start": 439.45,
+     "end": 439.91,
+     "p": 1.0
+    },
+    {
+     "word": "halaman.",
+     "start": 439.91,
+     "end": 440.35,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 101,
-   "bab": "Bab 5",
-   "start": 499.54,
-   "end": 501.44,
-   "text": "Ceritakan pada orang yang kamu percaya.",
+   "bab": "Penutup",
+   "start": 441.01,
+   "end": 446.85,
+   "text": "Di setiap tangis, di setiap kehilangan, di setiap pagi yang berat.",
    "words": [
     {
-     "word": "Ceritakan",
-     "start": 499.54,
-     "end": 500.04,
-     "p": 0.994
+     "word": "Di",
+     "start": 441.01,
+     "end": 441.47,
+     "p": 1.0
     },
     {
-     "word": "pada",
-     "start": 500.04,
-     "end": 500.28,
+     "word": "setiap",
+     "start": 441.47,
+     "end": 441.87,
+     "p": 1.0
+    },
+    {
+     "word": "tangis,",
+     "start": 441.87,
+     "end": 442.43,
      "p": 0.997
     },
     {
-     "word": "orang",
-     "start": 500.28,
-     "end": 500.54,
+     "word": "di",
+     "start": 442.87,
+     "end": 443.35,
+     "p": 0.999
+    },
+    {
+     "word": "setiap",
+     "start": 443.35,
+     "end": 443.83,
+     "p": 1.0
+    },
+    {
+     "word": "kehilangan,",
+     "start": 443.83,
+     "end": 444.53,
+     "p": 1.0
+    },
+    {
+     "word": "di",
+     "start": 444.91,
+     "end": 445.59,
+     "p": 1.0
+    },
+    {
+     "word": "setiap",
+     "start": 445.59,
+     "end": 446.03,
+     "p": 1.0
+    },
+    {
+     "word": "pagi",
+     "start": 446.03,
+     "end": 446.35,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 500.54,
-     "end": 500.68,
-     "p": 0.999
+     "start": 446.35,
+     "end": 446.49,
+     "p": 1.0
     },
     {
-     "word": "kamu",
-     "start": 500.68,
-     "end": 500.9,
-     "p": 0.999
-    },
-    {
-     "word": "percaya.",
-     "start": 500.9,
-     "end": 501.44,
+     "word": "berat.",
+     "start": 446.49,
+     "end": 446.85,
      "p": 1.0
     }
    ]
   },
   {
    "id": 102,
-   "bab": "Bab 5",
-   "start": 501.8,
-   "end": 503.64,
-   "text": "Atau pada tenaga profesional.",
+   "bab": "Penutup",
+   "start": 447.99,
+   "end": 450.01,
+   "text": "Dan ceritamu belum selesai.",
    "words": [
     {
-     "word": "Atau",
-     "start": 501.8,
-     "end": 502.46,
+     "word": "Dan",
+     "start": 447.99,
+     "end": 448.45,
      "p": 1.0
     },
     {
-     "word": "pada",
-     "start": 502.46,
-     "end": 502.68,
+     "word": "ceritamu",
+     "start": 448.45,
+     "end": 449.31,
      "p": 0.999
     },
     {
-     "word": "tenaga",
-     "start": 502.68,
-     "end": 503.06,
+     "word": "belum",
+     "start": 449.31,
+     "end": 449.47,
      "p": 1.0
     },
     {
-     "word": "profesional.",
-     "start": 503.06,
-     "end": 503.64,
-     "p": 0.997
+     "word": "selesai.",
+     "start": 449.47,
+     "end": 450.01,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 103,
-   "bab": "Bab 5",
-   "start": 503.64,
-   "end": 506.02,
-   "text": "Kamu pantas ditemani.",
+   "bab": "Penutup",
+   "start": 450.63,
+   "end": 453.17,
+   "text": "Masih banyak halaman yang belum ditulis.",
    "words": [
     {
-     "word": "Kamu",
-     "start": 503.64,
-     "end": 505.16,
-     "p": 0.873
+     "word": "Masih",
+     "start": 450.63,
+     "end": 451.43,
+     "p": 0.998
     },
     {
-     "word": "pantas",
-     "start": 505.16,
-     "end": 505.52,
-     "p": 0.993
+     "word": "banyak",
+     "start": 451.43,
+     "end": 451.75,
+     "p": 1.0
     },
     {
-     "word": "ditemani.",
-     "start": 505.52,
-     "end": 506.02,
-     "p": 0.999
+     "word": "halaman",
+     "start": 451.75,
+     "end": 452.25,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 452.25,
+     "end": 452.41,
+     "p": 1.0
+    },
+    {
+     "word": "belum",
+     "start": 452.41,
+     "end": 452.63,
+     "p": 1.0
+    },
+    {
+     "word": "ditulis.",
+     "start": 452.63,
+     "end": 453.17,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 104,
-   "bab": "Bab 5",
-   "start": 506.02,
-   "end": 506.18,
-   "text": "Terima kasih telah menonton.",
+   "bab": "Penutup",
+   "start": 454.09,
+   "end": 460.37,
+   "text": "Suatu hari nanti akan datang orang yang ingin membaca ceritamu sampai habis.",
    "words": [
     {
-     "word": "Terima",
-     "start": 506.02,
-     "end": 506.04,
-     "p": 0.631
+     "word": "Suatu",
+     "start": 454.09,
+     "end": 454.81,
+     "p": 0.999
     },
     {
-     "word": "kasih",
-     "start": 506.04,
-     "end": 506.04,
-     "p": 0.997
+     "word": "hari",
+     "start": 454.81,
+     "end": 455.03,
+     "p": 1.0
     },
     {
-     "word": "telah",
-     "start": 506.04,
-     "end": 506.08,
-     "p": 0.596
+     "word": "nanti",
+     "start": 455.03,
+     "end": 455.49,
+     "p": 1.0
     },
     {
-     "word": "menonton.",
-     "start": 506.08,
-     "end": 506.18,
-     "p": 0.998
+     "word": "akan",
+     "start": 455.49,
+     "end": 456.57,
+     "p": 0.764
+    },
+    {
+     "word": "datang",
+     "start": 456.57,
+     "end": 457.09,
+     "p": 1.0
+    },
+    {
+     "word": "orang",
+     "start": 457.09,
+     "end": 457.55,
+     "p": 1.0
+    },
+    {
+     "word": "yang",
+     "start": 457.55,
+     "end": 458.41,
+     "p": 1.0
+    },
+    {
+     "word": "ingin",
+     "start": 458.41,
+     "end": 458.71,
+     "p": 1.0
+    },
+    {
+     "word": "membaca",
+     "start": 458.71,
+     "end": 459.15,
+     "p": 1.0
+    },
+    {
+     "word": "ceritamu",
+     "start": 459.15,
+     "end": 459.67,
+     "p": 1.0
+    },
+    {
+     "word": "sampai",
+     "start": 459.67,
+     "end": 459.91,
+     "p": 0.999
+    },
+    {
+     "word": "habis.",
+     "start": 459.91,
+     "end": 460.37,
+     "p": 1.0
     }
    ]
   },
   {
    "id": 105,
    "bab": "Penutup",
-   "start": 509.21,
-   "end": 525.55,
-   "text": "Orang -orang akan datang dan pergi, tapi kamu menemani dirimu di setiap halaman, di setiap tangis, di setiap kehilangan, di setiap pagi yang berat.",
+   "start": 460.97,
+   "end": 462.53,
+   "text": "Dan tetap memilih tinggal.",
    "words": [
     {
-     "word": "Orang",
-     "start": 509.21,
-     "end": 509.51,
-     "p": 0.956
-    },
-    {
-     "word": "-orang",
-     "start": 509.51,
-     "end": 509.89,
+     "word": "Dan",
+     "start": 460.97,
+     "end": 461.43,
      "p": 0.999
     },
     {
-     "word": "akan",
-     "start": 509.89,
-     "end": 510.97,
-     "p": 0.997
-    },
-    {
-     "word": "datang",
-     "start": 510.97,
-     "end": 511.39,
+     "word": "tetap",
+     "start": 461.43,
+     "end": 461.79,
      "p": 1.0
     },
     {
-     "word": "dan",
-     "start": 511.39,
-     "end": 511.55,
-     "p": 0.999
-    },
-    {
-     "word": "pergi,",
-     "start": 511.55,
-     "end": 512.01,
+     "word": "memilih",
+     "start": 461.79,
+     "end": 462.15,
      "p": 1.0
     },
     {
-     "word": "tapi",
-     "start": 512.89,
-     "end": 513.97,
-     "p": 0.94
-    },
-    {
-     "word": "kamu",
-     "start": 513.97,
-     "end": 514.51,
-     "p": 0.999
-    },
-    {
-     "word": "menemani",
-     "start": 514.51,
-     "end": 516.13,
-     "p": 0.999
-    },
-    {
-     "word": "dirimu",
-     "start": 516.13,
-     "end": 516.57,
-     "p": 1.0
-    },
-    {
-     "word": "di",
-     "start": 516.57,
-     "end": 516.73,
-     "p": 1.0
-    },
-    {
-     "word": "setiap",
-     "start": 516.73,
-     "end": 517.17,
-     "p": 1.0
-    },
-    {
-     "word": "halaman,",
-     "start": 517.17,
-     "end": 517.67,
-     "p": 0.999
-    },
-    {
-     "word": "di",
-     "start": 518.29,
-     "end": 519.35,
-     "p": 0.999
-    },
-    {
-     "word": "setiap",
-     "start": 519.35,
-     "end": 519.75,
-     "p": 1.0
-    },
-    {
-     "word": "tangis,",
-     "start": 519.75,
-     "end": 520.57,
-     "p": 0.996
-    },
-    {
-     "word": "di",
-     "start": 520.91,
-     "end": 521.33,
-     "p": 1.0
-    },
-    {
-     "word": "setiap",
-     "start": 521.33,
-     "end": 521.79,
-     "p": 1.0
-    },
-    {
-     "word": "kehilangan,",
-     "start": 521.79,
-     "end": 522.53,
-     "p": 1.0
-    },
-    {
-     "word": "di",
-     "start": 523.27,
-     "end": 523.93,
-     "p": 0.999
-    },
-    {
-     "word": "setiap",
-     "start": 523.93,
-     "end": 524.63,
-     "p": 1.0
-    },
-    {
-     "word": "pagi",
-     "start": 524.63,
-     "end": 525.01,
-     "p": 0.946
-    },
-    {
-     "word": "yang",
-     "start": 525.01,
-     "end": 525.13,
-     "p": 1.0
-    },
-    {
-     "word": "berat.",
-     "start": 525.13,
-     "end": 525.55,
+     "word": "tinggal.",
+     "start": 462.15,
+     "end": 462.53,
      "p": 1.0
     }
    ]
@@ -5371,68 +5538,68 @@
   {
    "id": 106,
    "bab": "Penutup",
-   "start": 527.59,
-   "end": 533.65,
-   "text": "Dan ceritamu belum selesai. Masih banyak halaman yang belum ditulis.",
+   "start": 463.61,
+   "end": 468.09,
+   "text": "Sampai hari itu datang, jadilah orang itu untuk dirimu sendiri.",
    "words": [
     {
-     "word": "Dan",
-     "start": 527.59,
-     "end": 528.59,
+     "word": "Sampai",
+     "start": 463.61,
+     "end": 464.33,
+     "p": 0.991
+    },
+    {
+     "word": "hari",
+     "start": 464.33,
+     "end": 464.57,
+     "p": 1.0
+    },
+    {
+     "word": "itu",
+     "start": 464.57,
+     "end": 464.79,
+     "p": 1.0
+    },
+    {
+     "word": "datang,",
+     "start": 464.79,
+     "end": 465.29,
+     "p": 0.991
+    },
+    {
+     "word": "jadilah",
+     "start": 465.59,
+     "end": 466.47,
+     "p": 0.994
+    },
+    {
+     "word": "orang",
+     "start": 466.47,
+     "end": 466.75,
+     "p": 1.0
+    },
+    {
+     "word": "itu",
+     "start": 466.75,
+     "end": 467.15,
+     "p": 1.0
+    },
+    {
+     "word": "untuk",
+     "start": 467.15,
+     "end": 467.41,
      "p": 0.999
     },
     {
-     "word": "ceritamu",
-     "start": 528.59,
-     "end": 529.59,
-     "p": 0.997
-    },
-    {
-     "word": "belum",
-     "start": 529.59,
-     "end": 529.79,
+     "word": "dirimu",
+     "start": 467.41,
+     "end": 467.77,
      "p": 1.0
     },
     {
-     "word": "selesai.",
-     "start": 529.79,
-     "end": 530.45,
-     "p": 1.0
-    },
-    {
-     "word": "Masih",
-     "start": 531.03,
-     "end": 531.87,
-     "p": 0.999
-    },
-    {
-     "word": "banyak",
-     "start": 531.87,
-     "end": 532.23,
-     "p": 1.0
-    },
-    {
-     "word": "halaman",
-     "start": 532.23,
-     "end": 532.67,
-     "p": 1.0
-    },
-    {
-     "word": "yang",
-     "start": 532.67,
-     "end": 532.81,
-     "p": 1.0
-    },
-    {
-     "word": "belum",
-     "start": 532.81,
-     "end": 533.01,
-     "p": 1.0
-    },
-    {
-     "word": "ditulis.",
-     "start": 533.01,
-     "end": 533.65,
+     "word": "sendiri.",
+     "start": 467.77,
+     "end": 468.09,
      "p": 1.0
     }
    ]
@@ -5440,104 +5607,92 @@
   {
    "id": 107,
    "bab": "Penutup",
-   "start": 533.65,
-   "end": 543.67,
-   "text": "Suatu hari nanti, akan datang orang yang ingin membaca ceritamu sampai habis dan tetap memilih tinggal.",
+   "start": 469.39,
+   "end": 476.27,
+   "text": "Versi kamu yang lebih tenang, lebih kuat, dan lebih bahagia sedang menunggu di sana.",
    "words": [
     {
-     "word": "Suatu",
-     "start": 533.65,
-     "end": 535.33,
-     "p": 0.99
+     "word": "Versi",
+     "start": 469.39,
+     "end": 470.11,
+     "p": 0.999
     },
     {
-     "word": "hari",
-     "start": 535.33,
-     "end": 535.59,
-     "p": 1.0
-    },
-    {
-     "word": "nanti,",
-     "start": 535.59,
-     "end": 536.07,
-     "p": 1.0
-    },
-    {
-     "word": "akan",
-     "start": 536.39,
-     "end": 536.97,
-     "p": 0.982
-    },
-    {
-     "word": "datang",
-     "start": 536.97,
-     "end": 537.41,
-     "p": 1.0
-    },
-    {
-     "word": "orang",
-     "start": 537.41,
-     "end": 537.81,
+     "word": "kamu",
+     "start": 470.11,
+     "end": 470.41,
      "p": 1.0
     },
     {
      "word": "yang",
-     "start": 537.81,
-     "end": 538.87,
-     "p": 0.973
-    },
-    {
-     "word": "ingin",
-     "start": 538.87,
-     "end": 539.37,
+     "start": 470.41,
+     "end": 470.67,
      "p": 1.0
     },
     {
-     "word": "membaca",
-     "start": 539.37,
-     "end": 539.81,
+     "word": "lebih",
+     "start": 470.67,
+     "end": 470.89,
      "p": 1.0
     },
     {
-     "word": "ceritamu",
-     "start": 539.81,
-     "end": 540.43,
+     "word": "tenang,",
+     "start": 470.89,
+     "end": 471.43,
+     "p": 1.0
+    },
+    {
+     "word": "lebih",
+     "start": 471.73,
+     "end": 472.25,
      "p": 0.999
     },
     {
-     "word": "sampai",
-     "start": 540.43,
-     "end": 540.71,
-     "p": 0.998
-    },
-    {
-     "word": "habis",
-     "start": 540.71,
-     "end": 541.31,
+     "word": "kuat,",
+     "start": 472.25,
+     "end": 472.75,
      "p": 1.0
     },
     {
      "word": "dan",
-     "start": 541.31,
-     "end": 542.33,
-     "p": 0.717
-    },
-    {
-     "word": "tetap",
-     "start": 542.33,
-     "end": 542.75,
+     "start": 472.99,
+     "end": 473.57,
      "p": 1.0
     },
     {
-     "word": "memilih",
-     "start": 542.75,
-     "end": 543.17,
+     "word": "lebih",
+     "start": 473.57,
+     "end": 473.83,
      "p": 1.0
     },
     {
-     "word": "tinggal.",
-     "start": 543.17,
-     "end": 543.67,
+     "word": "bahagia",
+     "start": 473.83,
+     "end": 474.45,
+     "p": 1.0
+    },
+    {
+     "word": "sedang",
+     "start": 474.45,
+     "end": 475.55,
+     "p": 0.763
+    },
+    {
+     "word": "menunggu",
+     "start": 475.55,
+     "end": 475.91,
+     "p": 0.976
+    },
+    {
+     "word": "di",
+     "start": 475.91,
+     "end": 476.05,
+     "p": 0.991
+    },
+    {
+     "word": "sana.",
+     "start": 476.05,
+     "end": 476.27,
      "p": 1.0
     }
    ]
@@ -5545,68 +5700,38 @@
   {
    "id": 108,
    "bab": "Penutup",
-   "start": 545.81,
-   "end": 550.63,
-   "text": "Sampai hari itu datang, jadilah orang itu untuk dirimu sendiri.",
+   "start": 477.01,
+   "end": 478.83,
+   "text": "Jangan berhenti di halaman ini.",
    "words": [
     {
-     "word": "Sampai",
-     "start": 545.81,
-     "end": 546.73,
+     "word": "Jangan",
+     "start": 477.01,
+     "end": 477.71,
      "p": 0.998
     },
     {
-     "word": "hari",
-     "start": 546.73,
-     "end": 546.95,
+     "word": "berhenti",
+     "start": 477.71,
+     "end": 478.15,
      "p": 1.0
     },
     {
-     "word": "itu",
-     "start": 546.95,
-     "end": 547.15,
+     "word": "di",
+     "start": 478.15,
+     "end": 478.27,
      "p": 1.0
     },
     {
-     "word": "datang,",
-     "start": 547.15,
-     "end": 547.71,
-     "p": 1.0
+     "word": "halaman",
+     "start": 478.27,
+     "end": 478.59,
+     "p": 0.995
     },
     {
-     "word": "jadilah",
-     "start": 548.39,
-     "end": 549.21,
-     "p": 0.999
-    },
-    {
-     "word": "orang",
-     "start": 549.21,
-     "end": 549.47,
-     "p": 1.0
-    },
-    {
-     "word": "itu",
-     "start": 549.47,
-     "end": 549.69,
-     "p": 1.0
-    },
-    {
-     "word": "untuk",
-     "start": 549.69,
-     "end": 549.93,
-     "p": 0.999
-    },
-    {
-     "word": "dirimu",
-     "start": 549.93,
-     "end": 550.29,
-     "p": 1.0
-    },
-    {
-     "word": "sendiri.",
-     "start": 550.29,
-     "end": 550.63,
+     "word": "ini.",
+     "start": 478.59,
+     "end": 478.83,
      "p": 1.0
     }
    ]
@@ -5614,131 +5739,47 @@
   {
    "id": 109,
    "bab": "Penutup",
-   "start": 552.35,
-   "end": 559.53,
-   "text": "Versi kamu yang lebih tenang, lebih kuat, dan lebih bahagia sedang menunggu di sana.",
+   "start": 480.69,
+   "end": 482.13,
+   "text": "Jadi, bertahanlah.",
    "words": [
     {
-     "word": "Versi",
-     "start": 552.23,
-     "end": 552.69,
+     "word": "Jadi,",
+     "start": 480.69,
+     "end": 481.41,
+     "p": 0.999
+    },
+    {
+     "word": "bertahanlah.",
+     "start": 481.41,
+     "end": 482.13,
      "p": 0.997
-    },
-    {
-     "word": "kamu",
-     "start": 552.69,
-     "end": 552.95,
-     "p": 0.999
-    },
-    {
-     "word": "yang",
-     "start": 552.95,
-     "end": 553.29,
-     "p": 1.0
-    },
-    {
-     "word": "lebih",
-     "start": 553.29,
-     "end": 553.77,
-     "p": 1.0
-    },
-    {
-     "word": "tenang,",
-     "start": 553.77,
-     "end": 554.33,
-     "p": 1.0
-    },
-    {
-     "word": "lebih",
-     "start": 554.61,
-     "end": 555.19,
-     "p": 0.999
-    },
-    {
-     "word": "kuat,",
-     "start": 555.19,
-     "end": 555.73,
-     "p": 1.0
-    },
-    {
-     "word": "dan",
-     "start": 556.05,
-     "end": 556.71,
-     "p": 1.0
-    },
-    {
-     "word": "lebih",
-     "start": 556.71,
-     "end": 557.11,
-     "p": 1.0
-    },
-    {
-     "word": "bahagia",
-     "start": 557.11,
-     "end": 557.79,
-     "p": 1.0
-    },
-    {
-     "word": "sedang",
-     "start": 557.79,
-     "end": 558.75,
-     "p": 0.868
-    },
-    {
-     "word": "menunggu",
-     "start": 558.75,
-     "end": 559.15,
-     "p": 1.0
-    },
-    {
-     "word": "di",
-     "start": 559.15,
-     "end": 559.29,
-     "p": 0.986
-    },
-    {
-     "word": "sana.",
-     "start": 559.29,
-     "end": 559.53,
-     "p": 1.0
     }
    ]
   },
   {
    "id": 110,
    "bab": "Penutup",
-   "start": 560.21,
-   "end": 562.19,
-   "text": "Jangan berhenti di halaman ini.",
+   "start": 483.09,
+   "end": 484.45,
+   "text": "Tumbuhlah pelan-pelan.",
    "words": [
     {
-     "word": "Jangan",
-     "start": 560.21,
-     "end": 560.93,
+     "word": "Tumbuhlah",
+     "start": 483.09,
+     "end": 483.71,
      "p": 0.997
     },
     {
-     "word": "berhenti",
-     "start": 560.93,
-     "end": 561.39,
+     "word": "pelan",
+     "start": 483.71,
+     "end": 483.99,
      "p": 1.0
     },
     {
-     "word": "di",
-     "start": 561.39,
-     "end": 561.55,
-     "p": 1.0
-    },
-    {
-     "word": "halaman",
-     "start": 561.55,
-     "end": 561.87,
-     "p": 0.999
-    },
-    {
-     "word": "ini.",
-     "start": 561.87,
-     "end": 562.19,
+     "word": "-pelan.",
+     "start": 483.99,
+     "end": 484.45,
      "p": 1.0
     }
    ]
@@ -5746,87 +5787,39 @@
   {
    "id": 111,
    "bab": "Penutup",
-   "start": 564.33,
-   "end": 565.85,
-   "text": "Jadi, bertahanlah.",
-   "words": [
-    {
-     "word": "Jadi,",
-     "start": 564.33,
-     "end": 565.09,
-     "p": 0.931
-    },
-    {
-     "word": "bertahanlah.",
-     "start": 565.09,
-     "end": 565.85,
-     "p": 0.989
-    }
-   ]
-  },
-  {
-   "id": 112,
-   "bab": "Penutup",
-   "start": 566.55,
-   "end": 568.03,
-   "text": "Tumbuhlah pelan -pelan.",
-   "words": [
-    {
-     "word": "Tumbuhlah",
-     "start": 566.55,
-     "end": 567.31,
-     "p": 0.994
-    },
-    {
-     "word": "pelan",
-     "start": 567.31,
-     "end": 567.59,
-     "p": 1.0
-    },
-    {
-     "word": "-pelan.",
-     "start": 567.59,
-     "end": 568.03,
-     "p": 0.999
-    }
-   ]
-  },
-  {
-   "id": 113,
-   "bab": "Penutup",
-   "start": 568.45,
-   "end": 570.33,
-   "text": "Peluk dirimu pelan -pelan ya.",
+   "start": 484.97,
+   "end": 486.71,
+   "text": "Peluk dirimu pelan-pelan ya.",
    "words": [
     {
      "word": "Peluk",
-     "start": 568.45,
-     "end": 569.21,
-     "p": 0.995
+     "start": 484.97,
+     "end": 485.69,
+     "p": 0.996
     },
     {
      "word": "dirimu",
-     "start": 569.21,
-     "end": 569.59,
+     "start": 485.69,
+     "end": 486.09,
      "p": 1.0
     },
     {
      "word": "pelan",
-     "start": 569.59,
-     "end": 569.85,
+     "start": 486.09,
+     "end": 486.33,
      "p": 1.0
     },
     {
      "word": "-pelan",
-     "start": 569.85,
-     "end": 570.17,
+     "start": 486.33,
+     "end": 486.59,
      "p": 1.0
     },
     {
      "word": "ya.",
-     "start": 570.17,
-     "end": 570.33,
-     "p": 0.744
+     "start": 486.59,
+     "end": 486.71,
+     "p": 0.914
     }
    ]
   }

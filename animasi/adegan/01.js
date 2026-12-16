@@ -1,6 +1,6 @@
-// Adegan 1: Di Tengah Kota (0 - 11,9). Kota 3D dari versi pendek, disusun ulang untuk layar lebar.
+// Adegan 1: Di Tengah Kota (0 - 12,0). Kota 3D dari versi pendek, disusun ulang untuk layar lebar.
 const {createCanvas,lightRays,out,catat}=require('../lib.js');
-const W=1920,H=1080,FPS=30,DUR=11.9,TAU=Math.PI*2;
+const W=1920,H=1080,FPS=30,DUR=12,CD=10.1,TAU=Math.PI*2;
 let seed=77; const R=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
 const rr=(a,b)=>a+(b-a)*R(), pick=a=>a[Math.floor(R()*a.length)];
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), lerp=(a,b,s)=>a+(b-a)*s;
@@ -10,7 +10,7 @@ const ROSE=[255,120,170], ICE=[170,196,255], CREAM=[255,232,205], FOG=[24,36,84]
 
 // ---------- camera: high wide -> eye-level medium ----------
 function cam(t){
-  t=cl(t,0,DUR);const s=sine((t-.4)/(DUR-.8))*.92+.08*t/DUR,d=Math.exp(lerp(Math.log(15.5),Math.log(4.6),s));
+  t=cl(t,0,DUR);const s=sine((t-.4)/(CD-.8))*.92+.08*t/DUR,d=Math.exp(lerp(Math.log(15.5),Math.log(4.6),s));
   const f=lerp(1050,1720,ease(s)),y=lerp(10.5,1.55,Math.pow(s,.72)),p=Math.atan2(y-1.1,d)-Math.atan2(lerp(610,585,s)-540,f);
   return {x:lerp(-2.2,0,ease(s))+.05*Math.sin(t*.7),y,z:-d,f,c:Math.cos(p),s:Math.sin(p),p,k:s};
 }
@@ -150,8 +150,8 @@ const pages=[];for(let i=0;i<330;i++){const sw=i<70;const a={sw,x:rr(-11,11),y:r
   if(sw){a.x=rr(-4,4);a.z=rr(-3,4.5);a.a0=i/70*TAU*5.17;a.rad=lerp(.42,1.5,Math.pow(R(),.8));a.om=lerp(.95,.55,(a.rad-.42)/1.1);a.yb=rr(1.15,2.75);a.yf=rr(.3,.9);a.dl=rr(0,1.3)}pages.push(a)}
 const PH=9;
 function pagePos(a,t){let y=((a.y-a.v*t)%PH+PH)%PH,x=a.x+.28*Math.sin(t*.8+a.ph),z=a.z+.18*Math.cos(t*.7+a.p2),al=cl(y/.25)*cl((PH-y)/.6);
-  if(a.sw){const y0=a.y%3.6+.1;y=y0-a.v*.25*t+.1*Math.sin(t+a.ph);al=1;const s=ease((t-2.7-a.dl)/4),R0=Math.max(.75,Math.hypot(a.x,a.z)),sp=Math.max(0,t-2.6),an=Math.atan2(a.x,-a.z)+a.om*(sp<2?sp*sp/4:sp-1),rd=Math.exp(lerp(Math.log(R0),Math.log(a.rad),s)),cz=-Math.cos(an);
-    x=Math.sin(an)*rd+.12*(1-s)*Math.sin(t*.8+a.ph);z=cz*rd;const oy=lerp(a.yb,a.yf,(1-cz)/2)+.05*Math.sin(t*1.3+a.ph);y=lerp(Math.max(y,.06),oy,ease((t-2.5-a.dl)/3.2))}
+  if(a.sw){const y0=a.y%3.6+.1;y=y0-a.v*.25*t+.1*Math.sin(t+a.ph);al=1;const s=ease((t-2.2-a.dl)/4),R0=Math.max(.75,Math.hypot(a.x,a.z)),sp=Math.max(0,t-2.1),an=Math.atan2(a.x,-a.z)+a.om*(sp<2?sp*sp/4:sp-1),rd=Math.exp(lerp(Math.log(R0),Math.log(a.rad),s)),cz=-Math.cos(an);
+    x=Math.sin(an)*rd+.12*(1-s)*Math.sin(t*.8+a.ph);z=cz*rd;const oy=lerp(a.yb,a.yf,(1-cz)/2)+.05*Math.sin(t*1.3+a.ph);y=lerp(Math.max(y,.06),oy,ease((t-2-a.dl)/3.2))}
   else if(a.z<.6&&Math.abs(a.x)<1.5)x+=(a.x<0?-1.3:1.3);
   return {x,y,z,al}}
 function page(g,C,a,t,o,zoomK){const p=pr(C,o.x,o.y,o.z);if(p.D<1.5||o.al<=0)return;const b=.128*a.sz*lerp(1.5,1,zoomK)*p.s,w=b,h=b*1.36;if(p.x<-h||p.x>W+h||p.y<-h||p.y>H+h)return;
@@ -173,11 +173,11 @@ function drops(g,t,l,a){const L=[34,58,96][l],V=[1050,1500,2100][l];g.strokeStyl
 function ripples(g,C,t){for(const r of rip){const u=(t*r.v+r.ph)%1,p=pr(C,r.x,0,r.z);if(p.D<1)continue;const q=p.s*.17*u+1;g.strokeStyle=`rgba(170,192,255,${.4*(1-u)})`;g.lineWidth=Math.max(1,p.s*.008);g.beginPath();g.ellipse(p.x,p.y,q,q*Math.max(.12,C.s),0,0,TAU);g.stroke()}}
 
 // ---------- kilat, papan neon, ledakan halaman ----------
-const flash=t=>{const a=t-4.25,b=t-4.52,f=x=>x<0?0:Math.exp(-x*7);return Math.min(1,f(a)*.8+f(b))};
+const flash=t=>{const a=t-3.75,b=t-4.02,f=x=>x<0?0:Math.exp(-x*7);return Math.min(1,f(a)*.8+f(b))};
 const signs=[];for(let i=0;i<26;i++){const x=(i-12.5)*2.5+rr(-.5,.5);if(Math.abs(x)<1.4)continue;signs.push({x,y:rr(4.1,7.5),h:rr(1.5,3),c:pick([ROSE,ICE,[190,140,255],ROSE,CREAM]),ph:rr(0,TAU),b:R()<.35})}
 function neon(g,C,t){for(const s of signs){const k=s.b?(Math.sin(t*17+s.ph)+Math.sin(t*7.3+s.ph*2)>-.75?1:.3):.9+.1*Math.sin(t*2+s.ph),z=SHOPZ-.35;wall(g,C,s.x-.3,s.x+.3,s.y,s.y+s.h,z,'#141d4c');wall(g,C,s.x-.2,s.x+.2,s.y+.12,s.y+s.h-.12,z,rgb(s.c,.28*k));
   for(let i=0;i<4;i++){const y=s.y+.3+i*(s.h-.5)/4;wall(g,C,s.x-.11,s.x+.11,y,y+(s.h-.5)/8,z,rgb(s.c,.95*k))}const p=pr(C,s.x,s.y+s.h/2,z);glow(g,p.x,p.y,p.s*2.3,s.c,.34*k);const r=pr(C,s.x,0,10.8);glow(g,r.x,r.y,p.s*.8,s.c,.2*k,p.s*2.6*Math.max(.25,C.s*1.6))}}
-const BT=9.4,bq=Array.from({length:170},(_,i)=>({a:rr(0,TAU),e:rr(-.12,1.15),v:rr(3.2,9),ph:rr(0,TAU),sd:i*11+3,sz:rr(.8,1.3),r1:rr(-.9,.9),r2:rr(.8,1.8)*pick([-1,1]),p2:rr(0,TAU),burst:1}));
+const BT=7.8,bq=Array.from({length:170},(_,i)=>({a:rr(0,TAU),e:rr(-.12,1.15),v:rr(3.2,9),ph:rr(0,TAU),sd:i*11+3,sz:rr(.8,1.3),r1:rr(-.9,.9),r2:rr(.8,1.8)*pick([-1,1]),p2:rr(0,TAU),burst:1}));
 const bpos=(a,t)=>{const u=t-BT;if(u<0)return null;const r=.35+a.v*(1-Math.exp(-u*1.25)),c=Math.cos(a.e);return{x:Math.sin(a.a)*c*r,z:Math.cos(a.a)*c*r*.8,y:1.35+Math.sin(a.e)*r*.75-.12*u*u,al:cl(u*6)}};
 function ring(g,C,t){for(const d of [0,.28]){const u=(t-BT-d)/1.7;if(u<=0||u>=1)continue;const r=.4+11*out(u),q=[];for(let i=0;i<=72;i++){const a=i/72*TAU,Z=Math.max(C.z+.8,Math.cos(a)*r);q.push(pr(C,Math.sin(a)*r,.02,Z))}
   g.save();g.globalCompositeOperation='lighter';g.lineJoin='round';for(const [w,a] of [[90,.1],[36,.2],[9,.75]]){g.strokeStyle=rgb(d?ROSE:[214,206,255],a*(1-u)*(d?.7:1));g.lineWidth=w*(1-u*.5);g.beginPath();q.forEach((p,i)=>g[i?'lineTo':'moveTo'](p.x,p.y));g.stroke()}g.restore()}}
@@ -189,7 +189,7 @@ const clear=g=>{g.globalCompositeOperation='source-over';g.globalAlpha=1;g.filte
 function blurTo(dst,src,r){if(r<.4){dst.drawImage(src,0,0);return}hg.globalCompositeOperation='copy';hg.filter=`blur(${r/2}px)`;hg.drawImage(src,0,0,W/2,H/2);hg.filter='none';dst.drawImage(hf,0,0,W,H)}
 function crowdBlur(C,t,sel,shut,n){clear(b);for(let i=0;i<n;i++){clear(sg);crowd(sg,C,t+((i+.5)/n-.5)*shut/FPS,sel);b.globalCompositeOperation='lighter';b.globalAlpha=1/n;b.drawImage(S,0,0)}b.globalAlpha=1}
 function frame(t){
-  const C=cam(t),f=ease((t-3.4)/5),lift=ease((t-3.8)/2.4),shut=lerp(.5,1.7,ease((t-3.2)/1.2)),n=t<4?2:5;
+  const C=cam(t),f=ease((t-2.8)/4.3),lift=ease((t-3.2)/2.4),shut=lerp(.5,1.7,ease((t-2.7)/1.2)),n=t<4?2:5;
   clear(a);city(a,C,t);neon(a,C,t);const fl=flash(t);if(fl>.01){a.globalCompositeOperation='lighter';a.fillStyle=`rgba(120,140,235,${.34*fl})`;a.fillRect(0,0,W,H);a.globalCompositeOperation='source-over'}
   for(const c of cars)if(c.dir<0)car(a,C,c,t);for(const [x,z] of lamps)if(z>10)lamp(a,C,x,z);
   crowdBlur(C,t,z=>z>6.3,shut,Math.min(n,6));a.drawImage(B,0,0);
@@ -214,5 +214,5 @@ function frame(t){
   drops(o,t,2,1-.5*f);
   const V=o.createRadialGradient(960,540,520,960,540,1250);V.addColorStop(0,'rgba(4,7,24,0)');V.addColorStop(1,'rgba(4,7,24,.6)');o.fillStyle=V;o.fillRect(0,0,W,H);
   return Ob}
-module.exports={suara(){const k=[{t:4.25,j:'kilat',k:.7},{t:4.52,j:'kilat',k:1},{t:BT,j:'ledakan',k:1},{t:.2,d:5.4,j:'gerak',k:.8},{t:5.2,d:4,j:'gerak',k:.6}];
+module.exports={suara(){const k=[{t:3.75,j:'kilat',k:.7},{t:4.02,j:'kilat',k:1},{t:BT,j:'ledakan',k:1},{t:.2,d:5.4,j:'gerak',k:.8},{t:4.6,d:3.6,j:'gerak',k:.6}];
   for(let i=2;i<5;i++){const t=(Math.PI/2+i*TAU)/2.6;if(Math.abs(t-BT)>.5)k.push({t,j:'detak',k:t>BT?1:.55+.15*(i-2)})}return k},frame:t=>{frame(Math.max(0,t));return {L:Ob,post:{bloom:.2,vig:.35}}}};

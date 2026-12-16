@@ -1,6 +1,6 @@
-// Adegan 2: Yang Mereka Lihat (11,9 - 29,9). Kafe hangat robek seperti halaman, di baliknya kamar jam 2 pagi.
+// Adegan 2: Yang Mereka Lihat (12,0 - 26,0). Kafe hangat robek seperti halaman, di baliknya kamar jam 2 pagi.
 const L=require('../lib.js'),{W,H,TAU,rng,cl,lerp,ease,out,sine,bump,mix,rgb,ROSE,ICE,CREAM,LILAC,GOLD,layer,wipe,glow,grad,rect,path,mixPose,hero,page,drift,drawDrift,dust,drawDust,mkStars,stars,mkRain,rain,tear}=L;
-const T0=11.9,K=layer(),B=layer(),O=layer(),S=layer(W/2,H/2);
+const T0=12,K=layer(),B=layer(),O=layer(),S=layer(W/2,H/2);
 const cam=(g,x,y,z,d=1)=>{g.setTransform(1,0,0,1,0,0);g.translate(W/2,H/2);const k=Math.pow(z,d);g.scale(k,k);g.translate(-W/2-(x-W/2)*d,-H/2-(y-H/2)*d)};
 // ---------- kafe ----------
 const R=rng(202),city=Array.from({length:46},(_,i)=>({x:-100+i*48+R()*20,w:34+R()*50,h:80+R()*210,l:Array.from({length:8},()=>[R(),R(),R(),R()*TAU])}));
@@ -11,7 +11,7 @@ const friends=[{x:330,c:[126,120,222],ph:0},{x:610,c:[236,140,150],ph:1.3},{x:13
 function cityWin(g,x,y,w,h,t,dim=1){g.save();g.beginPath();g.roundRect(x,y,w,h,16);g.clip();rect(g,x,y,w,h,grad(g,0,y,0,y+h,[0,'#0d1440'],[1,'#37306f']));for(const b of city){const bx=x+((b.x*1.0)%(w+200));rect(g,bx,y+h-b.h*h/330,b.w,b.h,'#19225a');for(const l of b.l)if(l[2]<.75){g.fillStyle=rgb(l[2]<.35?CREAM:l[2]<.5?ROSE:ICE,(.45+.3*Math.sin(t*.8*l[2]+l[3]))*dim);g.fillRect(bx+6+l[0]*(b.w-18),y+h-b.h*h/330+10+l[1]*(b.h-20),6,9)}}
   g.translate(x,y);g.beginPath();g.rect(0,0,w,h);g.clip();rain(g,kr,t,0,1);rain(g,kr,t,1,.8);g.restore()}
 function cafe(g,t){ // t lokal
-  const cx=lerp(880,1010,sine(t/7.4)),z=lerp(1.04,1.17,sine(t/7.4)),cy=560;g.setTransform(1,0,0,1,0,0);rect(g,0,0,W,H,'#3a1f4c');
+  const cx=lerp(880,1010,sine(t/5.2)),z=lerp(1.04,1.17,sine(t/5.2)),cy=560;g.setTransform(1,0,0,1,0,0);rect(g,0,0,W,H,'#3a1f4c');
   cam(g,cx,cy,z,.8);rect(g,-300,-200,W+600,H+400,grad(g,0,0,0,900,[0,'#43245c'],[.6,'#6d3a68'],[1,'#8a4a66']));
   for(let i=0;i<30;i++)rect(g,-300+i*86,-200,2,900,'rgba(255,210,190,.05)');
   for(const x of [140,1180]){rect(g,x-16,112,632,372,'#a4607c',22);cityWin(g,x,128,600,340,t);rect(g,x+294,128,12,340,'#a4607c');rect(g,x-30,468,660,24,'#c07f8e',8)}
@@ -24,8 +24,8 @@ function cafe(g,t){ // t lokal
   const lau=(ph)=>Math.abs(Math.sin(t*5.2+ph))*9;
   for(const f of friends){const l=lau(f.ph),d=f.x<960?1:-1,wv=Math.sin(t*4+f.ph);hero(g,{x:f.x,y:985-l,s:1.06,t:t+f.ph,tint:f.c,hasHeart:false,eyes:'tawa',mouth:'tawa',face:[d*13,2],glowA:0,pose:{head:[d*8+4*wv,-552],tilt:d*.08+.05*wv,HL:d>0?[-46,-272]:[-128,-500-16*wv],HR:d>0?[128,-500-16*wv]:[46,-272],eL:d>0?1:-1,eR:d>0?1:-1}})}
   // karakter utama: tertawa, lalu "aku baik-baik aja" sambil melambai
-  const w=bump(t,3.1,3.6,6.2,6.9),l=lau(.6)*(1-w*.6);const wave=Math.sin(t*9)*26;
-  hero(g,{x:960,y:985-l,s:1.07,t,lit:lerp(.9,.55,ease((t-3.2)/3)),eyes:'tawa',mouth:w>.5?'senyum':'tawa',pose:mixPose({head:[6*Math.sin(t*2.6),-552],tilt:.06*Math.sin(t*2.6),HL:[-40,-345],HR:[40,-345],eL:1,eR:-1},{head:[-4,-552],tilt:-.07,HL:[-50,-268],HR:[128+wave,-575],eR:1},w)});
+  const w=bump(t,1.2,1.75,3.7,4.3),l=lau(.6)*(1-w*.6);const wave=Math.sin(t*9)*26;
+  hero(g,{x:960,y:985-l,s:1.07,t,lit:lerp(.9,.55,ease((t-1.8)/2)),eyes:'tawa',mouth:w>.5?'senyum':'tawa',pose:mixPose({head:[6*Math.sin(t*2.6),-552],tilt:.06*Math.sin(t*2.6),HL:[-40,-345],HR:[40,-345],eL:1,eR:-1},{head:[-4,-552],tilt:-.07,HL:[-50,-268],HR:[128+wave,-575],eR:1},w)});
   // meja
   g.fillStyle='rgba(30,12,44,.35)';g.fillRect(-300,806,W+600,30);rect(g,-300,822,W+600,600,grad(g,0,822,0,1150,[0,'#b0647a'],[.06,'#8a4668'],[1,'#3f2250']));rect(g,-300,818,W+600,16,'#d98c94');
   for(const [x,c,k] of [[430,'#ffd9c7',0],[720,'#e7d7ff',1],[1180,'#ffd0de',2],[1500,'#d4e4ff',3]]){rect(g,x-30,762,60,64,c,12);g.strokeStyle=c;g.lineWidth=9;g.beginPath();g.arc(x+34,790,15,-1.3,1.3);g.stroke();for(let i=0;i<3;i++){const u=(t*.42+i/3+k*.2)%1;g.strokeStyle=`rgba(255,240,235,${.34*Math.sin(u*Math.PI)})`;g.lineWidth=6;g.lineCap='round';g.beginPath();for(let j=0;j<8;j++){const y=752-u*90-j*7;g.lineTo(x+Math.sin(j*.7+t*2+i*2)*9,y)}g.stroke()}}
@@ -42,8 +42,8 @@ const drop=Array.from({length:60},()=>({x:RC(),y:RC(),v:lerp(.02,.16,RC()),r:ler
 function crumple(g,p,dim=0){g.save();g.translate(p.x,p.y);g.rotate(p.r);const n=9,q=[];for(let i=0;i<n;i++){const a=i/n*TAU,r=p.s*(.75+((i*p.sd*7)%10)/28);q.push([Math.cos(a)*r,Math.sin(a)*r*.82])}path(g,q,'#8f8fca');for(let i=0;i<n;i+=2)path(g,[q[i],q[(i+1)%n],[p.s*.12*((i%3)-1),0]],i%4?'#aeaee0':'#7377b8');g.restore()}
 const BX=1290,FY=868; // karakter di pojok
 function kamar(g,t){ // t lokal adegan; kamar dibuka sekitar 7
-  const u=sine((t-6.6)/11.2),z=lerp(1.02,1.4,u),cx=lerp(930,1225,u),cy=lerp(548,645,u);g.setTransform(1,0,0,1,0,0);rect(g,0,0,W,H,'#0a0f30');
-  const fl=1-.3*ease((Math.sin(t*9)*Math.sin(t*2.3+1)-.35)/.4)-.05*Math.sin(t*5), hush=ease((t-14.1)/1.2);
+  const u=sine((t-4.2)/9.8),z=lerp(1.02,1.4,u),cx=lerp(930,1225,u),cy=lerp(548,645,u);g.setTransform(1,0,0,1,0,0);rect(g,0,0,W,H,'#0a0f30');
+  const fl=1-.3*ease((Math.sin(t*9)*Math.sin(t*2.3+1)-.35)/.4)-.05*Math.sin(t*5), hush=ease((t-11)/1.2);
   cam(g,cx,cy,z,1);
   // dinding belakang dan samping
   rect(g,-300,-300,1860,1136,grad(g,0,-100,0,836,[0,'#0f1643'],[1,'#222a6c']));path(g,[[1560,-300],[2400,-900],[2400,1500],[1560,836]],grad(g,1560,0,2200,0,[0,'#151b4e'],[1,'#0b1036']));path(g,[[-300,836],[1560,836],[2500,1580],[-300,1500]],grad(g,0,836,0,1150,[0,'#2a2c70'],[1,'#12163f']));
@@ -66,24 +66,24 @@ function kamar(g,t){ // t lokal adegan; kamar dibuka sekitar 7
   rect(g,-260,640,520,210,'#3a3d8a',26);rect(g,-260,690,610,150,'#555ab0',34);rect(g,-260,672,200,74,'#a9b0ea',30);g.fillStyle='#6b6cc4';g.beginPath();g.moveTo(-200,716);g.bezierCurveTo(-20,650+4*Math.sin(t),150,700,352,724);g.lineTo(352,842);g.lineTo(-200,842);g.fill();
   rect(g,930,704,130,14,'#6a6ec0',5);rect(g,944,718,12,112,'#454a98');rect(g,1034,718,12,112,'#454a98');glow(g,996,620,330,[255,190,150],.5*fl);rect(g,991,632,10,72,'#8a86d0');path(g,[[958,640],[1034,640],[1018,578],[974,578]],fl>.5?'#ffd2ae':'#86739a');
   // pintu dengan garis cahaya dan bayangan lewat
-  const sh=bump(t,15.5,16.2,17.1,17.8),sx=lerp(1700,1860,(t-15.6)/2.2);path(g,[[1660,232],[1880,60],[1880,1092],[1660,916]],'#2b3074');path(g,[[1684,262],[1856,128],[1856,1046],[1684,908]],'#353b86');g.fillStyle='#c9b8ff';g.beginPath();g.arc(1702,600,9,0,TAU);g.fill();
-  const dl=.35+.65*ease((t-15)/.9);g.save();g.globalCompositeOperation='lighter';path(g,[[1662,912],[1880,1086],[1880,1102],[1662,922]],rgb([255,214,160],dl));path(g,[[1662,922],[1880,1102],[1560,1180],[1380,960]],grad(g,1700,960,1440,1080,[0,rgb([255,190,140],.28*dl)],[1,'rgba(255,190,140,0)']));g.restore();if(sh>0)path(g,[[sx,912+(sx-1662)*.8],[sx+46,912+(sx-1616)*.8],[sx-70,1130],[sx-150,1080]],`rgba(8,10,40,${.85*sh})`);glow(g,1770,1010,220,[255,190,140],.25*dl);
+  const sh=bump(t,12.4,12.9,13.5,14.1),sx=lerp(1700,1860,(t-12.45)/1.7);path(g,[[1660,232],[1880,60],[1880,1092],[1660,916]],'#2b3074');path(g,[[1684,262],[1856,128],[1856,1046],[1684,908]],'#353b86');g.fillStyle='#c9b8ff';g.beginPath();g.arc(1702,600,9,0,TAU);g.fill();
+  const dl=.35+.65*ease((t-12.2)/.8);g.save();g.globalCompositeOperation='lighter';path(g,[[1662,912],[1880,1086],[1880,1102],[1662,922]],rgb([255,214,160],dl));path(g,[[1662,922],[1880,1102],[1560,1180],[1380,960]],grad(g,1700,960,1440,1080,[0,rgb([255,190,140],.28*dl)],[1,'rgba(255,190,140,0)']));g.restore();if(sh>0)path(g,[[sx,912+(sx-1662)*.8],[sx+46,912+(sx-1616)*.8],[sx-70,1130],[sx-150,1080]],`rgba(8,10,40,${.85*sh})`);glow(g,1770,1010,220,[255,190,140],.25*dl);
   for(const p of wad)crumple(g,p);g.save();g.globalCompositeOperation='multiply';rect(g,-400,-400,2700,2100,rgb(mix([196,200,236],[128,132,190],hush)));g.restore();glow(g,996,620,200,[255,190,150],.35*fl);glow(g,1770,1010,200,[255,200,150],.4*dl);
   // karakter memeluk lutut
   const sob=Math.max(0,Math.sin(t*2.1))*Math.max(0,Math.sin(t*6.3))*lerp(3,7,hush),lit=lerp(.55,.14+.07*Math.sin(t*8),hush);g.fillStyle='rgba(5,7,30,.55)';g.beginPath();g.ellipse(BX+40,FY+2,190,24,0,0,TAU);g.fill();g.fillStyle='rgba(6,8,34,.34)';g.beginPath();g.ellipse(BX+110,FY-190,130,200,.1,0,TAU);g.fill();
   glow(g,BX+30,FY-150,400,[130,140,245],.34);
-  hero(g,{x:BX,y:FY,s:1.42,t,side:1,toe:1,lit,eyes:hush>.5?'rapat':'tutup',mouth:'sedih',brow:1,tear:ease((t-13.4)/1.3)*.95,face:[lerp(6,12,hush),lerp(6,15,hush)],glowA:1,heartAt:[-12,-128-sob*.4],
+  hero(g,{x:BX,y:FY,s:1.42,t,side:1,toe:1,lit,eyes:hush>.5?'rapat':'tutup',mouth:'sedih',brow:1,tear:ease((t-10.6)/1.2)*.95,face:[lerp(6,12,hush),lerp(6,15,hush)],glowA:1,heartAt:[-12,-128-sob*.4],
     pose:{hip:[-46,-18],chest:[2,-184-sob],bend:26,head:[lerp(24,42,hush),lerp(-268,-254,hush)-sob],tilt:lerp(.1,.3,hush),FL:[74,-6],FR:[92,-6],kL:-1,kR:-1,HL:[76,-88],HR:[84,-70],eL:-1,eR:-1}});
   // air mata jatuh menjadi cahaya di lantai
-  if(t>13.5)for(let i=0;i<3;i++){const u=((t-13.5)*.5+i/3)%1,x=BX+92+i*10;if(u<.55){const y=FY-300+u/.55*292;glow(g,x,y,26,ICE,.8);g.fillStyle='#d6e6ff';g.beginPath();g.ellipse(x,y,4,7,0,0,TAU);g.fill()}else{const q=(u-.55)/.45;g.strokeStyle=rgb(ICE,.7*(1-q));g.lineWidth=2.5;g.beginPath();g.ellipse(x,FY+4,8+64*q,2+12*q,0,0,TAU);g.stroke()}}
+  if(t>10.7)for(let i=0;i<3;i++){const u=((t-10.7)*.5+i/3)%1,x=BX+92+i*10;if(u<.55){const y=FY-300+u/.55*292;glow(g,x,y,26,ICE,.8);g.fillStyle='#d6e6ff';g.beginPath();g.ellipse(x,y,4,7,0,0,TAU);g.fill()}else{const q=(u-.55)/.45;g.strokeStyle=rgb(ICE,.7*(1-q));g.lineWidth=2.5;g.beginPath();g.ellipse(x,FY+4,8+64*q,2+12*q,0,0,TAU);g.stroke()}}
   drawDust(g,mote,t,{c:[170,185,255],r:7,a:.95,box:[560,280,1000,680]});
   cam(g,cx,cy,z,1.25);g.save();g.translate(0,0);drawDrift(g,pg,t,{size:78,vy:24,vx:-10,a:.95,avoid:[BX-60,FY-220,400],glowA:.14});g.restore();
   g.setTransform(1,0,0,1,0,0);drawDust(g,far,t,{c:LILAC,r:20,a:.22,vy:-20});
   const p=[W/2+(BX+30-cx)*z,H/2+(FY-170-cy)*z];return p}
-module.exports={suara(){const k=[{t:6.1,d:.9,j:'gerak',k:.7},{t:6.95,d:.68,j:'robek',k:1},{t:7.5,d:1.1,j:'gerak',k:.9},{t:7.7,j:'kepak',x:.2,k:.8},{t:7.8,j:'kepak',x:.8,k:.8},{t:.3,d:5,j:'gerak',k:.3},{t:9,d:8,j:'gerak',k:.3}];
-  for(let i=8;i<18;i++)k.push({t:i,j:'detik',x:.5,k:1-.35*ease((i-9)/7)});                         // jarum detik melompat tiap detik bulat
-  for(let n=0;n<40;n++)for(let i=0;i<3;i++){const t=13.5+(n+.55-i/3)*2;if(t>13.7&&t<18)k.push({t,j:'tetes',x:.68,k:.8})} // air mata menyentuh lantai
-  for(let i=0;i<7;i++){const t=(Math.PI/2+i*TAU)/2.6;if(t>13&&t<18)k.push({t,j:'detak',k:.7})}
-  for(let i=0;i<4;i++)k.push({t:15.6+i*.56,j:'langkahjauh',x:.86+i*.03,k:.8});k.push({t:15.05,d:.9,j:'pintu',x:.9,k:.6});return k},frame(t){const T=t+T0,ins=ease((t-6.1)/.75),u=(t-6.95)/1.75;let p=[W/2,H/2];const g=wipe(O);
+module.exports={suara(){const k=[{t:3.7,d:.9,j:'gerak',k:.7},{t:4.5,d:.68,j:'robek',k:1},{t:5.05,d:1.1,j:'gerak',k:.9},{t:5.25,j:'kepak',x:.2,k:.8},{t:5.35,j:'kepak',x:.8,k:.8},{t:.2,d:3.4,j:'gerak',k:.3},{t:6.4,d:7,j:'gerak',k:.3}];
+  for(let i=6;i<14;i++)k.push({t:i,j:'detik',x:.5,k:1-.3*ease((i-7)/6)});                         // jarum detik melompat tiap detik bulat
+  for(let n=0;n<40;n++)for(let i=0;i<3;i++){const t=10.7+(n+.55-i/3)*2;if(t>10.9&&t<14)k.push({t,j:'tetes',x:.68,k:.8})} // air mata menyentuh lantai
+  for(let i=0;i<7;i++){const t=(Math.PI/2+i*TAU)/2.6;if(t>10&&t<14)k.push({t,j:'detak',k:.7})}
+  for(let i=0;i<4;i++)k.push({t:12.5+i*.42,j:'langkahjauh',x:.86+i*.03,k:.8});k.push({t:12.2,d:.9,j:'pintu',x:.9,k:.6});return k},frame(t){const T=t+T0,ins=ease((t-3.7)/.75),u=(t-4.5)/1.75;let p=[W/2,H/2];const g=wipe(O);
   if(ins>0)p=kamar(g,t);if(u<1){const k=wipe(K);cafe(k,t);tear(g,K.c,cl(u),ins)}
   const dk=ease((u-.2)/.8);return{L:O,post:{bloom:lerp(.2,.24,dk),vig:lerp(.3,.62,dk),center:[lerp(W/2,p[0],.6*dk),lerp(H/2,p[1],.5*dk)]}}}};

@@ -4,7 +4,7 @@
 # python suara.py <adegan terakhir>   -> ../kerja/latar.wav (lapisan suara) dan ../kerja/campuran.wav (Audio Final + lapisan)
 import numpy as np,subprocess,json,re,sys,os
 os.chdir(os.path.dirname(os.path.abspath(__file__)));os.makedirs('../kerja',exist_ok=True)
-sr=48000;LAST=int(sys.argv[1]);TARGET=-31.0;J=json.load(open('adegan.json',encoding='utf8'))[:LAST];EV={k['no']:k for k in json.load(open('kejadian.json'))}
+sr=48000;LAST=int(sys.argv[1]);TARGET=-30.3;J=json.load(open('adegan.json',encoding='utf8'))[:LAST];EV={k['no']:k for k in json.load(open('kejadian.json'))}
 END=J[-1]['selesai'];N=int(round(END*sr));rg=np.random.default_rng(2026);TAU=2*np.pi;db=lambda x:10**(x/20)
 def lufs(x):
     e=subprocess.run(['ffmpeg','-hide_banner','-f','f32le','-ac','2','-ar',str(sr),'-i','-','-af','ebur128=peak=true','-f','null','-'],input=x.astype('<f4').tobytes(),capture_output=True).stderr.decode(errors='ignore')
@@ -74,16 +74,16 @@ I=lambda t,a,b:np.interp(t,a,b)[:,None]
 # tiap adegan: fungsi(n, t lokal) -> latar stereo. WAJIB ada untuk setiap adegan yang dirender.
 LATAR={
 1:lambda n,t:.8*ulang('hujan',n)+1.0*ulang('kota',n)*I(t,[0,5,9,12],[1,.9,.6,.5])+.45*warna(ulang('kafe',n),200,2600)*I(t,[0,3,7,12],[1,1,.5,.4])+.22*ulang('angin',n),
-2:lambda n,t:1.0*ulang('kafe',n)*I(t,[0,6.1,6.9,7.6,8.6],[1,1,.6,.25,0])+(.9*warna(ulang('hujanjendela',n),90,2600)+.3*warna(ulang('angin',n),90,600)+.06*dengung(n))*I(t,[0,6.1,7.6,8.6,18],[.12,.12,.6,1,1]),
-3:lambda n,t:.9*ulang('angin',n)*I(t,[0,7,9,18],[1,1,.65,.65])+.4*ulang('hujan',n)+.25*warna(ulang('kota',n),50,900)+.38*ulang('jangkrik',n)*I(t,[0,4,8,18],[.2,.3,1,1])+.04*dengung(n)*I(t,[0,5,7.5,18],[0,0,1,1]),
+2:lambda n,t:1.0*ulang('kafe',n)*I(t,[0,3.7,4.5,5.2,6.2],[1,1,.6,.25,0])+(.9*warna(ulang('hujanjendela',n),90,2600)+.3*warna(ulang('angin',n),90,600)+.06*dengung(n))*I(t,[0,3.7,5.2,6.2,14],[.12,.12,.6,1,1]),
+3:lambda n,t:.9*ulang('angin',n)*I(t,[0,4.5,6,14],[1,1,.65,.65])+.4*ulang('hujan',n)+.25*warna(ulang('kota',n),50,900)+.38*ulang('jangkrik',n)*I(t,[0,3,5.5,14],[.2,.3,1,1])+.04*dengung(n)*I(t,[0,3,5,14],[0,0,1,1]),
 }
 # keras tiap jenis efek (dB puncak, sebelum penyetelan akhir) dan pembuatnya
 def buat(e,no):                                                                  # -> suara, keras (dB puncak), letak puncak yang jatuh tepat di waktu kejadian
-    j=e['j'];k=e.get('k',1);x=e.get('x',.5);d=e.get('d',1);nt=NT.get((no,round(e['t'],1)),['B','D','F#','A']);kd=20*np.log10(k+.03);v=rg.uniform(.88,1.14)
+    j=e['j'];k=e.get('k',1);x=e.get('x',.5);d=e.get('d',1);nt=NT.get((no,round(e['t'],1)),['D','E','A','B']);kd=20*np.log10(k+.03);v=rg.uniform(.88,1.14)
     if j=='kertas':y,c=pas(*bahan('lembar'),cepat=v*lerp(1.2,.85,k));return geser(warna(y,150,lerp(5000,10000,k)),x),-21+1.1*kd,c
     if j=='kepak':y,c=pas(*bahan('kertas'),cepat=1.1);return geser(y,x),-17,c
     if j=='balik':y,c=pas(*bahan('balik'),cepat=v);return geser(y,x),-17+kd,c
-    if j=='buka':y,c=pas(*bahan('balik',2),cepat=1.1);return geser(y,x),-13,int(c*.5)
+    if j=='buka':y,c=pas(*bahan('balik',2),cepat=1.1);return geser(y,x),-7,int(c*.5)
     if j=='robek':
         y,c=pas(*bahan('robek',0),cepat=1.3);z,_=pas(*bahan('robek',2),cepat=1.0);q=np.zeros((int(1.5*sr),2));q[:len(y)]+=y;i=int(.22*sr);q[i:i+len(z)]+=.8*z;return room(q,.5,.12),-13,int(.02*sr)
     if j=='gerak':return desir(d,150,900 if d>2 else 1500),(-27 if d>2 else -17)+kd,0
@@ -109,7 +109,7 @@ def buat(e,no):                                                                 
         o[:len(q)]+=.25*q[:2*sr];return room(geser(o,x),.6,.12),-10,c
     if j=='bangku':y,_=bahan('derit',0);y=fade(y[int(1.35*sr):int(1.95*sr)],.05,.15);return room(warna(geser(y,x),120,2600),.4,.15),-22,int(.3*sr)
     raise SystemExit(f'Adegan {no}: jenis efek "{j}" belum dibuat')
-NT={(1,9.4):['D','B','F#'],(3,42.9):['A','C#','F#'],(3,45.5):['A','F#','C#'],(3,45.4):['A','F#','C#']}
+NT={(1,7.8):['D','F#','A'],(3,34.9):['D','A','F#'],(3,37.2):['F#','A','D'],(3,37.3):['F#','A','D']}     # nada dari musik baru di saat itu
 TUNDA={'kilat':.75}                                                              # guntur datang setelah kilat karena jauh
 # ---------- rakit ----------
 X=int(.45*sr);bed=np.zeros((N+8*sr,2));eff=np.zeros((N+8*sr,2));rep=[]
@@ -117,7 +117,7 @@ for a in J:
     no=a['no']
     if no not in LATAR or no not in EV: raise SystemExit(f'Adegan {no} BELUM PUNYA SUARA: tambahkan LATAR[{no}] dan suara() di adegan/{no:02d}.js')
     s0,s1=int(round(a['mulai']*sr)),int(round(a['selesai']*sr));l=X if no>1 else 0;r=X if a is not J[-1] else 0;n=s1-s0+l+r;t=(np.arange(n)-l)/sr
-    y=LATAR[no](n,t);m,_=lufs(y);y*=db(-35-m);c=np.sin(np.linspace(0,np.pi/2,2*X))[:,None]      # tiap latar disetel sama keras
+    y=LATAR[no](n,t);m,_=lufs(y);y*=db(-31.5-m);c=np.sin(np.linspace(0,np.pi/2,2*X))[:,None]      # tiap latar disetel sama keras
     if l:y[:2*X]*=c
     if r:y[-2*X:]*=c[::-1]
     bed[s0-l:s1+r]+=y
@@ -159,4 +159,4 @@ bc=(duk>.95);rs=lambda x:10*np.log10((x[bc[:len(x)]]**2).mean());print(f'saat na
 def simpan(p,x,f=None): subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ac','2','-ar',str(sr),'-i','-',*(['-af',f] if f else []),'-c:a','pcm_s24le','-ar',str(sr),p],input=x.astype('<f4').tobytes(),check=True)
 simpan('../kerja/latar.wav',L)
 # puncak: hanya bila campuran melewati -1,2 dBTP, pembatas halus menahan puncaknya saja (level lain tetap)
-lim=pm>-1.2;simpan('../kerja/campuran.wav',M,'aresample=192000,alimiter=limit=0.85:level=0:attack=4:release=60,aresample=48000' if lim else None);print('pembatas puncak dipakai:',lim)
+lim=pm>-1.2;simpan('../kerja/campuran.wav',M,'aresample=192000,alimiter=limit=0.85:level=0:attack=4:release=60:latency=1,aresample=48000' if lim else None);print('pembatas puncak dipakai:',lim)
