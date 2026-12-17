@@ -186,32 +186,31 @@ function ring(g,C,t){for(const d of [0,.28]){const u=(t-BT-d)/1.7;if(u<=0||u>=1)
   g.save();g.globalCompositeOperation='lighter';g.lineJoin='round';for(const [w,a] of [[90,.1],[36,.2],[9,.75]]){g.strokeStyle=rgb(d?ROSE:[214,206,255],a*(1-u)*(d?.7:1));g.lineWidth=w*(1-u*.5);g.beginPath();q.forEach((p,i)=>g[i?'lineTo':'moveTo'](p.x,p.y));g.stroke()}g.restore()}}
 
 // ---------- frame ----------
-const mk=()=>createCanvas(W,H),A=mk(),B=mk(),S=mk(),O=mk(),hf=createCanvas(W/2,H/2);const [a,b,sg,o,hg]=[A,B,S,O,hf].map(c=>c.getContext('2d'));
+const mk=()=>createCanvas(W,H),A=mk(),B=mk(),S=mk(),O=mk(),hf=createCanvas(W,H);const [a,b,sg,o,hg]=[A,B,S,O,hf].map(c=>c.getContext('2d'));
 const Ob={c:O,g:o,w:W,h:H};
 const clear=g=>{g.globalCompositeOperation='source-over';g.globalAlpha=1;g.filter='none';g.clearRect(0,0,W,H)};
-function blurTo(dst,src,r){if(r<.4){dst.drawImage(src,0,0);return}hg.globalCompositeOperation='copy';hg.filter=`blur(${r/2}px)`;hg.drawImage(src,0,0,W/2,H/2);hg.filter='none';dst.drawImage(hf,0,0,W,H)}
+function blurTo(dst,src,r){if(r<.4){dst.drawImage(src,0,0);return}hg.globalCompositeOperation='copy';hg.filter=`blur(${r}px)`;hg.drawImage(src,0,0);hg.filter='none';dst.drawImage(hf,0,0)}
 function crowdBlur(C,t,sel,shut,n){clear(b);for(let i=0;i<n;i++){clear(sg);crowd(sg,C,t+((i+.5)/n-.5)*shut/FPS,sel);b.globalCompositeOperation='lighter';b.globalAlpha=1/n;b.drawImage(S,0,0)}b.globalAlpha=1}
 function frame(t){
   const C=cam(t),f=ease((t-2.8)/4.3),lift=ease((t-3.2)/2.4),shut=lerp(.5,1.7,ease((t-2.7)/1.2)),n=t<4?2:5;
   clear(a);city(a,C,t);neon(a,C,t);const fl=flash(t);if(fl>.01){a.globalCompositeOperation='lighter';a.fillStyle=`rgba(120,140,235,${.34*fl})`;a.fillRect(0,0,W,H);a.globalCompositeOperation='source-over'}
   for(const c of cars)if(c.dir<0)car(a,C,c,t);for(const [x,z] of lamps)if(z>10)lamp(a,C,x,z);
-  crowdBlur(C,t,z=>z>6.3,shut,Math.min(n,6));a.drawImage(B,0,0);
+  crowd(a,C,t,z=>z>6.3);
   for(const c of cars)if(c.dir>0)car(a,C,c,t);for(const [x,z] of lamps)if(z>3&&z<10)lamp(a,C,x,z);
   ripples(a,C,t);ring(a,C,t);drops(a,t,0,1);
   const base=pr(C,0,0,0);
   glow(a,base.x,base.y,base.s*2.2,[196,206,255],.4,base.s*2.2*Math.max(.14,C.s));glow(a,base.x,base.y,base.s*1.1,ROSE,.3,base.s*1.1*Math.max(.14,C.s));
-  crowdBlur(C,t,z=>z>0&&z<=6.3,shut,n);a.drawImage(B,0,0);
-  clear(o);o.fillStyle='#070c24';o.fillRect(0,0,W,H);o.drawImage(A,-20,-12,W+40,H+24);blurTo(o,A,f*9);
+  clear(o);o.fillStyle='#070c24';o.fillRect(0,0,W,H);blurTo(o,A,f*4.5); // hanya kota dan kerumunan jauh yang sedikit kabur
   // dim the world, keep the character's surroundings
-  o.fillStyle=`rgba(7,11,34,${.56*f})`;o.fillRect(0,0,W,H);
+  o.fillStyle=`rgba(7,11,34,${.5*f})`;o.fillRect(0,0,W,H);clear(b);crowd(b,C,t,z=>z>0&&z<=6.3);if(f>0){b.globalCompositeOperation='source-atop';b.fillStyle=`rgba(7,11,34,${.46*f})`;b.fillRect(0,0,W,H);b.globalCompositeOperation='source-over'}o.drawImage(B,0,0);
   const mid=pr(C,0,1.3,0);glow(o,mid.x,mid.y,base.s*lerp(1.5,1.15,f),[150,166,245],.24);glow(o,mid.x,mid.y,base.s*lerp(.85,.95,f),ROSE,.2+.08*lift);
   drops(o,t,1,1-.45*f);
   const BU=ease((t-BT)/.25)*(1-ease((t-BT-.5)/1.6));if(BU>0){const m=pr(C,0,1.35,0);lightRays(o,m.x,m.y,1150,22,t,[190,150,245],.42*BU);glow(o,m.x,m.y,700,[150,90,200],.5*BU)}
   const L=pages.concat(bq).map(q=>[q,q.burst?bpos(q,t):pagePos(q,t)]).filter(q=>q[1]).sort((p,q)=>q[1].z-p[1].z);
   for(const [q,v] of L)if(v.z>=0)page(o,C,q,t,v,C.k);
   hero(o,C,t,lift);
-  crowdBlur(C,t,z=>z<=0,shut,n);
-  if(f>0){b.globalCompositeOperation='source-atop';b.fillStyle=`rgba(7,11,34,${.6*f})`;b.fillRect(0,0,W,H)}blurTo(o,B,f*16);
+  clear(b);crowd(b,C,t,z=>z<=0);
+  if(f>0){b.globalCompositeOperation='source-atop';b.fillStyle=`rgba(7,11,34,${.6*f})`;b.fillRect(0,0,W,H)}o.drawImage(B,0,0);
   for(const [q,v] of L)if(v.z<0)page(o,C,q,t,v,C.k);
   for(const [x,z] of lamps)if(z<0)lamp(o,C,x,z);
   drops(o,t,2,1-.5*f);

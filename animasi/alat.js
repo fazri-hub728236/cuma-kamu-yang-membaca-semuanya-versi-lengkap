@@ -1,6 +1,8 @@
 // Alat bersama untuk Adegan 4 dan seterusnya: kamera, pose, ruangan, retakan, air, pohon, kota.
 const L=require('./lib.js'),{W,H,TAU,rng,cl,lerp,ease,out,sine,bump,mix,rgb,ROSE,ICE,CREAM,LILAC,GOLD,NIGHT,layer,wipe,glow,grad,rect,path,mixPose,hero,page,mkStars,stars,mkRain,rain,pageTurn,heart}=L;
 const cam=(g,x,y,z,d=1,r=0)=>{g.setTransform(1,0,0,1,0,0);g.translate(W/2,H/2);if(r)g.rotate(r);const k=Math.pow(z,d);g.scale(k,k);g.translate(-W/2-(x-W/2)*d,-H/2-(y-H/2)*d)};
+// 0 di dalam elips (x0,y0,rx,ry), naik halus ke 1 di luarnya: benda memudar, bukan hilang mendadak, saat melewati wajah
+const jauhi=(x,y,x0,y0,rx,ry)=>ease((Math.hypot((x-x0)/rx,(y-y0)/ry)-1)/.5);
 const datar=g=>g.setTransform(1,0,0,1,0,0);
 const shake=(t,a)=>[a*(Math.sin(t*41)+.6*Math.sin(t*67+1)),a*(Math.cos(t*37)+.6*Math.sin(t*59))];
 // pose
@@ -38,4 +40,4 @@ function cincin(g,x,y,u,R,c,a=.6,sy=1){if(u<=0||u>=1)return;g.strokeStyle=rgb(c,
 // buku terbuka besar dilihat dari depan atas
 function bukuBesar(g,x,y,s,t,o={}){const {a=1,lit=1,hot=0}=o;g.save();g.globalAlpha*=a;g.translate(x,y);g.scale(s,s);glow(g,0,-30,620,hot?GOLD:[190,170,255],.4*lit);for(const d of [-1,1]){g.save();g.scale(d,1);path(g,[[0,26],[520,-30],[540,-6],[0,64]],'#7c3f78');for(let i=3;i>=0;i--){g.fillStyle=grad(g,0,0,520,0,[0,'#b9a6d8'],[.18,hot?'#fff0cf':'#f7f0fb'],[1,i?'#d9cbea':hot?'#ffe3b4':'#efe4f6']);g.beginPath();g.moveTo(0,20-i*-5);g.quadraticCurveTo(220,-96+i*6,510,-44+i*6);g.lineTo(512,-28+i*6);g.quadraticCurveTo(220,-70+i*6,0,34+i*5);g.fill()}g.strokeStyle='rgba(138,126,190,.4)';g.lineWidth=2.4;for(let i=0;i<5;i++){g.beginPath();const k=i/5;g.moveTo(60,-18-i*3+k*20);g.quadraticCurveTo(230,-74+i*9,470,-48+i*5);g.stroke()}g.restore()}g.restore()}
 const tint={ayah:[128,122,214],ibu:[240,168,170],biru:[120,186,255],teman1:[236,140,150],teman2:[122,168,226],teman3:[232,172,118],teman4:[160,132,226],baru:[255,206,140],redup:[60,70,140]};
-module.exports={...L,cam,datar,shake,PELUK,duduk,jalan,bayang,masuk,mkRetak,retak,air,mkKota,kota,awan,mkPohon,pohon,mkJatuh,jatuh,jendela,mkCik,percik,cincin,bukuBesar,tint};
+module.exports={...L,jauhi,cam,datar,shake,PELUK,duduk,jalan,bayang,masuk,mkRetak,retak,air,mkKota,kota,awan,mkPohon,pohon,mkJatuh,jatuh,jendela,mkCik,percik,cincin,bukuBesar,tint};

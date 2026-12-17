@@ -16,7 +16,8 @@ function utama(g,o){const {x,y,s=1,t=0,flip=1,lit=1,eyes='tutup',mouth='kecil',f
     sit(g,t,{dx,dy,ht:Q.tilt-.3,ex:(face[0]-10)*.8,ey:(face[1]-8)*.6,mouth:{datar:0,senyum:.85,sedih:-.9,tawa:.95}[mouth]??null,sad:brow>.35,tears:o.tear||0,dim:1-lit,c,m:sk,h,atas:w>.2});if(lit>.05){g.scale(1/HK,1/HK);gl(g,-.02,-.435,.3,ROSE,.34*lit)}
     g.restore();if(o.front){g.save();g.translate(x,y);g.scale(s*flip,s);o.front(g,{...Q,head:[56+dx,-270+dy],chest:[8,-196]});g.restore()}return}
   g.save();g.translate(x,y);g.scale(k*flip,k);if(glowA>0)gl(g,lerp(P.neck[0],P.hip[0],.3),lerp(P.neck[1],P.hip[1],.3),.95,[176,190,255],.3*glowA*(.45+.55*lit));
-  me6(g,P,t,{mouth:M,laugh,sad:brow>.35?1:0,tears:o.tear||0,dim:1-lit,ey:.008+face[1]*HK+(eyes==='tawa'&&!laugh?.0:0),pal,noheart:!!pal});
+  if(o.belakang){P.ex=.6;P.lf=true} // dilihat dari belakang: wajah digeser keluar lewat opsi turn asli
+  me6(g,P,t,{turn:o.belakang,mouth:o.belakang?null:M,laugh:o.belakang?0:laugh,sad:brow>.35?1:0,tears:o.tear||0,dim:1-lit,ey:.008+face[1]*HK+(eyes==='tawa'&&!laugh?.0:0),pal,noheart:!!pal||!!o.belakang});
   if(o.front||o.armFront){g.save();g.scale(HK,HK);if(o.front)o.front(g,{...Q,head:[Q.head[0],Q.head[1]-br*PXM],chest:ch});g.restore();if(o.armFront){g.strokeStyle='#f6f7ff';g.lineWidth=14*HK;g.beginPath();g.moveTo(...P.neck);g.quadraticCurveTo((P.neck[0]+P.ra[0][0])/2+(P.ra[0][0]-P.neck[0])*.12,(P.neck[1]+P.ra[0][1])/2,...P.ra[0]);g.lineTo(...P.ra[1]);g.stroke();disc(g,'#fff',...P.ra[1],11*HK)}}
   g.restore()}
 // orang lain: fig() asli. x,y = kaki; s = skala yang sama dengan karakter utama; siapa = nama di FR atau nomor di FK

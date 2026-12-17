@@ -67,5 +67,5 @@ module.exports={suara(){const k=[{t:0,d:4.2,j:'gerak',k:.35},{t:4.9,j:'tumpuk',x
   g.restore();
   // depan: kunang-kunang, gerimis, halaman dekat yang lewat
   drawDust(g,ff,t,{c:[255,222,150],r:15,a:.75,camx:cx*.9,box:[0,380,W,700],tw:2.4});drawDust(g,sp,t,{c:LILAC,r:8,a:.7,camx:cx*.6});rain(g,rn,t,1,.7,.16);rain(g,rn,t,2,.35,.16);
-  const f=wipe(F);drawDrift(f,pd,t,{size:120,vx:-150,vy:60,camx:cx*1.3,sel:q=>q.z<=1.0,avoid:[wx(hx+20),wy(hy-330),430],glowA:.1});g.filter='blur(4px)';g.drawImage(F.c,0,0);g.filter='none';
+  const f=wipe(F);drawDrift(f,pd,t,{size:120,vx:-150,vy:60,camx:cx*1.3,sel:q=>q.z<=1.0,avoid:[wx(hx+20),wy(hy-330),430],glowA:.1});g.drawImage(F.c,0,0);
   const ct=[wx(hx),wy(hy-250)];return{L:O,post:{bloom:.22,vig:.45,center:[lerp(W/2,ct[0],.5),lerp(H/2,ct[1],.4)]},after:t>10.45?D=>{const u=ease((t-10.5)/1.15);if(u<=0)return;const c=wipe(F);c.drawImage(D.c,0,0);pageTurn(D.g,F.c,u,t-10.5,'Bab 1','Satu Halaman di/Tangan Setiap Orang')}:null}}};

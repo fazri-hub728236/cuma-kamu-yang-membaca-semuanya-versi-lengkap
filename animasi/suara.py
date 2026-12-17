@@ -69,6 +69,10 @@ def kepakburung(env,d):                                                         
     y=y[:n];return y/np.abs(y).max()
 # ---------- latar ----------
 lerp=lambda a,b,s:a+(b-a)*s
+def aurora(n):                                                                  # dengung cahaya langit, mengikuti nada D A E
+    t=T(n);y=np.zeros((n,2))
+    for f,p in((146.83,.2),(220.,.8),(329.63,.35),(440.,.65)): y+=pan(np.sin(TAU*f*t+2*np.sin(TAU*.21*t+f)),p)*slow(n,2.6,.1,1)
+    return y
 def dengung(n,f=100): t=T(n);return (np.sin(TAU*f*t)*.5+np.sin(TAU*2*f*t)+.4*np.sin(TAU*6*f*t+1)*.4)[:,None]*slow(n,.5,.6,1)*np.ones((1,2))
 I=lambda t,a,b:np.interp(t,a,b)[:,None]
 # tiap adegan: fungsi(n, t lokal) -> latar stereo. WAJIB ada untuk setiap adegan yang dirender.
@@ -87,6 +91,17 @@ LATAR={
 12:lambda n,t:(.55*warna(ulang('kota',n),50,1200)+.5*st(n,70,420,-.5)*(.6+.4*np.sin(TAU*2.2*t)[:,None])+.4*warna(ulang('hujanjendela',n),90,2400))*I(t,[0,6.6,7.6,14],[1,1,.12,.12])+(.8*ulang('hujan',n)+.8*ulang('angin',n)+.5*warna(ulang('kafe',n),150,900)*I(t,[0,9,10.5,11.9,12.2,14],[0,0,1,1,0,0]))*I(t,[0,6.6,7.6,14],[0,0,1,1]),
 13:lambda n,t:(.5*ulang('burung',n)*(.5+.5*np.cos(TAU*.46*t)[:,None])+.45*ulang('jangkrik',n)*(.5-.5*np.cos(TAU*.46*t)[:,None])+.9*warna(ulang('ombak',n),60,2600)*I(t,[0,4.4,6,9.4,10.4,18],[.05,.05,1,1,.05,0])+.3*st(n,60,260,-.6))*I(t,[0,10.9,11.8,18],[1,1,0,0])+(.8*ulang('hujan',n)+.75*ulang('kota',n)+.3*ulang('burung',n))*I(t,[0,10.9,11.8,18],[0,0,1,1]),
 14:lambda n,t:1.0*ulang('kafe',n)*I(t,[0,5.9,6.9,8.7,9.6,13],[1,1,.10,.08,.04,.04])+.4*gelas(n)*I(t,[0,5.9,6.6,13],[1,1,0,0])+.5*st(n,48,110,-.2)*(.35+.65*np.maximum(0,np.sin(TAU*1.6*t))[:,None]**3)*I(t,[0,5.9,6.9,13],[1,1,.1,.05])+.5*st(n,60,320,-.6)*slow(n,1.5,.6,1)*I(t,[0,5.9,7,13],[0,0,1,.8])+.45*ulang('angin',n)*I(t,[0,5.9,7,13],[0,0,1,1]),
+15:lambda n,t:.7*warna(ulang('angin',n),90,900)+.09*dengung(n)+.7*st(n,60,300,-.5)*slow(n,1.8,.6,1)+.3*warna(ulang('kafe',n),200,900)*I(t,[0,4.6,6.4,13],[1,.6,0,0]),
+16:lambda n,t:.75*warna(ulang('hujanjendela',n),120,3200)+.6*st(n,50,260,-.5)*slow(n,1.7,.6,1)+.07*dengung(n)+.55*warna(ulang('angin',n),300,2400)*I(t,[0,8.8,10.6,14],[.1,.1,1,1]),
+17:lambda n,t:.9*warna(ulang('angin',n),240,2600)*I(t,[0,5.2,7.2,8.6,13],[1,1,.45,.25,.2])+.5*ulang('api',n)*I(t,[0,4.3,6.9,13],[1,.7,.12,.05])+.6*st(n,50,220,-.5)*slow(n,1.6,.6,1)+.3*warna(ulang('hujanjendela',n),90,2200),
+18:lambda n,t:(.7*warna(ulang('kafe',n),250,3400)+.35*warna(ulang('kota',n),60,900))*I(t,[0,5.9,8.6,10,13],[1,1,.35,.06,.05])+.7*warna(ulang('hujanjendela',n),90,2600)*I(t,[0,6,9,13],[.25,.3,1,1])+.3*st(n,50,220,-.5),
+19:lambda n,t:(.75*ulang('kota',n)+.3*ulang('jangkrik',n))*I(t,[0,8.8,11.4,14],[1,1,.12,.1])+.6*ulang('angin',n)+.95*ulang('hujan',n)*I(t,[0,7.6,9.6,14],[0,0,1,1]),
+20:lambda n,t:.75*warna(ulang('kafe',n),200,2600)*I(t,[0,3,4.6,14],[1,1,.08,.05])+.45*ulang('sungai',n)+.6*ulang('angin',n)*I(t,[0,3,4.8,14],[.4,.5,1,1]),
+21:lambda n,t:.75*ulang('angin',n)+.3*ulang('jangkrik',n)*I(t,[0,11,16,19],[1,1,.4,.3])+.4*ulang('burung',n)*I(t,[0,11,16,19],[0,0,1,1])+.16*aurora(n),
+22:lambda n,t:(.85*ulang('hujan',n)+.2*st(n,50,220,-.5))*I(t,[0,5.1,6.2,16],[1,1,.05,.05])+(.75*ulang('jangkrik',n)+.3*warna(ulang('angin',n),90,700))*I(t,[0,5.1,6.2,9.4,10.5,16],[0,0,1,1,.05,.05])+(.85*ulang('burung',n)+.3*ulang('kota',n))*I(t,[0,9.4,10.5,16],[0,0,1,1])+.2*ulang('angin',n)*I(t,[0,13.8,15,16],[0,0,1,1]),
+23:lambda n,t:(1.0*ulang('hujan',n)+.8*ulang('angin',n)+.6*st(n,32,130,-.4)*slow(n,.9,.4,1))*I(t,[0,12.6,14.4,17],[1,1,.12,.08])+(.75*ulang('burung',n)+.6*ulang('angin',n))*I(t,[0,12.8,14.4,17],[0,0,1,1]),
+24:lambda n,t:.85*ulang('angin',n)+.5*st(n,60,300,-.5)*(.55+.45*np.maximum(0,np.cos(TAU*t))[:,None]**2)+.10*dengung(n,73.4)+.3*ulang('burung',n)*I(t,[0,12,15,19],[0,0,1,1]),
+25:lambda n,t:(.55*st(n,60,420,-.5)*slow(n,1.6,.6,1)+.08*dengung(n)+.35*warna(ulang('kafe',n),200,1400))*I(t,[0,9.4,9.8,18],[1,1,.2,.2])+.95*ulang('tepuk',n)*I(t,[0,9.55,10.4,13.8,15.3,16.6,18],[0,0,1,1,.35,.05,0])+.4*ulang('kafe',n)*I(t,[0,9.6,10.6,14,15.6,18],[0,0,1,1,.1,0]),
 }
 def gelas(n):                                                                    # denting gelas pelan di pesta
     y=np.zeros((n+sr,2))
@@ -120,6 +135,10 @@ def buat(e,no):                                                                 
     if j=='pintu':y,c=bahan('pintu',0);return room(warna(geser(y,x),100,2200),.6,.2,2500),-23,int(.2*sr)
     if j=='kotakmusik':
         y,c=bahan('kotakmusik',0);sk=sorted(NADA[q] for q in nt);f=sk[e.get('n',0)%len(sk)]*2**(3+(e.get('n',0)//len(sk))%2);return room(geser(pas(y,c,cepat=f/587.33)[0],x),1.4,.25),-22+kd,0
+    if j=='lonceng1':y,c=bahan('kotakmusik',0);return room(geser(pas(y,c,cepat=2.0)[0],x),.5,.15),-27+kd,0          # bunyi beker kecil
+    if j=='dentang':y,c=bahan('dentang',0);f=NADA[nt[0]]*2;return room(warna(y,70,3200),2.2,.3),-10,c
+    if j=='detikbesar':y,c=bahan('detikbesar',int(round(e['t'])));return room(geser(warna(y,90,3600),x),.9,.25),-15,c
+    if j=='tepuk':n=int(d*sr);y=ulang('tepuk',n)*np.interp(T(n),[0,.5,d-1.4,d],[0,1,1,0])[:,None];return y,-13,0
     if j=='redam':                                                              # dunia tertelan: desir turun ke nada rendah
         y=desir(d+.3,90,900,.35,.25)[::-1];z=st(len(y),40,130,-.4)*lobe(len(y),.6,.25)[:,None];return y/np.abs(y).max()*.6+z/np.abs(z).max(),-14+kd,0
     if j=='berhenti':y=desir(d,120,2600,.82,.22);return fade(y,.2*d,.03),-14,0   # waktu berhenti: desir naik lalu putus

@@ -21,7 +21,7 @@ const wipe=L=>{const g=L.g;g.setTransform(1,0,0,1,0,0);g.globalCompositeOperatio
 const spr=new Map();function glow(g,x,y,rx,c,a,ry=rx){if(a<=.003||rx<1)return;const k=c.map(v=>v|0).join();let s=spr.get(k);
   if(!s){s=createCanvas(256,256);const q=s.getContext('2d'),r=q.createRadialGradient(128,128,0,128,128,128);for(const [p,v] of [[0,1],[.12,.78],[.25,.5],[.4,.28],[.6,.11],[.8,.03],[1,0]])r.addColorStop(p,rgb(c,v));q.fillStyle=r;q.fillRect(0,0,256,256);spr.set(k,s)}
   const o=g.globalCompositeOperation,ga=g.globalAlpha;g.globalCompositeOperation='lighter';
-  for(let n=a;n>0;n-=1){g.globalAlpha=ga*Math.min(1,n);g.drawImage(s,x-rx,y-ry,2*rx,2*ry)}g.globalAlpha=ga;g.globalCompositeOperation=o}
+  a*=.82;for(let n=a;n>0;n-=1){g.globalAlpha=ga*Math.min(1,n);g.drawImage(s,x-rx,y-ry,2*rx,2*ry)}g.globalAlpha=ga;g.globalCompositeOperation=o}
 function grad(g,x0,y0,x1,y1,...st){const q=g.createLinearGradient(x0,y0,x1,y1);st.forEach(([p,c])=>q.addColorStop(p,c));return q}
 const rect=(g,x,y,w,h,f,r=0)=>{g.fillStyle=f;if(r){g.beginPath();g.roundRect(x,y,w,h,r);g.fill()}else g.fillRect(x,y,w,h)};
 const path=(g,p,f)=>{g.beginPath();p.forEach((q,i)=>g[i?'lineTo':'moveTo'](q[0],q[1]));g.closePath();g.fillStyle=f;g.fill()};
@@ -60,12 +60,11 @@ function lightRays(g,x,y,r,n,t,c,a){g.save();g.globalCompositeOperation='lighter
 function bird(g,x,y,s,ph,a,dir=1){CT.birds+=a;g.save();g.globalAlpha*=a;g.translate(x,y);g.scale(s*dir,s);const f=Math.sin(ph);g.fillStyle='#fff6fb';g.beginPath();g.moveTo(-3,0);g.quadraticCurveTo(-12,-14*f-5,-22,-18*f);g.quadraticCurveTo(-10,-4*f+2,0,4);g.quadraticCurveTo(10,-4*f+2,22,-18*f);g.quadraticCurveTo(12,-14*f-5,3,0);g.fill();g.fillStyle='#e8d6f2';g.beginPath();g.moveTo(-4,0);g.lineTo(13,1);g.lineTo(-3,6);g.lineTo(-12,4);g.fill();g.restore()}
 
 // ---------- sentuhan akhir: bloom, vinyet ----------
-const q1=layer(W/4,H/4),q2=layer(W/4,H/4);
+const q1=layer();   // semua dihitung di 1920x1080 penuh, tidak ada yang dibesarkan
 function post(L,{bloom=.5,vig=.55,center=[W/2,H/2]}={}){const g=L.g;g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.filter='none';
-  let a=wipe(q1);a.filter='brightness(.8) contrast(1.9)';a.drawImage(L.c,0,0,W/4,H/4);a=wipe(q2);a.filter='blur(9px)';a.drawImage(q1.c,0,0);a.filter='none';
-  g.globalCompositeOperation='screen';g.globalAlpha=bloom;g.drawImage(q2.c,0,0,W,H);g.globalCompositeOperation='source-over';g.globalAlpha=1;
+  // tanpa bloom: lapisan itu melunakkan gambar; cahaya sudah digambar langsung oleh glow()
   const v=g.createRadialGradient(center[0],center[1],H*.45,center[0],center[1],W*.68);v.addColorStop(0,'rgba(4,6,24,0)');v.addColorStop(1,`rgba(4,6,24,${vig})`);g.fillStyle=v;g.fillRect(0,0,W,H)}
-const h2=layer(W/2,H/2);function blurTo(g,src,r){if(r<.5){g.drawImage(src,0,0);return}const a=wipe(h2);a.filter=`blur(${r/2}px)`;a.drawImage(src,0,0,W/2,H/2);a.filter='none';g.drawImage(h2.c,0,0,W,H)}
+const h2=layer();function blurTo(g,src,r){if(r<.5){g.drawImage(src,0,0);return}const a=wipe(h2);a.filter=`blur(${r}px)`;a.drawImage(src,0,0);a.filter='none';g.drawImage(h2.c,0,0)} // hanya untuk latar jauh
 
 // ---------- robekan halaman ----------
 function tearLine(sd,n=34){const R=rng(sd),p=[];let x=W*.53;for(let i=0;i<=n;i++){x+=lerp(-46,46,R());x=lerp(x,W*(.56-.1*i/n),.18);p.push([x,-40+i*(H+80)/n])}return p}

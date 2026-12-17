@@ -6,7 +6,7 @@
 
 **Aturan tiap adegan:** latar hidup + partikel + gerak kamera, selalu bersamaan; satu efek khusus tepat di kata kuncinya; wajah dan hati tidak tertutup; bagian bawah (y 860-990) dijaga cukup tenang untuk caption nanti.
 
-**Pergantian bab:** halaman buku raksasa membalik menutupi layar, lalu judul bab muncul, di jeda narasi sekitar 3 detik. Judul: Bab 1 "Satu Halaman di Tangan Setiap Orang", Bab 2 "Halaman yang Nggak Pernah Dibaca Siapa Pun", Bab 3 "Orang yang Paling Sering Menyakitimu" (sementara).
+**Pergantian bab:** halaman buku raksasa membalik menutupi layar, lalu judul bab muncul, di jeda narasi sekitar 3 detik. Judul: Bab 1 "Satu Halaman di Tangan Setiap Orang", Bab 2 "Halaman yang Nggak Pernah Dibaca Siapa Pun", Bab 3 "Pembaca yang Paling Kejam", Bab 4 "Tapi Justru Karena Itu", Bab 5 "Tempat Pulang untuk Dirimu Sendiri" (sementara).
 
 **Suara:** setiap adegan punya suara latar dan efek suara sendiri; tidak ada adegan yang hanya berisi narasi dan musik. Lapisan ini sekitar -30 sampai -31 LUFS, turun lagi 5 dB saat ada narasi, menyambung halus antaradegan, dan waktunya diambil dari kode gambar. `suara.py` berhenti dengan pesan kesalahan bila ada adegan tanpa suara atau terlalu pelan. Semua suara dibuat sendiri, tanpa rekaman berhak cipta.
 
@@ -254,7 +254,7 @@
 
 > Sampai kamu percaya, mungkin memang kamu yang salah. Mungkin memang kamu yang nggak cukup. Lalu kamu melihat hidup orang lain.
 
-- **Visual:** Ia membaca di tengah pusaran halaman yang sama; tinta memanjat lengannya sampai ke dada. Di "hidup orang lain", cahaya jendela seberang masuk ke kamarnya.
+- **Visual:** Ia membaca di tengah pusaran halaman yang sama; tinta memanjat lengannya sampai ke dada. Di "hidup orang lain", cahaya warna-warni layar ponsel memenuhi kamarnya.
 - **Latar hidup:** Jam berputar, bulan melintas, lilin bergoyang
 - **Partikel:** Pusaran halaman, tetes tinta
 - **Kamera:** Berputar spiral mendekat
@@ -266,13 +266,13 @@
 
 > Mereka tampak bahagia, dicintai, berhasil. Dan kamu bertanya pelan. Kenapa cuma aku yang begini?
 
-- **Visual:** Dari kamar gelap ia melihat gedung seberang: setiap jendela berisi hidup yang bahagia. Ia bertanya pelan dengan tangan menempel di kaca.
+- **Visual:** Di kasur ia menggulir beranda media sosial: setiap unggahan berisi hidup yang bahagia (ulang tahun, pasangan, wisuda). Ia bertanya pelan dengan tangan menempel di kaca.
 - **Latar hidup:** Jendela hidup dengan pesta, pelukan, wisuda; hujan
 - **Partikel:** Konfeti, hati kecil, lampu bokeh
-- **Kamera:** Geser di deretan jendela
-- **Efek khusus:** Tiga jendela menyala di "bahagia", "dicintai", "berhasil"
+- **Kamera:** Geser di deretan unggahan
+- **Efek khusus:** Tiga unggahan menyala di "bahagia", "dicintai", "berhasil"
 - **Suara latar:** hujan di jendela, kota jauh
-- **Efek suara:** tiga jendela menyala dengan lonceng kecil di "bahagia", "dicintai", "berhasil"; tawa teredam, konfeti, tepuk tangan jauh
+- **Efek suara:** ketukan menggulir layar, tiga unggahan menyala dengan lonceng kecil di "bahagia", "dicintai", "berhasil"; tawa teredam, konfeti, tepuk tangan jauh
 
 ### 19. Cuma Satu Halaman (4:00,6 - 4:13,5)
 
