@@ -120,9 +120,9 @@ function titlePage(g,t,no,title){ // t sejak halaman mulai membalik
   lightRays(g,W/2,338,900,18,t,[170,140,255],.16*ease((t-.7)/1));drawDrift(g,TP,t+4,{size:50,a:.8,avoid:[W/2,H*.5,430],vy:34});drawDust(g,TD,t,{c:CREAM,r:9,a:.8});
   g.strokeStyle='rgba(214,200,255,.22)';g.lineWidth=2;g.beginPath();g.roundRect(64,60,W-128,H-120,26);g.stroke();
   const e=out((t-.75)/.7),hs=1.7*e*(1+.07*Math.sin(t*5.2));if(e>0){glow(g,W/2,338,190,ROSE,.75*e);heart(g,W/2,338,Math.max(.01,hs))}
-  g.textAlign='left';g.textBaseline='alphabetic';const word=(s,font,y,sp,t0,c,gl)=>{g.font=font;const ws=[...s].map(q=>g.measureText(q).width+sp),tot=ws.reduce((a,b)=>a+b,0)-sp;let x=W/2-tot/2;[...s].forEach((q,i)=>{const u=out((t-t0-i*.035)/.55);if(u>0){g.globalAlpha=u;if(gl&&q!==' ')glow(g,x+ws[i]/2,y-40,110,ROSE,.16*u);g.fillStyle=c;g.fillText(q,x,y+(1-u)*34)}x+=ws[i]});g.globalAlpha=1};
-  word(no.toUpperCase(),'46px QM',486,16,.95,'#cfc4ff');word(title,'136px QB',632,0,1.1,'#ffffff',1);
-  const l=ease((t-1.5)/.8)*230;g.strokeStyle='rgba(255,143,177,.9)';g.lineWidth=5;g.lineCap='round';if(l>1){g.beginPath();g.moveTo(W/2-l,694);g.quadraticCurveTo(W/2,694+9*Math.sin(t*2),W/2+l,694);g.stroke()}}
+  g.textAlign='left';g.textBaseline='alphabetic';const word=(s,font,y,sp,t0,c,gl,ds=.035)=>{g.font=font;const ws=[...s].map(q=>g.measureText(q).width+sp),tot=ws.reduce((a,b)=>a+b,0)-sp;let x=W/2-tot/2;[...s].forEach((q,i)=>{const u=out((t-t0-i*ds)/.55);if(u>0){g.globalAlpha=u;if(gl&&q!==' ')glow(g,x+ws[i]/2,y-40,110,ROSE,.16*u);g.fillStyle=c;g.fillText(q,x,y+(1-u)*34)}x+=ws[i]});g.globalAlpha=1};
+  const tl=title.split('/'),dua=tl.length>1,fz=dua?104:136,d=Math.min(.035,.75/title.length);word(no.toUpperCase(),'46px QM',dua?470:486,16,.95,'#cfc4ff');word(tl[0],fz+'px QB',dua?592:632,0,1.1,'#ffffff',1,d);if(dua)word(tl[1],fz+'px QB',714,0,1.1+d*tl[0].length,'#ffffff',1,d);const ly=dua?782:694;
+  const l=ease((t-1.5)/.8)*230;g.strokeStyle='rgba(255,143,177,.9)';g.lineWidth=5;g.lineCap='round';if(l>1){g.beginPath();g.moveTo(W/2-l,ly);g.quadraticCurveTo(W/2,ly+9*Math.sin(t*2),W/2+l,ly);g.stroke()}}
 const tp=layer();
 function pageTurn(g,img,u,t,no,title){ // img = adegan lama; u 0..1
   titlePage(wipe(tp),t,no,title);const tg=tp.g;if(u>=1){g.drawImage(tp.c,0,0);return}

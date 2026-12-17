@@ -6,7 +6,7 @@
 
 **Aturan tiap adegan:** latar hidup + partikel + gerak kamera, selalu bersamaan; satu efek khusus tepat di kata kuncinya; wajah dan hati tidak tertutup; bagian bawah (y 860-990) dijaga cukup tenang untuk caption nanti.
 
-**Pergantian bab:** halaman buku raksasa membalik menutupi layar, lalu judul bab muncul, di jeda narasi sekitar 3 detik.
+**Pergantian bab:** halaman buku raksasa membalik menutupi layar, lalu judul bab muncul, di jeda narasi sekitar 3 detik. Judul: Bab 1 "Satu Halaman di Tangan Setiap Orang", Bab 2 "Halaman yang Nggak Pernah Dibaca Siapa Pun", Bab 3 "Orang yang Paling Sering Menyakitimu" (sementara).
 
 **Suara:** setiap adegan punya suara latar dan efek suara sendiri; tidak ada adegan yang hanya berisi narasi dan musik. Lapisan ini sekitar -30 sampai -31 LUFS, turun lagi 5 dB saat ada narasi, menyambung halus antaradegan, dan waktunya diambil dari kode gambar. `suara.py` berhenti dengan pesan kesalahan bila ada adegan tanpa suara atau terlalu pelan. Semua suara dibuat sendiri, tanpa rekaman berhak cipta.
 
