@@ -1,5 +1,5 @@
 // Adegan 8: Halaman Paling Hangat (12,3 dtk). Sosok biru pergi membawa halaman emas; tersisa satu halaman gelap yang basah.
-const A=require('../alat.js'),J=require('../jembatan.js'),{W,H,TAU,rng,cl,lerp,ease,out,sine,bump,mix,rgb,ROSE,ICE,CREAM,LILAC,GOLD,layer,wipe,glow,grad,rect,path,mixPose,hero,page,dust,drawDust,rain,drift,drawDrift,cam,datar,jalan,bayang,mkCik,percik,cincin,tint}=A;
+const A=require('../alat.js'),J=require('../jembatan.js'),{CH,W,H,TAU,rng,cl,lerp,ease,out,sine,bump,mix,rgb,ROSE,ICE,CREAM,LILAC,GOLD,layer,wipe,glow,grad,rect,path,mixPose,hero,page,dust,drawDust,rain,drift,drawDrift,cam,datar,jalan,bayang,mkCik,percik,cincin,tint}=A;
 const O=layer(),R=rng(808),FY=850,du=dust(809,70),ab=dust(810,60),ck=mkCik(811,44),pd=drift(812,22,{z0:.8,z1:2.2}),HX=860;
 const emas=Array.from({length:58},(_,i)=>({d:2.5+i*.055+R()*.25,ph:R()*TAU,h:lerp(-260,120,R()),s:lerp(44,84,R()),w:lerp(1,2.4,R()),r:lerp(-.8,.8,R()),sd:i*5+2,v:lerp(.85,1.2,R())}));
 const BX=t=>t<1?1078:1078+430*Math.max(0,t-1.25)*ease((t-1.1)/1.2)*.62+20*ease((t-1)/.5); // sosok biru menjauh
@@ -11,8 +11,8 @@ frame(t){const g=wipe(O),hj=ease((t-1.6)/2),ikut=bump(t,2.2,4,5.2,7.2),jauh=ease
   // jejak cahaya hangat yang ikut pergi
   const hg=bump(t,2.4,3.2,5.2,7);if(hg>0){g.save();g.globalCompositeOperation='lighter';g.strokeStyle=`rgba(255,190,110,${.14*hg})`;for(const w of [150,80,30]){g.lineWidth=w;g.beginPath();for(let i=0;i<=24;i++){const u=i/24,x=lerp(HX+80,bx,u);g.lineTo(x,FY-330-120*Math.sin(u*Math.PI)+18*Math.sin(u*9-t*4))}g.stroke()}g.restore()}
   // sosok biru
-  const lp=ease((t-.95)/.35),br=ease((t-1.2)/.5),ab1=1-ease((bx-1900)/500);if(ab1>0){g.save();g.globalAlpha=ab1;bayang(g,bx,FY+4,90,.35);glow(g,bx,FY-300,340,[90,170,255],.36);const tg={tilt:-.05,head:[-6,-552],HL:[-(1078-HX)/2/1.06,-330],HR:[48,-270],eL:1};
-    hero(g,{x:bx,y:FY,s:1.06,t:t+1,tint:tint.biru,lit:.8,glowA:.6,side:br>.5?1:0,toe:br>.5?1:undefined,mouth:'datar',eyes:'tutup',face:[lerp(-12,15,br),3],pose:mixPose(mixPose(tg,{HL:[-48,-270],HR:[48,-270]},lp),{...jalan((bx-1078)/300,{lean:6}),HR:[96,-330]},br)});
+  const lp=ease((t-.95)/.35),br=ease((t-1.2)/.5),ab1=1-ease((bx-1900)/500);if(ab1>0){g.save();g.globalAlpha=ab1;bayang(g,bx,FY+4,90,.35);glow(g,bx,FY-300,340,[190,150,255],.32);const tg={tilt:-.05,head:[-6,-552],HL:[-(1078-HX)/2/1.06,-330],HR:[48,-270],eL:1};
+    hero(g,{x:bx,y:FY,s:1.06,t:t+1,pal:CH.PAL.lav,lit:.8,glowA:.6,side:br>.5?1:0,toe:br>.5?1:undefined,mouth:'datar',eyes:'tutup',face:[lerp(-12,15,br),3],pose:mixPose(mixPose(tg,{HL:[-48,-270],HR:[48,-270]},lp),{...jalan((bx-1078)/272,{lean:6}),HR:[96,-330]},br)});
     if(t>2.6)for(let i=0;i<5;i++)page(g,bx+96+i*5,FY-372-i*7,74,{rot:.1*i+.05*Math.sin(t*3),hot:1,sd:i+3,a:ease((t-2.8-i*.2)/.3)});g.restore()}
   // buku di tangan, halaman emas terlepas
   const pegang=ease((t-1.3)/.7),gel=ease((t-6.5)/1.1),mr=bump(t,10.5,10.8,11.4,12.1)*(.6+.4*Math.sin(t*9)),bk=[HX+104,FY-330];

@@ -1,5 +1,5 @@
 // Adegan 5: Belajar Diam (17,9 dtk). Anak, remaja, dewasa menangis sendirian; lalu senyum di meja makan saat rumahnya runtuh.
-const A=require('../alat.js'),{W,H,TAU,rng,cl,lerp,ease,out,sine,bump,mix,rgb,ROSE,ICE,CREAM,LILAC,GOLD,layer,wipe,glow,grad,rect,path,mixPose,hero,page,drift,drawDrift,dust,drawDust,mkRain,rain,cam,datar,shake,PELUK,duduk,bayang,mkJatuh,jatuh,jendela,mkRetak,retak,air,mkCik,percik,tint}=A;
+const A=require('../alat.js'),{CH,W,H,TAU,rng,cl,lerp,ease,out,sine,bump,mix,rgb,ROSE,ICE,CREAM,LILAC,GOLD,layer,wipe,glow,grad,rect,path,mixPose,hero,page,drift,drawDrift,dust,drawDust,mkRain,rain,cam,datar,shake,PELUK,duduk,bayang,mkJatuh,jatuh,jendela,mkRetak,retak,air,mkCik,percik,tint}=A;
 const O=layer(),R=rng(505),du=dust(506,90),ab=dust(507,80),pd=drift(516,24,{z0:.8,z1:2.2}),sp=mkCik(508,50),RT=[mkRetak(511,6,420),mkRetak(512,7,380),mkRetak(513,6,460),mkRetak(514,5,300)],muka=mkRetak(515,5,64);
 const serp=Array.from({length:40},()=>({x:R(),d:R()*3.4,s:lerp(8,30,R()),v:lerp(.7,1.3,R()),r:R()*TAU})),bakar=Array.from({length:22},()=>({x:R(),y:R(),ph:R()*TAU,s:lerp(40,74,R()),v:lerp(.5,1,R())}));
 const X0=[900,2500,4250],FL=850; // pusat tiga ruang
@@ -11,11 +11,11 @@ function sesi1(g,t){const x=CX(t),y=lerp(600,545,ease((t-1)/3)),z=lerp(1.34,1.0,
   const diam=ease((t-7.7)/1),red=1-.35*diam;
   // anak
   ruang(g,250,1600,220,'#2c2a72','#54408e');jendela(g,420,300,300,260,t,{kelopak:{c:[255,170,205],r:16},kotaA:0});rect(g,1180,700,190,150,'#6a56a8',12);for(let i=0;i<3;i++)rect(g,1200+i*56,660+(i%2)*10,44,44,['#f08fae','#8fa8f0','#f0c48f'][i],6);g.strokeStyle='#f0c48f';g.lineWidth=5;g.beginPath();g.arc(1460,640+30*Math.sin(t*2),34,0,TAU);g.stroke();
-  bayang(g,X0[0]+10,FL+2,90);hero(g,{x:X0[0],y:FL,s:.62,t:t+2,side:1,toe:1,lit:.6,mouth:'sedih',brow:1,eyes:'rapat',tear:1,face:[10,8],pose:{...PELUK,head:[34,-262-5*Math.abs(Math.sin(t*7))]},heartAt:[-12,-128]});
+  bayang(g,X0[0]+10,FL+2,90);hero(g,{x:X0[0],y:FL,s:.62,t:t+2,side:1,toe:1,lit:.6,mouth:'sedih',brow:1,eyes:'rapat',tear:1,face:[10,8],pose:{...PELUK,head:[22,-297-5*Math.abs(Math.sin(t*7))]},heartAt:[-12,-128]});
   dinding(g,1625,220);
   // remaja
   ruang(g,1650,3300,110,'#232b70','#473f92');jendela(g,1900,210,380,330,t,{sky:['#1a2260','#8a4a78'],kelopak:{c:[240,150,90],c2:[220,90,90],jenis:'daun',r:17,vx:-70},kotaA:1});rect(g,2860,560,280,290,'#4a4a9a',10);for(let i=0;i<7;i++)rect(g,2880+i*34,600-(i%3)*12,26,110+(i%3)*12,['#e48da2','#8f7ad8','#e9b26f','#7fa5dc'][i%4],4);rect(g,2880,730,240,8,'#6a6ac0');
-  g.strokeStyle='rgba(255,220,180,.5)';g.lineWidth=3;for(let i=0;i<3;i++){g.strokeRect(2560+i*100,250+(i%2)*40,70,90)}bayang(g,X0[1]+20,FL+2,140);hero(g,{x:X0[1],y:FL,s:.95,t:t+1,side:1,toe:1,lit:.5,mouth:'sedih',brow:1,eyes:'rapat',tear:1,face:[10,9],pose:{...PELUK,head:[36,-260-4*Math.abs(Math.sin(t*6))]},heartAt:[-12,-128]});
+  g.strokeStyle='rgba(255,220,180,.5)';g.lineWidth=3;for(let i=0;i<3;i++){g.strokeRect(2560+i*100,250+(i%2)*40,70,90)}bayang(g,X0[1]+20,FL+2,140);hero(g,{x:X0[1],y:FL,s:.95,t:t+1,side:1,toe:1,lit:.5,mouth:'sedih',brow:1,eyes:'rapat',tear:1,face:[10,9],pose:{...PELUK,head:[22,-297-4*Math.abs(Math.sin(t*6))]},heartAt:[-12,-128]});
   dinding(g,3325,-260);
   // dewasa: ruang paling besar dan paling kosong
   ruang(g,3350,5180,-260,'#141a52','#2f3480');jendela(g,3560,120,480,430,t,{salju:1,hujan:.15});rect(g,3400,690,40,160,'#3a3f86',8);const bx=X0[2],lit=lerp(.45,.16,diam),mulut=ease((t-6.8)/.9);glow(g,bx,FL-160,420,[130,140,245],.32*red);bayang(g,bx+30,FL+2,180);
@@ -24,11 +24,11 @@ function sesi1(g,t){const x=CX(t),y=lerp(600,545,ease((t-1)/3)),z=lerp(1.34,1.0,
   // gelombang tangis, ditelan gelap saat "belajar diam"
   for(let i=0;i<5;i++){const u=((t*.55+i/5)%1),a=ease((t-1)/1)*(1-diam)*Math.sin(u*Math.PI)*.55;if(a>.01){g.strokeStyle=rgb(ICE,a);g.lineWidth=6*(1-u)+2;for(const d of [0,Math.PI]){g.beginPath();g.arc(bx+60,FL-330,90+u*520,d-.6,d+.6);g.stroke()}}}
   if(diam>0){const r=lerp(1500,620,diam)*(1+.03*Math.sin(t*2)),q=g.createRadialGradient(bx+20,FL-210,r*.28,bx+20,FL-210,r);q.addColorStop(0,'rgba(6,7,30,0)');q.addColorStop(1,`rgba(6,7,30,${.78*diam})`);g.fillStyle=q;g.fillRect(3350,-260,1830,FL+900);for(let i=0;i<3;i++){const u=((t*.5+i/3)%1);g.strokeStyle=`rgba(120,130,220,${.25*diam*u})`;g.lineWidth=3;g.beginPath();g.ellipse(bx+20,FL-210,420*(1-u)+80,(420*(1-u)+80)*.8,0,0,TAU);g.stroke()}}
-  hero(g,{x:bx,y:FL,s:1.3,t,side:1,toe:1,lit,mouth:mulut>.6?'':'sedih',brow:1,eyes:mulut>.4?'rapat':'tutup',tear:.9,face:[lerp(8,12,mulut),lerp(8,11,mulut)],heartAt:[-12,-128],pose:mixPose({...PELUK,head:[34,-262-4*Math.abs(Math.sin(t*5))*(1-diam)]},{...PELUK,head:[40,-262],HL:[58,-238],HR:[66,-228],eL:1,eR:1},mulut)});
+  hero(g,{x:bx,y:FL,s:1.3,t,side:1,toe:1,lit,mouth:mulut>.6?'':'sedih',brow:1,eyes:mulut>.4?'rapat':'tutup',tear:.9,face:[lerp(8,12,mulut),lerp(8,11,mulut)],heartAt:[-12,-128],pose:mixPose({...PELUK,head:[22,-297-4*Math.abs(Math.sin(t*5))*(1-diam)]},{...PELUK,head:[24,-295],HL:[40,-256],HR:[44,-268],eL:1,eR:1},mulut)});
   dinding(g,5205,-260);
   // orang tua di balik dinding, tenang
   ruang(g,5232,6700,-260,'#5a3560','#9a5a70');const tv=.7+.16*Math.sin(t*3.3)+.07*Math.sin(t*5.1);glow(g,5500,640,420,[150,190,255],.4*tv);rect(g,5330,700,60,150,'#4a2a50');rect(g,5290,540,150,170,'#2a1c40',10);rect(g,5302,552,126,146,rgb(mix([110,150,230],[190,220,255],tv)),6);glow(g,6240,420,420,GOLD,.5);rect(g,6232,460,12,390,'#5a3858');path(g,[[6170,466],[6306,466],[6280,370],[6196,370]],'#ffdca6');rect(g,5640,690,520,160,'#7a4468',30);rect(g,5640,600,520,130,'#8e5276',34);
-  for(const [px,c,f] of [[5790,tint.ayah,1],[5990,tint.ibu,-1]]){hero(g,{x:px,y:FL+4,s:1.06,t:t+f,tint:c,hasHeart:false,glowA:0,side:1,toe:1,mouth:'senyum',face:[8,8],pose:duduk(120,{HL:[74,-250],HR:[96,-240]}),front:(q,P)=>{page(q,100,-262,96,{rot:.1,fl:.8,sd:f+7})}})}
+  for(const[px,ibu]of[[5800,0],[6000,1]]){CH.ortu(g,px,FL+96,1.1,ibu,t+ibu,.7);page(g,px+(ibu?-6:8),FL-262+3*Math.sin(t*1.3+ibu),104,{rot:ibu?-.05:.05,fl:.94,sd:ibu+7});for(const k of[-1,1]){g.fillStyle=ibu?'#f0b48c':'#d99a74';g.beginPath();g.arc(px+(ibu?-6:8)+k*40,FL-232+3*Math.sin(t*1.3+ibu),14,0,TAU);g.fill()}}rect(g,5640,730,520,122,'#8a4d70',26);
   // langkah cahaya hangat tipis lewat celah dinding
   glow(g,5150,FL-10,160,GOLD,.18);datar(g);drawDust(g,du,t,{c:[180,190,255],r:8,a:.8,camx:x*.6});drawDrift(g,pd,t,{size:62,camx:x*.9,a:.9,avoid:[W/2+(bx-x)*z,560,330]});
   return[W/2+(bx-x)*z,H/2+(FL-200-y)*z]}

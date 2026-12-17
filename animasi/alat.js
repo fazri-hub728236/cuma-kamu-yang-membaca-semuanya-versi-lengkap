@@ -4,10 +4,9 @@ const cam=(g,x,y,z,d=1,r=0)=>{g.setTransform(1,0,0,1,0,0);g.translate(W/2,H/2);i
 const datar=g=>g.setTransform(1,0,0,1,0,0);
 const shake=(t,a)=>[a*(Math.sin(t*41)+.6*Math.sin(t*67+1)),a*(Math.cos(t*37)+.6*Math.sin(t*59))];
 // pose
-const PELUK={hip:[-46,-18],chest:[2,-184],bend:26,head:[30,-266],tilt:.16,FL:[74,-6],FR:[92,-6],kL:-1,kR:-1,HL:[76,-88],HR:[84,-70],eL:-1,eR:-1};
+const PELUK={hip:[13,-32],chest:[-13,-235],bend:0,head:[19,-299],tilt:.3,FL:[143,-6],FR:[188,-6],kL:-1,kR:-1,HL:[150,-163],HR:[160,-152],eL:-1,eR:-1,l1:182,l2:162,a1:100,a2:86,sit:1}; // digambar dengan sit() asli; angka lain hanya dipakai bila sit:0
 const duduk=(h,o={})=>({hip:[-6,-h-22],chest:[8,-h-224],bend:6,head:[18,-h-308],tilt:.06,FL:[92,-6],FR:[114,-6],kL:-1,kR:-1,HL:[70,-h-90],HR:[88,-h-80],eL:-1,eR:-1,...o});
-function jalan(ph,o={}){const {lean=0,S=150,arm=1,slump=0}=o,ft=q=>{const f=((q%1)+1)%1;if(f<.5)return[S/2-S*f*2,-6];const u=(f-.5)*2;return[-S/2+S*ease(u),-6-34*Math.sin(Math.PI*u)]},a=Math.cos(ph*TAU)*62*arm,b=-5*Math.cos(ph*TAU*2),hy=-246+b;
-  return{hip:[0,hy],chest:[14+lean,hy-200+slump*.3],bend:-slump*.3,head:[22+lean*1.5+slump*.5,hy-286+slump],tilt:.05+lean*.004+slump*.006,FL:ft(ph),FR:ft(ph+.5),kL:-1,kR:-1,HL:[14+lean-a,hy-10+slump*.3-Math.abs(a)*.15],HR:[14+lean+a,hy-10+slump*.3-Math.abs(a)*.15],eL:1,eR:1}}
+function jalan(ph,o={}){const {lean=0,slump=0}=o,w=L.CH.walkP(ph*TAU,1),u=v=>[v[0]/L.CH.HK,v[1]/L.CH.HK],n=u(w.neck),h=u(w.head);return{hip:u(w.hip),chest:[n[0]+lean,n[1]+slump*.3],bend:0,head:[h[0]+lean*1.4+slump*.4,h[1]+slump],tilt:lean*.004+slump*.006,FL:u(w.ll[1]),FR:u(w.rl[1]),kL:-1,kR:-1,HL:[u(w.la[1])[0]+lean*.6,u(w.la[1])[1]+slump*.3],HR:[u(w.ra[1])[0]+lean*.6,u(w.ra[1])[1]+slump*.3],eL:1,eR:1}}
 const bayang=(g,x,y,w,a=.5)=>{g.fillStyle=`rgba(5,7,30,${a})`;g.beginPath();g.ellipse(x,y,w,w*.13,0,0,TAU);g.fill()};
 // gambar masuk ke dalam halaman: u 0 = kartu kecil di (x,y) lebar w, 1 = memenuhi layar
 function masuk(g,img,o,u,al=1){const e=u,w=lerp(o.w,W,e),x=lerp(o.x,W/2,e),y=lerp(o.y,H/2,e),r=lerp(o.rot||0,0,e),h=w*9/16,b=lerp(Math.max(6,o.w*.05),0,ease((u-.75)/.25));g.save();g.globalAlpha*=al;g.translate(x,y);g.rotate(r);g.shadowColor=`rgba(2,4,20,${.6*al*al})`;g.shadowBlur=40*(1-u)*al;if(b>.3)rect(g,-w/2-b,-h/2-b,w+2*b,h+2*b,'#f7edf6',4);g.shadowBlur=0;g.shadowColor='transparent';g.drawImage(img,-w/2,-h/2,w,h);g.restore()}

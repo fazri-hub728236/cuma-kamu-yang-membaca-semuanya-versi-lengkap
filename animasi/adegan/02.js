@@ -1,5 +1,5 @@
 // Adegan 2: Yang Mereka Lihat (12,0 - 26,0). Kafe hangat robek seperti halaman, di baliknya kamar jam 2 pagi.
-const L=require('../lib.js'),{W,H,TAU,rng,cl,lerp,ease,out,sine,bump,mix,rgb,ROSE,ICE,CREAM,LILAC,GOLD,layer,wipe,glow,grad,rect,path,mixPose,hero,page,drift,drawDrift,dust,drawDust,mkStars,stars,mkRain,rain,tear}=L;
+const L=require('../lib.js'),{CH,W,H,TAU,rng,cl,lerp,ease,out,sine,bump,mix,rgb,ROSE,ICE,CREAM,LILAC,GOLD,layer,wipe,glow,grad,rect,path,mixPose,hero,page,drift,drawDrift,dust,drawDust,mkStars,stars,mkRain,rain,tear}=L;
 const T0=12,K=layer(),B=layer(),O=layer(),S=layer(W/2,H/2);
 const cam=(g,x,y,z,d=1)=>{g.setTransform(1,0,0,1,0,0);g.translate(W/2,H/2);const k=Math.pow(z,d);g.scale(k,k);g.translate(-W/2-(x-W/2)*d,-H/2-(y-H/2)*d)};
 // ---------- kafe ----------
@@ -7,7 +7,7 @@ const R=rng(202),city=Array.from({length:46},(_,i)=>({x:-100+i*48+R()*20,w:34+R(
 const bok=Array.from({length:34},()=>({x:R()*W,y:R()*H,r:lerp(26,95,R()),c:[GOLD,ROSE,CREAM,LILAC][Math.floor(R()*4)],ph:R()*TAU,v:lerp(.3,1,R())}));
 const conf=Array.from({length:170},()=>({x:R(),y:R(),v:lerp(90,210,R()),w:lerp(2,6,R()),ph:R()*TAU,c:[[255,143,177],[255,205,130],[176,150,255],[255,245,235],[150,200,255]][Math.floor(R()*5)],s:lerp(7,15,R()),z:lerp(.8,1.6,R())}));
 const kr=mkRain(203,160),kd=dust(204,60);
-const friends=[{x:330,c:[126,120,222],ph:0},{x:610,c:[236,140,150],ph:1.3},{x:1330,c:[122,168,226],ph:2.2},{x:1610,c:[232,172,118],ph:3.1}];
+const friends=[{x:340,n:'tall',ph:0},{x:630,n:'bun',ph:1.3},{x:1300,n:'cap',ph:2.2},{x:1590,n:'long',ph:3.1}];
 function cityWin(g,x,y,w,h,t,dim=1){g.save();g.beginPath();g.roundRect(x,y,w,h,16);g.clip();rect(g,x,y,w,h,grad(g,0,y,0,y+h,[0,'#0d1440'],[1,'#37306f']));for(const b of city){const bx=x+((b.x*1.0)%(w+200));rect(g,bx,y+h-b.h*h/330,b.w,b.h,'#19225a');for(const l of b.l)if(l[2]<.75){g.fillStyle=rgb(l[2]<.35?CREAM:l[2]<.5?ROSE:ICE,(.45+.3*Math.sin(t*.8*l[2]+l[3]))*dim);g.fillRect(bx+6+l[0]*(b.w-18),y+h-b.h*h/330+10+l[1]*(b.h-20),6,9)}}
   g.translate(x,y);g.beginPath();g.rect(0,0,w,h);g.clip();rain(g,kr,t,0,1);rain(g,kr,t,1,.8);g.restore()}
 function cafe(g,t){ // t lokal
@@ -22,7 +22,9 @@ function cafe(g,t){ // t lokal
   for(const [x,ph] of [[470,0],[960,1.4],[1450,2.6]]){const a=.05*Math.sin(t*1.5+ph),fk=Math.sin(t*23+ph)*Math.sin(t*3.1+ph)>.82?.6:1;g.save();g.translate(x,x===960?-235:-120);g.rotate(a);g.strokeStyle='#2b1740';g.lineWidth=5;g.beginPath();g.moveTo(0,0);g.lineTo(0,330);g.stroke();g.globalAlpha=.5*fk;path(g,[[-34,372],[34,372],[330,960],[-330,960]],grad(g,0,372,0,960,[0,'rgba(255,214,150,.5)'],[1,'rgba(255,214,150,0)']));g.globalAlpha=1;g.fillStyle='#e0798f';g.beginPath();g.moveTo(-58,374);g.quadraticCurveTo(-50,322,0,318);g.quadraticCurveTo(50,322,58,374);g.fill();rect(g,-26,370,52,10,'#fff2cf',5);g.restore();glow(g,x+Math.sin(a)*-380,x===960?147:262,210,GOLD,.5*fk)}
   // teman-teman tertawa
   const lau=(ph)=>Math.abs(Math.sin(t*5.2+ph))*9;
-  for(const f of friends){const l=lau(f.ph),d=f.x<960?1:-1,wv=Math.sin(t*4+f.ph);hero(g,{x:f.x,y:985-l,s:1.06,t:t+f.ph,tint:f.c,hasHeart:false,eyes:'tawa',mouth:'tawa',face:[d*13,2],glowA:0,pose:{head:[d*8+4*wv,-552],tilt:d*.08+.05*wv,HL:d>0?[-46,-272]:[-128,-500-16*wv],HR:d>0?[128,-500-16*wv]:[46,-272],eL:d>0?1:-1,eR:d>0?1:-1}})}
+  const mj=(x,y,s,a,b,q)=>{for(const[k,n,d]of[[-.62,a,1],[.62,b,-1]])CH.orang(g,{x:x+k*s*321,y,s,siapa:n,t,ph:n*1.7+q,d:d*.8,laugh:1,duduk:.44,malam:.12,[d>0?'R':'L']:[d*.3,-1.12-.05*Math.sin(t*5+n)]});rect(g,x-s*92,y-s*196,s*184,s*12,'#c07f8e',5);rect(g,x-s*8,y-s*186,s*16,s*186,'#7a4668');for(const k of[-40,34])rect(g,x+k*s,y-s*222,s*24,s*27,k<0?'#ffe0cf':'#e7d7ff',5)};
+  mj(150,900,.78,5,8,0);mj(1770,900,.78,9,6,1);CH.orang(g,{x:484,y:968,s:1.0,siapa:6,t,ph:2,d:.4,laugh:1,malam:.1,R:[.26,-1.02],after:CH.thing('coffee',1)});CH.orang(g,{x:1446,y:968,s:1.0,siapa:7,t,ph:4,d:-.4,laugh:1,malam:.1,L:[-.3,-1.2-.05*Math.sin(t*5)]});
+  friends.forEach((f,i)=>{const d=f.x<960?1:-1,w=Math.sin(t*6+f.ph)*.07;CH.orang(g,{x:f.x,y:985,s:1.16,siapa:f.n,t,ph:f.ph,d:d*.6,laugh:1,tilt:d*.06,[d>0?'R':'L']:[d*.36,-1.62+w],[d>0?'L':'R']:[-d*.2,-.82]})});
   // karakter utama: tertawa, lalu "aku baik-baik aja" sambil melambai
   const w=bump(t,1.2,1.75,3.7,4.3),l=lau(.6)*(1-w*.6);const wave=Math.sin(t*9)*26;
   hero(g,{x:960,y:985-l,s:1.07,t,lit:lerp(.9,.55,ease((t-1.8)/2)),eyes:'tawa',mouth:w>.5?'senyum':'tawa',pose:mixPose({head:[6*Math.sin(t*2.6),-552],tilt:.06*Math.sin(t*2.6),HL:[-40,-345],HR:[40,-345],eL:1,eR:-1},{head:[-4,-552],tilt:-.07,HL:[-50,-268],HR:[128+wave,-575],eR:1},w)});
@@ -73,7 +75,7 @@ function kamar(g,t){ // t lokal adegan; kamar dibuka sekitar 7
   const sob=Math.max(0,Math.sin(t*2.1))*Math.max(0,Math.sin(t*6.3))*lerp(3,7,hush),lit=lerp(.55,.14+.07*Math.sin(t*8),hush);g.fillStyle='rgba(5,7,30,.55)';g.beginPath();g.ellipse(BX+40,FY+2,190,24,0,0,TAU);g.fill();g.fillStyle='rgba(6,8,34,.34)';g.beginPath();g.ellipse(BX+110,FY-190,130,200,.1,0,TAU);g.fill();
   glow(g,BX+30,FY-150,400,[130,140,245],.34);
   hero(g,{x:BX,y:FY,s:1.42,t,side:1,toe:1,lit,eyes:hush>.5?'rapat':'tutup',mouth:'sedih',brow:1,tear:ease((t-10.6)/1.2)*.95,face:[lerp(6,12,hush),lerp(6,15,hush)],glowA:1,heartAt:[-12,-128-sob*.4],
-    pose:{hip:[-46,-18],chest:[2,-184-sob],bend:26,head:[lerp(24,42,hush),lerp(-268,-254,hush)-sob],tilt:lerp(.1,.3,hush),FL:[74,-6],FR:[92,-6],kL:-1,kR:-1,HL:[76,-88],HR:[84,-70],eL:-1,eR:-1}});
+    pose:{hip:[13,-32],chest:[-13,-235-sob],head:[lerp(12,26,hush),lerp(-303,-292,hush)-sob],tilt:lerp(.16,.34,hush),FL:[143,-6],FR:[188,-6],kL:-1,kR:-1,HL:[150,-163],HR:[160,-152],eL:-1,eR:-1,l1:182,l2:162,a1:100,a2:86,sit:1}});
   // air mata jatuh menjadi cahaya di lantai
   if(t>10.7)for(let i=0;i<3;i++){const u=((t-10.7)*.5+i/3)%1,x=BX+92+i*10;if(u<.55){const y=FY-300+u/.55*292;glow(g,x,y,26,ICE,.8);g.fillStyle='#d6e6ff';g.beginPath();g.ellipse(x,y,4,7,0,0,TAU);g.fill()}else{const q=(u-.55)/.45;g.strokeStyle=rgb(ICE,.7*(1-q));g.lineWidth=2.5;g.beginPath();g.ellipse(x,FY+4,8+64*q,2+12*q,0,0,TAU);g.stroke()}}
   drawDust(g,mote,t,{c:[170,185,255],r:7,a:.95,box:[560,280,1000,680]});

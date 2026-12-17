@@ -1,5 +1,5 @@
 // Adegan 1: Di Tengah Kota (0 - 12,0). Kota 3D dari versi pendek, disusun ulang untuk layar lebar.
-const {createCanvas,lightRays,out,catat}=require('../lib.js');
+const {createCanvas,lightRays,out,catat,CH}=require('../lib.js');
 const W=1920,H=1080,FPS=30,DUR=12,CD=10.1,TAU=Math.PI*2;
 let seed=77; const R=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
 const rr=(a,b)=>a+(b-a)*R(), pick=a=>a[Math.floor(R()*a.length)];
@@ -95,6 +95,9 @@ function makePerson(front){for(let tries=0;tries<4000;tries++){
       if(q.D<1.9&&q.x>-q.s*.5&&q.x<W+q.s*.5){ok=false;break}}}
   if(ok)return P}return null}
 const people=[];for(let i=0;i<250;i++){const p=makePerson(false);p&&people.push(p)}for(let i=0;i<62;i++){const p=makePerson(true);p&&people.push(p)}
+// sebagian orang digambar dengan karakter berwarna dari adegan jalan versi vertikal (mantel, topi, kacamata, payung, kereta bayi)
+{const q=(i,k)=>{const x=Math.sin(i*127.1+k*311.7)*43758.5453;return x-Math.floor(x)};people.forEach((P,i)=>{if(Math.abs(P.vx)/P.v<.72||q(i,1)>.74)return;const f=CH.FK[Math.floor(q(i,2)*10)],d=P.vx>0?1:-1,pr=P.item==='umb'?'umb':P.item==='phone'?'phone':q(i,3)<.16&&d<0?'stroller':q(i,3)<.55?'cup':'';
+  P.K={f,d,v:P.v*.82,pr,payung:['#c46a98','#7f8fc4','#b58ac0','#d56b86','#6f9ac0'][Math.floor(q(i,4)*5)],o:{ph:0,long:q(i,5)<.6?1:0,strap:pr==='cup'&&q(i,6)<.5?1:0,tie:pr==='phone'?1:0,...(pr==='umb'?{R:[.14,-1.12],L:[-.2,-.74]}:pr==='phone'?{R:[.15,-1.4,.3,-1.16],L:[-.2,-.7]}:pr==='cup'?{R:[.12,-1.02]}:pr==='stroller'?{L:[-.42,-.92],R:[-.36,-.9,-.02,-1.02],frontArms:1}:{})}}})}
 function person(g,C,P,t,X,Z,p){
   const s=p.s*P.h,fx=P.vx/P.v,fz=P.vz/P.v,ph=P.ph+TAU*P.v*t/1.55,fog=cl((p.D-9)/26)*.55;
   const c=mixc(P.col,FOG,fog),dk=mixc(c,[16,24,64],.5),lt=mixc(c,ICE,.24),hd=mixc(c,ICE,.16);
@@ -120,7 +123,7 @@ function person(g,C,P,t,X,Z,p){
   else if(P.item==='bag'){const h=arm(Math.PI,lt,bw*.8);g.strokeStyle=rgb(lt);g.lineWidth=.02;g.beginPath();g.arc(h[0],h[1]+.07,.07,Math.PI,TAU);g.stroke();g.fillStyle=rgb(P.coat>.6?mixc([150,84,128],FOG,fog):mixc(c,ICE,.3));g.beginPath();g.roundRect(h[0]-.13,h[1]+.06,.26,P.coat>.6?.28:.2,.035);g.fill()}
   else arm(Math.PI,lt,bw*.8);
   g.restore()}
-function crowd(g,C,t,sel){const L=[];for(const P of people){const X=P.x+P.vx*t,Z=P.z+P.vz*t;if(!sel(Z)||Z>13.2)continue;const p=pr(C,X,0,Z);if(p.D<.8||p.x<-p.s*1.1||p.x>W+p.s*1.1)continue;L.push([Z,P,X,p])}L.sort((a,b)=>b[0]-a[0]);for(const [Z,P,X,p] of L)person(g,C,P,t,X,Z,p);return L.length}
+function crowd(g,C,t,sel){const L=[];for(const P of people){const X=P.x+P.vx*t,Z=P.z+P.vz*t;if(!sel(Z)||Z>13.2)continue;const p=pr(C,X,0,Z);if(p.D<.8||p.x<-p.s*1.1||p.x>W+p.s*1.1)continue;L.push([Z,P,X,p])}L.sort((a,b)=>b[0]-a[0]);for(const [Z,P,X,p] of L)P.K?CH.jalanKota(g,p.x,p.y,p.s*P.h,{...P.K,malam:.26+cl((p.D-9)/26)*.5},t+P.ph):person(g,C,P,t,X,Z,p);return L.length}
 
 // ---------- main character (same rig as Peluk Pelan, heart without cracks) ----------
 function hero(g,C,t,lift){
