@@ -1,0 +1,18 @@
+// Caption dan watermark, gaya dari final.js versi vertikal: Quicksand Bold, sorot merah muda #FF8FB1, bayangan gelap lembut.
+const {createCanvas,GlobalFonts}=require('@napi-rs/canvas'),fs=require('fs'),path=require('path');
+GlobalFonts.registerFromPath('C:/Windows/Fonts/Quicksand-Bold.ttf','Cap');GlobalFonts.registerFromPath('C:/Windows/Fonts/Quicksand-Medium.ttf','Mark');
+const W=1920,SIZE=70,LH=SIZE*1.2,MAXW=1240,PINK='#FF8FB1',PH=420,Y=905,AKHIR=487.35; // Y = tengah caption; AKHIR = mulai kartu penutup
+const CAPS=JSON.parse(fs.readFileSync(path.join(__dirname,'caption.json'),'utf8'));const NAIK=JSON.parse(fs.existsSync(path.join(__dirname,'caption_posisi.json'))?fs.readFileSync(path.join(__dirname,'caption_posisi.json'),'utf8'):'{}');
+const mc=createCanvas(10,10).getContext('2d');mc.font=`${SIZE}px Cap`;
+CAPS.forEach((c,n)=>{let p=false;const ch=[];for(const q of c.m){if(q==='*')p=!p;else ch.push({q,p})}const t=ch.map(x=>x.q).join(''),w=[...t.matchAll(/\S+/g)].map(m=>({s:m.index,t:m[0]})),wd=a=>mc.measureText(a.map(x=>x.t).join(' ')).width;let best=null;
+  if(wd(w)<=MAXW)best=[w];else for(let i=1;i<w.length;i++){const L=[w.slice(0,i),w.slice(i)],m=Math.max(...L.map(wd));if(m<=MAXW&&(!best||m<best.m)){best=L;best.m=m}}if(!best)throw Error('tidak muat: '+t);
+  c.lines=best.map(L=>{const s0=L[0].s,s=L.map(x=>x.t).join(' '),runs=[];for(let i=0;i<s.length;i++){const k=ch[s0+i].p;if(runs.length&&runs.at(-1).p===k)runs.at(-1).t+=s[i];else runs.push({p:k,t:s[i]})}return{t:s,runs,w:mc.measureText(s).width}});c.n=n;c.y=NAIK[n]??Y});
+const kotak=c=>{const bw=Math.max(...c.lines.map(l=>l.w)),hh=c.lines.length*LH/2;return[W/2-bw/2-14,c.y-hh-4,bw+28,2*hh+8]};
+const pic=c=>{if(c.pic)return c.pic;const P=createCanvas(W,PH),g=P.getContext('2d'),n=c.lines.length,bw=Math.max(...c.lines.map(l=>l.w)),hh=n*LH/2;
+  {const B=createCanvas(W,PH),b=B.getContext('2d');b.filter='blur(40px)';b.fillStyle='rgba(6,9,34,.62)';b.beginPath();b.roundRect(W/2-bw/2-34,PH/2-hh-10,bw+68,2*hh+20,56);b.fill();g.globalAlpha=.8;g.drawImage(B,0,0);g.globalAlpha=1}
+  g.font=`${SIZE}px Cap`;g.textBaseline='alphabetic';g.lineJoin='round';c.lines.forEach((l,i)=>{const y=PH/2-hh+LH*(i+.5)+SIZE*.335,x0=W/2-l.w/2;for(const pass of[0,1,2]){let done='';for(const r of l.runs){const x=x0+g.measureText(done).width;g.save();if(pass<2){g.shadowColor='rgba(5,8,32,.85)';g.shadowBlur=pass?7:22;g.shadowOffsetY=2;g.fillStyle='rgb(5,8,32)';if(pass){g.strokeStyle='rgba(5,8,32,.55)';g.lineWidth=5;g.strokeText(r.t,x,y)}}else g.fillStyle=r.p?PINK:'#ffffff';g.fillText(r.t,x,y);g.restore();done+=r.t}}});return c.pic=P};
+const WM=(()=>{const P=createCanvas(330,60),g=P.getContext('2d');g.font='27px Mark';g.letterSpacing='1px';const tw=g.measureText('@pelukpelan').width,x=322-tw;g.shadowColor='rgba(5,8,32,.6)';g.shadowBlur=6;g.save();g.fillStyle='rgba(255,143,177,1)';g.translate(x-24,29.5);const s=14.5;g.beginPath();g.moveTo(0,.9*s);g.bezierCurveTo(-1.4*s,-.07*s,-.9*s,-1.1*s,-.1*s,-.57*s);g.quadraticCurveTo(0,-.47*s,.1*s,-.57*s);g.bezierCurveTo(.9*s,-1.1*s,1.4*s,-.07*s,0,.9*s);g.fill();g.restore();g.fillStyle='#f2f0fa';g.textBaseline='alphabetic';g.fillText('@pelukpelan',x,38);return P})();
+const eo=u=>1-(1-u)**3,cl=x=>Math.min(1,Math.max(0,x));
+function teks(g,t){g.save();g.setTransform(1,0,0,1,0,0);g.filter='none';g.globalCompositeOperation='source-over';for(const c of CAPS){if(t<c.a-1e-6||t>=c.b-1e-6)continue;const i=eo(cl((t-c.a+1/60)/.22)),u=cl((c.b-t)/.18);g.globalAlpha=Math.min(i,u);g.drawImage(pic(c),0,c.y-PH/2+10*(1-i));break}
+  const w=.6*cl((t-.3)/.8)*cl((AKHIR+.5-t)/.6);if(w>0){g.globalAlpha=w;g.drawImage(WM,1920-48-322,996)}g.restore()}
+module.exports={teks,CAPS,kotak};
