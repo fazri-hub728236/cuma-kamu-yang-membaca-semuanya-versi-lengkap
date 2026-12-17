@@ -102,6 +102,16 @@ LATAR={
 23:lambda n,t:(1.0*ulang('hujan',n)+.8*ulang('angin',n)+.6*st(n,32,130,-.4)*slow(n,.9,.4,1))*I(t,[0,12.6,14.4,17],[1,1,.12,.08])+(.75*ulang('burung',n)+.6*ulang('angin',n))*I(t,[0,12.8,14.4,17],[0,0,1,1]),
 24:lambda n,t:.85*ulang('angin',n)+.5*st(n,60,300,-.5)*(.55+.45*np.maximum(0,np.cos(TAU*t))[:,None]**2)+.10*dengung(n,73.4)+.3*ulang('burung',n)*I(t,[0,12,15,19],[0,0,1,1]),
 25:lambda n,t:(.55*st(n,60,420,-.5)*slow(n,1.6,.6,1)+.08*dengung(n)+.35*warna(ulang('kafe',n),200,1400))*I(t,[0,9.4,9.8,18],[1,1,.2,.2])+.95*ulang('tepuk',n)*I(t,[0,9.55,10.4,13.8,15.3,16.6,18],[0,0,1,1,.35,.05,0])+.4*ulang('kafe',n)*I(t,[0,9.6,10.6,14,15.6,18],[0,0,1,1,.1,0]),
+26:lambda n,t:(.95*ulang('hujan',n)+.35*ulang('angin',n))*I(t,[0,4.1,5.1,13],[1,1,.12,.12])+(.8*ulang('api',n)+.6*warna(ulang('hujanjendela',n),90,2200)+.2*warna(ulang('kafe',n),200,1400))*I(t,[0,4.1,5.1,13],[.05,.1,1,1]),
+27:lambda n,t:(1.0*ulang('hujan',n)+.5*ulang('angin',n)+.2*warna(ulang('kafe',n),200,900))*I(t,[0,4.8,6.8,12],[1,1,.06,.04])+(.17*aurora(n)+.6*warna(ulang('angin',n),300,2600)+.2*ulang('jangkrik',n))*I(t,[0,4.8,6.8,12],[0,.05,1,1]),
+28:lambda n,t:.7*warna(ulang('hujanjendela',n),90,2400)*I(t,[0,6,10,13],[1,.8,.4,.35])+.07*dengung(n)+.4*ulang('api',n)+.3*warna(ulang('angin',n),90,700),
+29:lambda n,t:.7*warna(ulang('angin',n),120,1800)+.35*ulang('jangkrik',n)+.10*aurora(n)*I(t,[0,5.6,9,13],[.1,.2,1,1]),
+30:lambda n,t:.8*ulang('angin',n)*(.45+.55*np.interp(t,[0,.5,1.9,2.6,3.6,4.6,14],[.5,.5,1.5,1.2,.4,.7,.8]))[:,None]+.5*ulang('jangkrik',n)+.07*aurora(n)*I(t,[0,10.6,11.6,14],[0,0,1,1]),
+31:lambda n,t:(.7*st(n,40,200,-.5)*slow(n,1.2,.5,1)+.8*warna(ulang('hujanjendela',n),90,2600))*I(t,[0,6.2,10,18],[1,1,.3,.2])+(.6*warna(ulang('kafe',n),200,2600)+.4*ulang('api',n)+.3*ulang('burung',n)*I(t,[0,13.6,14.4,18],[0,0,1,1]))*I(t,[0,6.2,10,18],[0,.05,1,1]),
+32:lambda n,t:(.7*ulang('kafe',n)+.5*ulang('kota',n))*I(t,[0,5.8,8,8.7,15],[1,.8,.3,0,0])+1.0*ulang('hujan',n)*I(t,[0,8,8.6,10,10.6,15],[0,0,1,1,0,0])+.95*ulang('angin',n)*I(t,[0,9.9,10.6,12.1,12.8,15],[.2,.2,1,1,.5,.5])+(.8*ulang('burung',n)+.3*ulang('kota',n))*I(t,[0,12,12.8,15],[0,0,1,1]),
+33:lambda n,t:.75*ulang('angin',n)+.45*ulang('jangkrik',n)*I(t,[0,6,13,16],[1,1,.3,.2])+.5*ulang('burung',n)*I(t,[0,5,12,16],[.05,.2,1,1])+.06*aurora(n),
+34:lambda n,t:.75*ulang('burung',n)+.75*ulang('angin',n)+.25*warna(ulang('sungai',n),200,2600),
+35:lambda n,t:(.8*ulang('burung',n)+.75*ulang('angin',n))*I(t,[0,10.4,12.2,14.6,16.2],[1,1,.45,.35,.05])+.10*aurora(n)*I(t,[0,8,10.6,14.6,16.2],[0,.2,1,.8,.05]),
 }
 def gelas(n):                                                                    # denting gelas pelan di pesta
     y=np.zeros((n+sr,2))
@@ -139,6 +149,9 @@ def buat(e,no):                                                                 
     if j=='dentang':y,c=bahan('dentang',0);f=NADA[nt[0]]*2;return room(warna(y,70,3200),2.2,.3),-10,c
     if j=='detikbesar':y,c=bahan('detikbesar',int(round(e['t'])));return room(geser(warna(y,90,3600),x),.9,.25),-15,c
     if j=='tepuk':n=int(d*sr);y=ulang('tepuk',n)*np.interp(T(n),[0,.5,d-1.4,d],[0,1,1,0])[:,None];return y,-13,0
+    if j=='kain':y,c=bahan('kain');return room(geser(warna(y,160,5200),x),.4,.1),-17+kd,0
+    if j=='pena':y,c=bahan('pena');y=fade(y[max(0,c-int(.15*sr)):][:int(.8*sr)],.04,.2);return geser(warna(y,500,7500),x),-19+kd,0
+    if j=='napas':n=int(d*sr);y=st(n,320,2600,-.3)*np.sin(np.pi*np.arange(n)/n)[:,None]**1.6;return room(y,.5,.1),-17+kd,0
     if j=='redam':                                                              # dunia tertelan: desir turun ke nada rendah
         y=desir(d+.3,90,900,.35,.25)[::-1];z=st(len(y),40,130,-.4)*lobe(len(y),.6,.25)[:,None];return y/np.abs(y).max()*.6+z/np.abs(z).max(),-14+kd,0
     if j=='berhenti':y=desir(d,120,2600,.82,.22);return fade(y,.2*d,.03),-14,0   # waktu berhenti: desir naik lalu putus
@@ -210,9 +223,9 @@ for s,e in seg:
 duk=duk*duk*(3-2*duk);L*=db(-5*duk)[:,None]
 e=np.ones(N);k=int(.5*sr);e[:k]=np.linspace(0,1,k);k=int(.35*sr);e[-k:]=np.linspace(1,0,k);L*=e[:,None]
 seim=np.zeros(N)
-for a in J:                                                                      # samakan keras antaradegan (geser paling banyak 4 dB, perpindahan halus)
+for a in J:                                                                      # samakan keras antaradegan (turun paling banyak 4 dB, naik 6,5 dB, perpindahan halus)
     i,j=int(a['mulai']*sr),int(a['selesai']*sr);seim[i:j]=lufs(L[i:j])[0]
-r=seim.mean();seim=np.clip(r-seim,-4,4);w=int(.6*sr);c=np.cumsum(np.concatenate([np.full(w,seim[0]),seim,np.full(w,seim[-1])]));seim=((c[2*w:]-c[:-2*w])/(2*w))[:N];L[:len(seim)]*=db(seim)[:,None]
+r=seim.mean();seim=np.clip(r-seim,-4,6.5);w=int(.6*sr);c=np.cumsum(np.concatenate([np.full(w,seim[0]),seim,np.full(w,seim[-1])]));seim=((c[2*w:]-c[:-2*w])/(2*w))[:N];L[:len(seim)]*=db(seim)[:,None]
 def tahan(x,thr):                                                                # penahan puncak halus khusus lapisan efek
     w=48;n=len(x)//w;p=np.abs(x[:n*w]).max(1).reshape(n,w).max(1);q=p.copy()
     for k in range(1,6): q[k:]=np.maximum(q[k:],p[:-k]);q[:-k]=np.maximum(q[:-k],p[k:])

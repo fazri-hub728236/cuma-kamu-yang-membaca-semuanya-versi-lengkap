@@ -6,7 +6,7 @@
 
 **Aturan tiap adegan:** latar hidup + partikel + gerak kamera, selalu bersamaan; satu efek khusus tepat di kata kuncinya; wajah dan hati tidak tertutup; bagian bawah (y 860-990) dijaga cukup tenang untuk caption nanti.
 
-**Pergantian bab:** halaman buku raksasa membalik menutupi layar, lalu judul bab muncul, di jeda narasi sekitar 3 detik. Judul: Bab 1 "Satu Halaman di Tangan Setiap Orang", Bab 2 "Halaman yang Nggak Pernah Dibaca Siapa Pun", Bab 3 "Pembaca yang Paling Kejam", Bab 4 "Tapi Justru Karena Itu", Bab 5 "Tempat Pulang untuk Dirimu Sendiri" (sementara).
+**Pergantian bab:** halaman buku raksasa membalik menutupi layar, lalu judul bab muncul, di jeda narasi sekitar 3 detik. Judul: Bab 1 "Satu Halaman di Tangan Setiap Orang", Bab 2 "Halaman yang Nggak Pernah Dibaca Siapa Pun", Bab 3 "Pembaca yang Paling Kejam", Bab 4 "Tapi Justru Karena Itu", Bab 5 "Belajar Memeluk Diri Sendiri", Penutup "Halaman yang Belum Ditulis". Video ditutup kartu "Peluk Pelan" / @pelukpelan.
 
 **Suara:** setiap adegan punya suara latar dan efek suara sendiri; tidak ada adegan yang hanya berisi narasi dan musik. Lapisan ini sekitar -30 sampai -31 LUFS, turun lagi 5 dB saat ada narasi, menyambung halus antaradegan, dan waktunya diambil dari kode gambar. `suara.py` berhenti dengan pesan kesalahan bila ada adegan tanpa suara atau terlalu pelan. Semua suara dibuat sendiri, tanpa rekaman berhak cipta.
 
@@ -366,7 +366,7 @@
 
 > Selama ini, kamu selalu jadi tempat pulang untuk orang lain. Kamu selalu bilang ke sahabatmu, Nggak apa-apa, pelan-pelan aja. Kamu nggak sendirian.
 
-- **Visual:** Ia adalah rumah kecil yang hangat di tengah hujan. Orang-orang datang berteduh dan ia memeluk mereka.
+- **Visual:** Ia adalah rumah kecil yang hangat di tengah hujan. Orang-orang datang berteduh; di dalam, ia memeluk dan menenangkan teman yang menangis.
 - **Latar hidup:** Hujan, jendela hangat, asap cerobong
 - **Partikel:** Kunang-kunang, tetes hujan
 - **Kamera:** Maju ke pintu rumah
@@ -476,7 +476,7 @@
 
 > Jangan berhenti di halaman ini. Jadi, bertahanlah. Tumbuhlah pelan-pelan. Peluk dirimu pelan-pelan ya.
 
-- **Visual:** Ia membalik halaman terakhir dan ternyata masih ada halaman baru. Matahari terbit; pelukan; semua halaman menjadi burung. Penutup dengan hati Peluk Pelan.
+- **Visual:** Ia membalik halaman terakhir dan ternyata masih ada halaman baru. Matahari terbit; pelukan; semua halaman menjadi burung. Ia memeluk dirinya sendiri, lalu kartu penutup "Peluk Pelan" dan @pelukpelan.
 - **Latar hidup:** Matahari terbit, rumput dan bunga tumbuh
 - **Partikel:** Kelopak, burung, debu emas
 - **Kamera:** Mundur sangat lebar, lalu tenang
